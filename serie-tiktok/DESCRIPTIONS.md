@@ -3,7 +3,7 @@
 Pour chaque vidéo : la description à coller, puis le commentaire à épingler.
 
 ### Épisode 6
-Il a 12 €. Il repart avec 80 000 €. Et il n'a pas triché 🃏 Partie 6
+12 € en poche, et une seule nuit pour mettre sa mère à l'abri 🃏 Partie 6
 #histoire #serietiktok #suspense #animation #lecompteur
 
 📌 Honnêtement, l'argent : A tu le prends, B tu le laisses ?
