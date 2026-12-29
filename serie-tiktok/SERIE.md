@@ -21,6 +21,10 @@
 | **Victor**, le père | tête carrée turquoise, moustache, cheveux gominés, costume bleu nuit | 1 000 000 | orange |
 | **Léna**, journaliste (ép. 9) | tête triangulaire corail, frange, carnet | 212 | corail |
 | **La Présidente (Mme Faure)** (ép. 13) | tête en diamant argenté, tailleur blanc | 1 204 377 | argent |
+| **Iris**, joueuse de poker (ép. 6) | capuche grise, peau bleutée, cicatrice sur la joue | 640 | bleu pâle |
+| **Duval**, promoteur (ép. 11) | mèche dorée, costume beige, col violet | 31 250 | pêche |
+| **Karim**, gardien (ép. 12) | barbe, chemise grise | 1 904 | sable |
+| **L'animatrice** (ép. 14) | carré rose vif, haut turquoise, micro | 5 120 | bleu clair |
 
 ## Les 24 épisodes
 Chaque épisode suit la même recette : une phrase choc en 3 secondes, un chiffre qui bouge toutes les 15 secondes, un retournement, puis une question A ou B pour les commentaires.
@@ -31,32 +35,38 @@ Chaque épisode suit la même recette : une phrase choc en 3 secondes, un chiffr
 3. **Le miroir.** *« Tout le monde a un chiffre. Sauf moi. »* Au 40e étage de la tour Veritas, un mur de miroirs. Nino n'y voit rien au-dessus de sa tête. Il ment exprès pour tester, et oublie le prénom de sa grand-mère. **Fin :** un fauteuil se retourne : son père. Chiffre : 1 000 000. « Je t'aime. » Nino regarde le chiffre. → *Plus un, ou il dit la vérité ?* ✅
 4. **Un million.** *« Mon père a menti un million de fois. »* Au « je t'aime », le chiffre n'a pas bougé. Victor jure qu'il a voulu le retrouver. Le chiffre ne bouge pas : c'est vrai. « C'est ta mère qui m'a fait disparaître. » Toujours vrai. Un million de mensonges d'avocat, plus aucun depuis la foudre. **Fin :** « Demande-lui ce qu'elle a brûlé. » Message de maman : « Il ne ment jamais. C'est ça, son piège. » → *Team papa ou team maman ?* ✅
 5. **La boîte brûlée.** *« Ma mère a brûlé 1 040 lettres. »* Rosa avoue : Victor écrivait chaque lundi, elle brûlait tout. Elle explique le piège : il ne ment jamais, mais il ne dit pas tout. **Fin :** une lettre à moitié brûlée : « Ne laisse jamais la foudre toucher notre fils. Sinon, il deviendra… » → *Tu lui pardonnes ?* ✅
-6. **La partie de poker.** *« Avec 12 euros, je vais gagner 80 000. »* Bluffer, c'est mentir : Nino voit tout. Il plume le patron, qui trichait. **Fin :** un joueur lui glisse un mot : « On est plusieurs à voir. » → *Tu prends l'argent ?*
-7. **Le prix.** *« J'ai dit un mensonge. J'ai oublié mon anniversaire. »* Nino ment à Zak pour cacher l'argent, et un souvenir s'efface. Il teste, il comprend. **Fin :** sur sa main, son écriture : « NE MENS PLUS. Tu l'as déjà fait 40 fois. » → *Tu effacerais quel souvenir ?*
-8. **Meilleur pote.** *« Zak m'a dit : t'es mon frère. Plus un. »* La phrase la plus douce fait monter le compteur. **Fin :** dans le téléphone de Zak, un contact : « M. Zéro ». → *Tu le confrontes ?*
+6. **La partie de poker.** *« Avec 12 euros, ce soir, je vais gagner 80 000 euros. »* Au poker, tout le monde ment, et Nino voit les mensonges. Le patron cachait trois as dans sa manche. **Fin :** une joueuse à capuche (Iris) lui glisse un mot : « On est plusieurs à voir. Et on nous cherche. » → *Tu prends l'argent ?* ✅
+7. **Le prix.** *« J'ai dit un seul mensonge. Et j'ai oublié mon anniversaire. »* Nino ment à Zak pour cacher l'argent. Il teste : un mensonge, un souvenir. **Fin :** sur son bras, son écriture : « NE MENS PLUS. Tu l'as déjà fait 40 fois. » → *Tu effacerais un souvenir ?* ✅
+8. **Meilleur pote.** *« Zak m'a dit : t'es mon frère. Et son chiffre a fait : plus un. »* **Fin :** sur le téléphone de Zak, M. Zéro : « Continue de le surveiller. » → *Tu l'affrontes ?* ✅
 
 ### Acte 2 — Veritas
-9. **La journaliste.** *« Elle a 212 mensonges. C'est la plus honnête de la ville. »* Léna enquête sur Veritas et sur des disparus foudroyés. **Fin :** sur son mur, douze photos. La treizième est celle de Nino. → *Tu l'aides ?*
-10. **L'aveu de Zak.** *« Mon meilleur pote est payé pour être mon ami. »* 50 € par semaine depuis le CP. Puis Zak dit : « Au début, c'était pour l'argent. Plus maintenant. » Pas de +1. **Fin :** Zak disparaît. → *Tu lui aurais pardonné ?*
-11. **L'offre.** *« Mon père me propose un million d'euros par mois. »* Le travail : s'asseoir dans des réunions et dire qui ment. **Fin :** premier client : l'homme qui veut raser le quartier de maman. → *Tu signes ?*
-12. **Le faux coupable.** *« Il dit qu'il est innocent. Son chiffre ne bouge pas. »* Nino peut sauver un accusé, mais sa seule preuve est un don que personne ne croit. **Fin :** le vrai coupable, dans la salle, lui fait un clin d'œil : il voit les chiffres, lui aussi. → *Tu parles ou tu te tais ?*
-13. **La Présidente.** *« 1 204 377. Le plus gros chiffre du pays. »* Discours en direct : le compteur s'affole. **Fin :** « Je n'ai aucun lien avec Veritas. » Plus un. → *Tu balances tout ?*
-14. **En direct.** *« J'ai 60 secondes à la télé pour prouver mon don. »* Nino devine 10 mensonges sur 10. Le pays explose. **Fin :** la présentatrice : « Et vous, avez-vous déjà menti ? » S'il répond non, il oublie sa mère. → *Il répond quoi ?*
-15. **Tout le monde me ment.** *« Depuis que je suis célèbre, tous les chiffres montent. »* Faux amis, faux contrats, fausse copine. **Fin :** maman a disparu. Sur la table, un chapeau noir. → *Qui l'a prise ?*
-16. **Ce que veut dire zéro.** *« J'avais tort depuis le début. »* M. Zéro n'est pas honnête : il a tellement menti qu'il a tout oublié, et son compteur est reparti à zéro. **Fin :** il sort une vieille photo. Dessus, lui et Rosa, le jour de leur mariage. → *C'est qui, mon père ?*
+9. **La journaliste.** *« Elle a 212 mensonges. C'est la personne la plus honnête de la ville. »* Douze foudroyés, douze disparus, dont Iris. **Fin :** la treizième photo, c'est Nino en train de dormir. → *Tu l'aides ?* ✅
+10. **L'aveu de Zak.** *« Mon meilleur pote est payé pour être mon ami. »* 50 € par semaine pendant 14 ans : 36 400 €. Mais il n'a plus ouvert une enveloppe depuis dix ans. Le mensonge n'était pas « t'es mon frère », c'était « je te cache rien ». **Fin :** Zak est enlevé. → *Tu lui aurais pardonné ?* ✅
+11. **L'offre.** *« Mon père me propose un million d'euros par mois. »* Les yeux de Victor s'éteignent. Premier client : Duval, qui veut raser l'immeuble de maman. → *Tu signes ?* ✅
+12. **Le faux coupable.** *« Il dit qu'il est innocent. Son chiffre ne bouge pas. »* L'immeuble de maman a brûlé, Karim le gardien est accusé. Une seule question suffit : la couleur du bidon. **Fin :** Duval regarde au-dessus de la tête de Nino : « Joli chiffre, petit. » → *Tu aurais parlé ?* ✅
+13. **La Présidente.** *« 1 204 377 mensonges. Le plus gros chiffre du pays. »* « Je n'ai aucun lien avec Veritas. » Plus un. **Fin :** Victor est derrière le rideau, un doigt sur les lèvres. → *Tu balances tout ?* ✅
+14. **En direct.** *« J'ai soixante secondes, en direct à la télé, pour prouver mon don. »* Dix sur dix. **Fin :** « Avez-vous déjà menti ? » S'il dit non, il perd le visage de maman. → *Oui ou non ?* ✅
+15. **Tout le monde me ment.** *« Depuis que je suis célèbre, tout le monde me ment. »* Il a répondu oui. Faux ami, fausse copine, faux contrat. **Fin :** maman a disparu. Sur la table, un chapeau noir. → *C'est qui ?* ✅
+16. **Ce que veut dire zéro.** *« J'avais tort, depuis le début. »* M. Zéro a tant menti qu'il a tout oublié : un homme effacé. Il a caché maman pour la protéger. **Fin :** une photo de mariage, lui et Rosa. → *C'est qui, mon père ?* ✅
 
 ### Acte 3 — La remise à zéro
-17. **Deux pères.** *« L'un a un million. L'autre a zéro. L'un des deux est mon père. »* Test ADN, trois minutes d'attente. **Fin :** l'enveloppe est vide. Quelqu'un est passé avant. → *Team Victor ou Team Zéro ?*
-18. **La salle des treize.** *« Ils sont treize. Tous frappés par la foudre. »* Sous la tour, Nino retrouve les disparus, et Zak, enfermé pour l'avoir protégé. **Fin :** la foudre n'était pas un hasard : une antenne visait Nino. → *Tu les libères ou tu fuis ?*
-19. **Le plan de Victor.** *« Demain à minuit, tout le pays verra les chiffres. »* Plus de secrets, plus d'amis, plus de couples. **Fin :** Victor : « Un monde sans mensonge. Dis-moi que j'ai tort. » → *Il a tort ?*
-20. **La répétition.** *« Pendant dix minutes, tout le quartier a vu les chiffres. »* Couples, voisins, patron : tout s'écroule. **Fin :** une seule personne sourit : le patron vient de dire la vérité pour la première fois. → *Tu voudrais voir le tien ?*
-21. **Le deuxième mensonge.** *« J'ai retrouvé maman. Son chiffre est à 3. »* Son troisième mensonge : « Je ne connais pas mon fils », pour lui sauver la vie. **Fin :** elle a été frappée, elle aussi. Elle voit les chiffres depuis 20 ans. → *Elle savait tout ?*
-22. **Le chiffre de Nino.** *« Pour la première fois, quelqu'un me dit mon chiffre. »* Rosa pleure en le lisant. Nino a déjà vécu tout ça : il l'a oublié. **Fin :** « C'est toi qui as construit Veritas. » → *Tu l'avais deviné ?*
-23. **Minuit moins une.** *« Pour sauver tout le monde, je dois dire un seul mensonge. »* L'antenne ne s'arrête que par un mensonge énorme, dit en direct. Prix : son plus beau souvenir. **Fin :** il ouvre la bouche, noir. → *Tu sacrifies quoi ?*
-24. **Bonjour, madame.** *« Je m'appelle Nino. Et je ne sais pas qui est cette femme. »* Les chiffres ont disparu. Rosa fait semblant d'être une cliente et commande une pizza. Il sourit : « Je ne sais pas pourquoi, mais j'ai confiance en vous. » **Fin :** un éclair au loin. Au-dessus de la tête de Nino, un chiffre s'allume : 1. → *Saison 2 ?*
+17. **Deux pères.** *« L'un a un million de mensonges. L'autre, zéro. »* Test ADN, trois minutes. **Fin :** l'enveloppe est vide. Par terre, un fil de laine jaune (le gilet de maman). → *Team Victor ou team Zéro ?* ✅
+18. **La salle des treize.** *« Sous la tour de mon père, il y a douze personnes enfermées. Et une place vide, à mon nom. »* Zak a menti cent fois pour protéger Nino. **Fin :** la foudre venait d'une antenne, et elle visait Nino. → *Tu les libères ?* ✅
+19. **Le plan de Victor.** *« Demain, à minuit, tout le pays verra les chiffres. »* Victor a envoyé la foudre : il lui fallait un héritier. Le plan, « c'est la plus belle idée qu'on m'ait jamais donnée ». → *Il a tort ?* ✅
+20. **La répétition.** *« Pendant dix minutes, tout mon quartier a vu les chiffres. »* Les couples se taisent, les gens se cachent. Le patron dit la vérité pour la première fois, et il sourit. → *Tu voudrais qu'on voie ton chiffre ?* ✅
+21. **Le troisième mensonge.** *« J'ai retrouvé maman. Et son chiffre est passé à trois. »* « Je n'ai jamais vu ce garçon de ma vie. » Le père, c'est Victor. Celui qui les a sauvés, c'est M. Zéro : Gabriel, le premier mari de Rosa. **Fin :** Rosa a la même cicatrice, elle voit les chiffres depuis vingt ans. → *Tu savais qu'elle savait ?* ✅
+22. **Le chiffre de Nino.** *« Quelqu'un va me dire mon chiffre. »* 611 avant la foudre, 653 ce soir : 42 mensonges, il ne se souvient que de trois. **Fin :** dans une vidéo, Nino s'avoue que le plan de minuit était son idée. Un énorme mensonge en direct peut griller l'antenne. → *Tu l'avais deviné ?* ✅
+23. **Minuit moins une.** *« Pour sauver tout le monde, je dois dire un seul mensonge. »* **Fin :** « Je n'ai jamais aimé ma mère. » Noir. → *Tu aurais sacrifié quoi ?* ✅
+24. **Bonjour, madame.** *« Je m'appelle Nino. Et je ne sais pas qui est cette femme. »* Les chiffres ont disparu. Rosa vient chaque midi et se fait passer pour une cliente. « Vous me racontez une histoire ? » **Fin :** l'orage gronde, un chiffre s'allume au-dessus de Nino : 1. → *Saison 2 ?* ✅
+
+## À savoir pour une saison 2
+- Le chiffre 40 écrit sur le bras (ép. 7) date d'avant les derniers mensonges ; il y en a 42 à l'épisode 22.
+- Restent ouverts : Duval voit aussi les chiffres (ép. 12), la Présidente protégeait Veritas (ép. 13), et l'orage revient (ép. 24).
 
 ## Refaire ou modifier un épisode
-Chaque épisode tient dans deux fichiers : `episodes/epXX.json` (qui dit quoi) et `episodes/epXX.scenes.js` (ce qu'on voit).
+**Épisodes 1 à 5 :** `episodes/epXX.json` (qui dit quoi) et `episodes/epXX.scenes.js` (ce qu'on voit).
+
+**Épisodes 6 à 24 :** tout est dans `episodes/epXX.scenes.js`, une ligne par réplique : `['NINO', "le texte", pause, [les plans]]`. Le fichier `.json` est fabriqué à partir de là, il ne faut pas le modifier. Écrire `{dit|écrit}` quand la voix et le sous-titre diffèrent : `{douze|12}`. Les réglages d'un plan sont listés en haut de `moteur/regie.js`.
 
 ```bash
 pip install bpy sherpa-onnx soundfile scipy numpy && (cd moteur && npm install)
