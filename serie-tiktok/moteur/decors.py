@@ -232,6 +232,25 @@ elif nom == 'tribunal':
     for s in (-1, 1): [cyl(s*.95+d, 6.7, 5.75, 6.55, .012, Or) for d in (-.22, .22)]; cyl(s*.95, 6.7, 5.62, 5.75, .18, Or, .36)
     for s in (-1, 1): box(s*2.2-.9, s*2.2+.9, 2.2, 2.9, 0, 1.1, B, .04)
     zone(-3, 0, 7, 420, '#ffdca0', 2, (0, 5, 1)); zone(0, -5, 5, 260, '#ffe2b8', 3, (0, 3, 1)); camera(vise=2.2, ouv=2.2)
+elif nom == 'cheminee':
+    monde('#2a2338', .25); BR = motif('#8a4030', '#6f3226', 4, 1); BO = mat('#5a3520', .4, bump=.1); box(-5, 5, -8, 4, -.1, 0, motif('#8a5a38', '#744a2e', 1.0, r=.3), 0); box(-5, 5, 4, 4.2, 0, 5, mat('#5f6f7a', .85, bump=.1), 0); box(-3.7, -3.5, -8, 4, 0, 5, mat('#566570', .8), 0); box(3.5, 3.7, -8, 4, 0, 5, mat('#566570', .8), 0); box(-5, 5, -8, 4, 4.5, 4.6, mat('#3d3540', .9), 0)
+    box(-1.9, -1.0, 3.1, 4, 0, 2.0, BR, .02); box(1.0, 1.9, 3.1, 4, 0, 2.0, BR, .02); box(-1.9, 1.9, 3.1, 4, 1.75, 2.2, BR, .02); box(-1.35, 1.35, 3.4, 4, 2.2, 4.6, BR, .02); box(-2.1, 2.1, 2.9, 4, 2.2, 2.36, BO, .03); box(-1, 1, 3.95, 4, 0, 1.8, mat('#120c0c', .9), 0); box(-2.0, 2.0, 2.5, 3.1, 0, .08, mat('#3a3a42', .6), .02)
+    for a, z in ((.25, .2), (-.3, .32), (.1, .42)): o = cyl(0, 3.5, 0, 1.3, .11, mat('#2a1710', .9, bump=.8)); o.location = (0, 3.5, z); o.rotation_euler = (0, math.pi/2 + a*.4, a)
+    for i in range(30): boule(random.uniform(-.7, .7), 3.5+random.uniform(-.2, .2), .12+random.uniform(0, .15), random.uniform(.03, .08), mat('#ff5a14', .6, 0, random.choice([6, 10, 16])))
+    zone(0, 3.3, .7, 260, '#ff7a24', .8, (0, -2, .9)); zone(0, 3.0, 1.2, 90, '#ff9a40', 1, (0, -3, 3))
+    for x, h, c in ((-1.6, .5, '#c9962e'), (1.55, .42, '#2f7a6a'), (-1.1, .34, '#a11d2b')): cyl(x, 3.35, 2.36, 2.36+h, .1, mat(c, .3), .06)
+    box(-.55, .55, 3.3, 3.36, 2.6, 3.7, mat('#c9962e', .3, .8), .02); box(-.45, .45, 3.27, 3.31, 2.7, 3.6, mat('#2a3a52', .3), 0)
+    box(-3.2, -2.2, 1.2, 2.4, 0, .5, mat('#7a2f3a', .8), .1); box(-3.3, -3.0, 1.2, 2.4, .4, 1.5, mat('#7a2f3a', .8), .1); zone(0, -5, 4, 170, '#9fb4ff', 3, (0, 1, 1)); zone(-2.5, 0, 4, 60, '#ffb46a', 1.5, (0, 4, 2)); camera(vise=1.6, ouv=2)
+elif nom == 'boite':
+    monde('#1c2238', .25); box(-3, 3, -3, 3, .7, .8, motif('#8a5a34', '#7d5130', .8, r=.35), 0); F = mat('#2a2a30', .45, .9, bump=.35); C = mat('#4a474a', .95, bump=1.0)
+    for x0, x1, y0, y1 in ((-.62, .62, -.42, -.39), (-.62, .62, .39, .42), (-.62, -.59, -.42, .42), (.59, .62, -.42, .42)): box(x0, x1, y0, y1, .8, 1.12, F, .008)
+    box(-.6, .6, -.4, .4, .8, .82, F, 0); o = box(-.63, .63, 0, .85, 0, .03, F, .008); o.location = (0, .66, 1.42); o.rotation_euler = (math.radians(68), 0, 0)
+    for i in range(170): boule(random.uniform(-.56, .56), random.uniform(-.36, .36), .9+random.gauss(0, .035), random.uniform(.03, .075), mat(random.choice(['#4a474a', '#5c585a', '#37353a', '#6d686a']), .95, bump=1.0))
+    for i in range(26):
+        o = box(-.07, .07, -.05, .05, 0, .004, mat(random.choice(['#1d1a1b', '#3a3032', '#8a7458']), .9), 0); o.location = (random.uniform(-.5, .5), random.uniform(-.3, .3), .98); o.rotation_euler = (random.uniform(-.6, .6), random.uniform(-.6, .6), random.uniform(0, 3))
+    for i in range(14): boule(random.uniform(-.5, .5), random.uniform(-.3, .3), .96, .014, mat('#ff6a1c', .6, 0, 14))
+    cyl(1.05, .5, .8, 1.05, .13, mat('#d8433f', .2)); boule(-1.0, -.45, .82, .05, C); zone(-.9, -.5, 2.6, 80, '#ffe0b8', .5, (0, 0, .9)); zone(1.4, 1.6, 2.2, 60, '#7fa0ff', .8, (0, 0, .9)); zone(0, -2.6, 1.6, 45, '#ffd2a0', 1.2, (0, -.4, .95))
+    camera(y=-1.55, z=2.25, vise=.98, net=2.0, ouv=5)
 r = sc.render; r.engine = 'CYCLES'; sc.cycles.samples = spp; sc.cycles.use_denoising = True; sc.cycles.max_bounces = 6; r.threads_mode = 'AUTO'
 r.resolution_x, r.resolution_y, r.resolution_percentage = 1188, 2112, ech; sc.view_settings.view_transform = 'AgX'; sc.view_settings.look = 'AgX - Medium High Contrast'; sc.view_settings.exposure = .3
 r.image_settings.file_format = 'PNG'; r.filepath = out; bpy.ops.render.render(write_still=True)
