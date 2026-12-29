@@ -27,7 +27,7 @@ Chaque épisode suit la même recette : une phrase choc en 3 secondes, un chiffr
 
 ### Acte 1 — Le don
 1. **Un seul mensonge.** *« Ma mère n'a menti qu'une seule fois dans sa vie. »* La foudre, les chiffres, le mensonge de maman qui passe à 2. **Fin :** l'homme au zéro : « Ton père t'attend. » → *Tu le suis ou tu claques la porte ?* ✅
-2. **L'homme au zéro.** *« Cet homme n'a jamais menti. Et il me fait peur. »* Nino le suit. Dans sa voiture, il répond à trois questions, toutes vraies, toutes glaçantes. Maman court derrière la voiture. **Fin :** « Si ton père te dit qu'il t'aime, regarde son chiffre. » → *Tu montes ou tu descends ?*
+2. **L'homme au zéro.** *« Cet homme n'a jamais menti. Et il me fait peur. »* Nino le suit. Dans sa voiture, il répond à trois questions, toutes vraies, toutes glaçantes, et il ne connaît pas son propre nom. Maman court derrière la voiture. **Fin :** « Si ton père te dit qu'il t'aime, regarde son chiffre. » → *Tu montes ou tu t'enfuis ?* ✅
 3. **Le miroir.** *« Tout le monde a un chiffre. Sauf moi. »* Au 40e étage de la tour Veritas, un mur de miroirs. Nino n'y voit rien au-dessus de sa tête. **Fin :** un fauteuil se retourne : son père. Chiffre : 1 000 000. → *Tu lui parles ou tu pars ?*
 4. **Un million.** *« Mon père a menti un million de fois. »* Victor jure qu'il a voulu le retrouver. Le chiffre ne bouge pas : c'est vrai. « C'est ta mère qui m'a fait disparaître. » Toujours vrai. **Fin :** « Demande-lui ce qu'elle a brûlé. » → *Tu crois qui ?*
 5. **La boîte brûlée.** *« Ma mère a brûlé 312 lettres. »* Rosa avoue : Victor écrivait chaque semaine. Elle voulait protéger Nino. **Fin :** une lettre a survécu : « Ne laisse jamais la foudre toucher notre fils. » → *Tu lui pardonnes ?*

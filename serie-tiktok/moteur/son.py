@@ -29,6 +29,7 @@ amb = np.zeros(N)
 for n, a, b, g in J['ambiance']:
     d = b - a
     if n == 'pluie': x = filt(bruit(d), [700, 7000], 'band')*.05 + filt(bruit(d), 500)*.035
+    elif n == 'moteur': t = T(d); x = filt(sum(np.sign(np.sin(2*np.pi*f*t)) for f in (41, 55.5)), 130)*.10 + filt(bruit(d), 320)*.09
     elif n == 'bourdon': t = T(d); x = sum(np.sin(2*np.pi*f*t + 2*np.sin(t*.7*k)) for k, f in enumerate((55, 58.3, 82.5, 110.6)))*.05*(1+.4*np.sin(t*2*np.pi*.4))
     else:
         x = np.zeros(int(d*SR)); t = T(.22); p = np.sin(2*np.pi*(52*t+3*np.exp(-t*30)))*np.exp(-t*17); q = 0

@@ -1,0 +1,165 @@
+{
+ "numero": 2,
+ "titre": "L'HOMME AU ZÉRO",
+ "repliques": [
+  {
+   "id": "01",
+   "qui": "NINO",
+   "texte": "Cet homme n'a jamais menti. Pas une seule fois. Et c'est lui qui me fait le plus peur.",
+   "pause": 0.35
+  },
+  {
+   "id": "02",
+   "qui": "NINO",
+   "texte": "Moi, depuis que la foudre m'a frappé, je vois combien de fois les gens ont menti. Lui : zéro. Il fixe ma mère, et il lui dit :",
+   "pause": 0.2
+  },
+  {
+   "id": "03",
+   "qui": "ZERO",
+   "texte": "Rosa. Vingt ans. Vous n'avez pas changé.",
+   "pause": 0.5
+  },
+  {
+   "id": "04",
+   "qui": "NINO",
+   "texte": "Attends. Ils se connaissent ?",
+   "pause": 0.35
+  },
+  {
+   "id": "05",
+   "qui": "MAMAN",
+   "texte": "Nino, n'y va pas. Je t'en supplie !",
+   "pause": 0.4
+  },
+  {
+   "id": "06",
+   "qui": "NINO",
+   "texte": "Je n'ai jamais vu ma mère avoir peur. Jamais.",
+   "pause": 0.35
+  },
+  {
+   "id": "07",
+   "qui": "NINO",
+   "texte": "Mais si mon père est vivant, je dois savoir. Alors je monte dans la voiture.",
+   "pause": 0.7
+  },
+  {
+   "id": "08",
+   "qui": "NINO",
+   "texte": "J'ai un avantage : s'il ment, son chiffre va bouger. Première question. Mon père est vivant ?",
+   "pause": 0.6
+  },
+  {
+   "id": "09",
+   "qui": "ZERO",
+   "texte": "Oui. Bien vivant.",
+   "pause": 0.7
+  },
+  {
+   "id": "10",
+   "qui": "NINO",
+   "texte": "Zéro. Il dit vrai. Deuxième question. Qui m'a fait croire qu'il était mort ?",
+   "pause": 0.6
+  },
+  {
+   "id": "11",
+   "qui": "ZERO",
+   "texte": "Ta mère.",
+   "pause": 0.8
+  },
+  {
+   "id": "12",
+   "qui": "NINO",
+   "texte": "Toujours zéro.",
+   "pause": 0.5
+  },
+  {
+   "id": "13",
+   "qui": "NINO",
+   "texte": "Et là, derrière nous, je la vois. Maman. Elle court sous la pluie, en chaussons !",
+   "pause": 0.25
+  },
+  {
+   "id": "14",
+   "qui": "MAMAN",
+   "texte": "Nino ! Demande-lui son nom !",
+   "pause": 0.5
+  },
+  {
+   "id": "15",
+   "qui": "NINO",
+   "texte": "Son nom ? D'accord. Comment tu t'appelles ?",
+   "pause": 1.1
+  },
+  {
+   "id": "16",
+   "qui": "ZERO",
+   "texte": "Je ne sais plus.",
+   "pause": 0.9
+  },
+  {
+   "id": "17",
+   "qui": "NINO",
+   "texte": "Zéro. C'est vrai. Cet homme ne connaît même pas son propre nom.",
+   "pause": 0.45
+  },
+  {
+   "id": "18",
+   "qui": "NINO",
+   "texte": "Dernière question. Est-ce que tu vas me faire du mal ?",
+   "pause": 0.8
+  },
+  {
+   "id": "19",
+   "qui": "ZERO",
+   "texte": "Moi ? Non.",
+   "pause": 0.9
+  },
+  {
+   "id": "20",
+   "qui": "NINO",
+   "texte": "Attends. Il n'a pas dit : non. Il a dit : moi, non. Alors qui ?",
+   "pause": 0.6
+  },
+  {
+   "id": "21",
+   "qui": "NINO",
+   "texte": "La voiture s'arrête. Devant nous, une tour immense, toute noire. Et un seul mot : Véritasse. La vérité.",
+   "pause": 0.4,
+   "ecrit": [
+    [
+     14,
+     14,
+     "VERITAS."
+    ]
+   ]
+  },
+  {
+   "id": "22",
+   "qui": "ZERO",
+   "texte": "Un conseil, Nino. Si ton père te dit qu'il t'aime, regarde bien son chiffre.",
+   "pause": 0.9
+  },
+  {
+   "id": "23",
+   "qui": "NINO",
+   "texte": "Les portes s'ouvrent. Mon père est là-haut, au quarantième étage.",
+   "pause": 0.35,
+   "ecrit": [
+    [
+     8,
+     8,
+     "40e"
+    ]
+   ]
+  },
+  {
+   "id": "24",
+   "qui": "NINO",
+   "texte": "Et toi, tu montes, ou tu t'enfuis ?",
+   "pause": 1.6,
+   "vitesse": 1.0
+  }
+ ]
+}

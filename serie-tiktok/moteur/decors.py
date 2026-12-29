@@ -152,6 +152,28 @@ elif nom in ('porte', 'porte_ouverte'):
         for y in (4, 7.5, 11): box(-.5, .5, y-.12, y+.12, 4.34, 4.4, mat('#a9d8ff', .5, 0, 16)); zone(0, y, 4.2, 260, '#8fc4ff', 1)
         box(-.6, .6, 13.9, 14, 1.2, 3.4, mat('#9fd0ff', .5, 0, 5), 0); zone(0, 6, 3, 500, '#7fb8ff', 2, (0, -2, 0)); zone(0, -5.5, 4.2, 110, '#ffc98f', 2, (0, 1, 1.5))
     camera(vise=1.6)
+elif nom == 'voiture':   # vue de l'avant vers la banquette ; vitres transparentes (la rue défile derrière)
+    monde('#2a3557', .5); sc.render.film_transparent = True; Cu = mat('#5a2a22', .32, bump=.12); N = mat('#17181f', .5, bump=.1); Ch = mat('#c9ced8', .15, 1)
+    box(-1.1, 1.1, .75, 1.0, -.2, 1.22, Cu, .06); box(-1.1, 1.1, .1, .85, -.2, .42, Cu, .08)
+    for x in (-.72, -.36, 0, .36, .72): box(x-.17, x+.17, .70, .8, .5, 1.17, Cu, .05)
+    for x in (-.45, .45): box(x-.17, x+.17, .74, .9, 1.24, 1.46, Cu, .06); [cyl(x+d, .82, 1.15, 1.3, .012, Ch) for d in (-.07, .07)]
+    box(-1.2, 1.2, 1.0, 1.6, 1.1, 1.22, N); box(-1.2, 1.2, 1.55, 1.62, 1.86, 2.2, N, .03)
+    for s in (-1, 1): box(min(s*.78, s*1.2), max(s*.78, s*1.2), 1.5, 1.62, 1.1, 2.1, N, .04); box(min(s*.92, s*1.1), max(s*.92, s*1.1), -2.4, 1.6, -.2, 1.12, N, .04); box(min(s*.92, s*1.05), max(s*.92, s*1.05), .75, 1.6, 1.0, 2.1, N, .05); box(min(s*.9, s*1.0), max(s*.9, s*1.0), -2.4, 1.0, 1.1, 1.15, Ch, .01)
+    box(-1.2, 1.2, -2.4, 1.62, 1.95, 2.05, mat('#33343f', .9, bump=.1), .03); box(-.16, .16, .1, .3, 1.92, 1.95, mat('#ffe2b0', .5, 0, 7), .01); zone(0, .2, 1.88, 26, '#ffd09a', .3); zone(0, -1.8, 1.7, 42, '#8fb0ff', .8, (0, .8, .9)); zone(0, 2.6, 1.8, 20, '#7fa8ff', 1, (0, 0, 1.2))
+    camera(y=-1.5, z=1.2, vise=1.12, net=2.3, ouv=4)
+elif nom == 'tour':
+    monde('#1a2a52', .5); box(-60, 60, -10, 90, -.2, 0, mat('#1b1f2b', .3, wet=True), 0); V = mat('#0b0e18', .08, .6); F = mat('#26304a', .3, .8)
+    box(-5.2, 5.2, 18, 28, 0, 70, V, .05)
+    for i in range(14): box(-5.2+i*.8-.03, -5.2+i*.8+.03, 17.9, 18.02, 5.2, 70, F, 0)
+    for k in range(24): box(-5.2, 5.2, 17.88, 18.02, 5.2+k*2.2, 5.3+k*2.2, F, 0)
+    for _ in range(26): i, k = random.randrange(13), random.randrange(24); 0 if 3 < k < 6 else box(-5.12+i*.8, -4.5+i*.8, 17.95, 18.0, 5.4+k*2.2, 7.3+k*2.2, mat(random.choice(['#ffd9a0', '#9fd0ff']), .5, 0, 1.6), 0)
+    texte('VERITAS', 0, 17.7, 14.6, 2.3, mat('#ffffff', .4, 0, 9)); box(-5.3, 5.3, 17.85, 17.95, 13.9, 17.0, V)
+    box(-1.7, 1.7, 17.8, 17.98, 0, 4.2, mat('#fff0cf', .5, 0, 6), 0); box(-.05, .05, 17.7, 17.95, 0, 4.2, F); box(-2.6, 2.6, 15.8, 18, 4.3, 4.6, F)
+    for s in (-1, 1): box(s*1.8-.1, s*1.8+.1, 17.6, 17.9, 0, 4.3, F); zone(s*4, 14, 6, 700, '#7fb0ff', 2, (0, 18, 14))
+    box(-1.4, 1.4, 4, 17.6, 0, .012, mat('#8c1524', .8), 0); zone(0, 15.5, 3.5, 420, '#ffdca8', 2, (0, 6, 0)); zone(0, -6, 6, 420, '#8fb0ff', 4, (0, 3, 0))
+    for y in (5, 9, 13): lampadaire(-3.2, y, '#bfdcff', 180, 1); lampadaire(3.2, y, '#bfdcff', 180, -1)
+    for x0, x1, y, h, c in ((-22, -9, 34, 24, '#26345a'), (9, 24, 36, 30, '#2b3a63'), (-9, -5.5, 45, 40, '#202c4d')): immeuble(x0, x1, y, y+6, h, mat(c, .8), ['#ffd27a', '#7fd6ff'], 'S', .3)
+    camera(vise=3.4, net=14, ouv=2.8)
 r = sc.render; r.engine = 'CYCLES'; sc.cycles.samples = spp; sc.cycles.use_denoising = True; sc.cycles.max_bounces = 6; r.threads_mode = 'AUTO'
 r.resolution_x, r.resolution_y, r.resolution_percentage = 1188, 2112, ech; sc.view_settings.view_transform = 'AgX'; sc.view_settings.look = 'AgX - Medium High Contrast'; sc.view_settings.exposure = .3
 r.image_settings.file_format = 'PNG'; r.filepath = out; bpy.ops.render.render(write_still=True)
