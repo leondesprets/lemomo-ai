@@ -1,1 +1,76 @@
-{"NINO": {"voix": 5, "vitesse": 1.06}, "PATRON": {"voix": 9, "vitesse": 1.15}, "ZAK": {"voix": 8, "vitesse": 1.12}, "MAMAN": {"voix": 4, "vitesse": 0.92}, "ZERO": {"voix": 7, "vitesse": 0.86}, "VICTOR": {"voix": 6, "vitesse": 0.95}, "HOTESSE": {"voix": 1, "vitesse": 1.08}}
+{
+ "NINO": {
+  "voix": 5,
+  "vitesse": 1.06
+ },
+ "PATRON": {
+  "voix": 9,
+  "vitesse": 1.15
+ },
+ "ZAK": {
+  "voix": 8,
+  "vitesse": 1.12
+ },
+ "MAMAN": {
+  "voix": 4,
+  "vitesse": 0.92
+ },
+ "ZERO": {
+  "voix": 7,
+  "vitesse": 0.86
+ },
+ "VICTOR": {
+  "voix": 6,
+  "vitesse": 0.95
+ },
+ "HOTESSE": {
+  "voix": 1,
+  "vitesse": 1.08
+ },
+ "LENA": {
+  "voix": 2,
+  "vitesse": 1.08
+ },
+ "FAURE": {
+  "voix": 3,
+  "vitesse": 0.95
+ },
+ "ANIM": {
+  "voix": 1,
+  "vitesse": 1.15
+ },
+ "IRIS": {
+  "voix": 0,
+  "vitesse": 0.95
+ },
+ "DUVAL": {
+  "voix": 9,
+  "vitesse": 1.05,
+  "ton": 1.12
+ },
+ "KARIM": {
+  "voix": 8,
+  "vitesse": 1.0,
+  "ton": 0.9
+ },
+ "GARDE": {
+  "voix": 6,
+  "vitesse": 1.02,
+  "ton": 0.86
+ },
+ "P1": {
+  "voix": 8,
+  "vitesse": 1.08,
+  "ton": 1.1
+ },
+ "P2": {
+  "voix": 3,
+  "vitesse": 1.08,
+  "ton": 1.08
+ },
+ "P3": {
+  "voix": 7,
+  "vitesse": 1.05,
+  "ton": 1.08
+ }
+}

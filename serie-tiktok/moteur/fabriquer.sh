@@ -5,7 +5,8 @@ cd "$(dirname "$0")/.."; n=$1; W=.cache/ep$n; export MODELES=${MODELES:-.cache/m
 mkdir -p "$W" "$DEC" "$MODELES" video; B=https://github.com/k2-fsa/sherpa-onnx/releases/download
 for m in tts-models/sherpa-onnx-supertonic-3-tts-int8-2026-05-11 asr-models/sherpa-onnx-nemo-parakeet-tdt-0.6b-v3-int8; do
   [ -d "$MODELES/$(basename $m)" ] || curl -fL "$B/$m.tar.bz2" | tar xj -C "$MODELES"; done
-for d in $(grep -oE "fond\('[a-z_]+'" "episodes/ep$n.scenes.js" | cut -d"'" -f2 | sort -u); do
+[ -n "${GARDER_VOIX:-}" ] || node moteur/regie.js "episodes/ep$n.scenes.js" > /dev/null
+for d in $( (node moteur/regie.js "episodes/ep$n.scenes.js"; grep -oE "fond\('[a-z_]+'" "episodes/ep$n.scenes.js" | cut -d"'" -f2) | sort -u); do
   [ -f "$DEC/$d.png" ] || python3 moteur/decors.py "$d" "$DEC/$d.png" 70 36; done
 [ -n "${GARDER_VOIX:-}" ] || python3 moteur/voix.py "episodes/ep$n.json" "$W"
 node moteur/film.js "episodes/ep$n.scenes.js" "$W" "$DEC" "$W/image.mp4"

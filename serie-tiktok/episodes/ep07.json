@@ -1,0 +1,141 @@
+{
+ "numero": 7,
+ "titre": "LE PRIX",
+ "repliques": [
+  {
+   "id": "01",
+   "qui": "NINO",
+   "texte": "J'ai dit un seul mensonge. Et j'ai oublié le jour de mon anniversaire.",
+   "pause": 0.4
+  },
+  {
+   "id": "02",
+   "qui": "NINO",
+   "texte": "Ce matin, il y a quatre-vingt mille euros dans mon sac. Et Zak débarque.",
+   "pause": 0.35,
+   "ecrit": [
+    [
+     5,
+     7,
+     "80 000 €"
+    ]
+   ]
+  },
+  {
+   "id": "03",
+   "qui": "ZAK",
+   "texte": "Alors frérot, ce poker ? T'as gagné combien ?",
+   "pause": 0.5
+  },
+  {
+   "id": "04",
+   "qui": "NINO",
+   "texte": "Rien. J'ai tout perdu.",
+   "pause": 0.6
+  },
+  {
+   "id": "05",
+   "qui": "NINO",
+   "texte": "Ma tête tourne. Comme dans les miroirs. Et puis, ça passe.",
+   "pause": 0.4
+  },
+  {
+   "id": "06",
+   "qui": "ZAK",
+   "texte": "Ah, mince. Tiens, un cadeau quand même. Joyeux anniversaire !",
+   "pause": 0.5
+  },
+  {
+   "id": "07",
+   "qui": "NINO",
+   "texte": "Mon anniversaire ? C'est aujourd'hui ?",
+   "pause": 0.4
+  },
+  {
+   "id": "08",
+   "qui": "ZAK",
+   "texte": "Bah oui, frérot ! T'as vingt ans ! T'oublies ta propre date ?",
+   "pause": 0.5
+  },
+  {
+   "id": "09",
+   "qui": "NINO",
+   "texte": "Son chiffre ne bouge pas. Il dit vrai. Et moi, je ne me souviens de rien.",
+   "pause": 0.5
+  },
+  {
+   "id": "10",
+   "qui": "NINO",
+   "texte": "Dans les miroirs, j'avais menti. Et j'avais oublié le prénom de mamie. Un mensonge. Un souvenir.",
+   "pause": 0.5
+  },
+  {
+   "id": "11",
+   "qui": "NINO",
+   "texte": "Je dois être sûr. Je choisis un tout petit mensonge. J'adore les épinards.",
+   "pause": 0.6
+  },
+  {
+   "id": "12",
+   "qui": "NINO",
+   "texte": "Vertige. Je regarde la photo de mon chien. Le chien de mon enfance. Il s'appelait...",
+   "pause": 0.9
+  },
+  {
+   "id": "13",
+   "qui": "NINO",
+   "texte": "Plus rien. Voilà le prix. À chaque mensonge, je perds un souvenir. Pour toujours.",
+   "pause": 0.5
+  },
+  {
+   "id": "14",
+   "qui": "VICTOR",
+   "texte": "Pour nous, mentir, ça coûte trop cher.",
+   "pause": 0.5
+  },
+  {
+   "id": "15",
+   "qui": "NINO",
+   "texte": "Il le savait. D'accord. Alors je ne mentirai plus jamais. Je vais l'écrire sur mon bras.",
+   "pause": 0.4
+  },
+  {
+   "id": "16",
+   "qui": "NINO",
+   "texte": "Je relève ma manche. Et il y a déjà quelque chose. C'est mon écriture.",
+   "pause": 0.4
+  },
+  {
+   "id": "17",
+   "qui": "NINO",
+   "texte": "Ne mens plus. Tu l'as déjà fait quarante fois.",
+   "pause": 1,
+   "ecrit": [
+    [
+     7,
+     7,
+     "40"
+    ]
+   ]
+  },
+  {
+   "id": "18",
+   "qui": "NINO",
+   "texte": "Quarante fois ? Mais alors, qu'est-ce que j'ai oublié ?",
+   "pause": 0.6,
+   "ecrit": [
+    [
+     0,
+     0,
+     "40"
+    ]
+   ]
+  },
+  {
+   "id": "19",
+   "qui": "NINO",
+   "texte": "Et toi, si tu pouvais effacer un souvenir, tu le ferais ?",
+   "pause": 1.8
+  }
+ ]
+}

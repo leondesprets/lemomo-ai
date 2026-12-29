@@ -1,0 +1,108 @@
+{
+ "numero": 11,
+ "titre": "L'OFFRE",
+ "repliques": [
+  {
+   "id": "01",
+   "qui": "NINO",
+   "texte": "Mon père me propose un million d'euros par mois. Pour faire une seule chose : regarder les gens.",
+   "pause": 0.4
+  },
+  {
+   "id": "02",
+   "qui": "NINO",
+   "texte": "Je suis monté au quarantième étage pour une seule raison. Rends-moi Zak !",
+   "pause": 0.4
+  },
+  {
+   "id": "03",
+   "qui": "VICTOR",
+   "texte": "Ton ami est vivant. Il est nourri. Et personne ne lui a fait de mal.",
+   "pause": 0.4
+  },
+  {
+   "id": "04",
+   "qui": "NINO",
+   "texte": "Vrai. Mais il ne dit pas où. Écoute bien tout ce qu'il ne dit pas.",
+   "pause": 0.4
+  },
+  {
+   "id": "05",
+   "qui": "VICTOR",
+   "texte": "Travaille avec moi. Dans chaque réunion, tu regardes les chiffres. Et tu me dis qui ment.",
+   "pause": 0.4
+  },
+  {
+   "id": "06",
+   "qui": "NINO",
+   "texte": "Pourquoi moi ? Toi aussi, tu les vois.",
+   "pause": 0.4
+  },
+  {
+   "id": "07",
+   "qui": "VICTOR",
+   "texte": "De moins en moins. Mes yeux s'éteignent, Nino. Et toi, tu es le plus fort de tous.",
+   "pause": 0.5
+  },
+  {
+   "id": "08",
+   "qui": "VICTOR",
+   "texte": "Un million par mois. Et tu reverras ton ami.",
+   "pause": 0.4
+  },
+  {
+   "id": "09",
+   "qui": "NINO",
+   "texte": "Il ne dit pas quand. D'accord. Une seule réunion. Juste pour me rapprocher de Zak.",
+   "pause": 0.4
+  },
+  {
+   "id": "10",
+   "qui": "NINO",
+   "texte": "Le premier client entre. Costume beige, sourire en or.",
+   "pause": 0.3
+  },
+  {
+   "id": "11",
+   "qui": "DUVAL",
+   "texte": "Duval, immobilier ! Je construis pour les familles. Et pas un seul habitant ne sera expulsé !",
+   "pause": 0.9
+  },
+  {
+   "id": "12",
+   "qui": "NINO",
+   "texte": "Plus un. Plus un. Je regarde son plan. Les rues. Les numéros. Et là, une adresse.",
+   "pause": 0.5
+  },
+  {
+   "id": "13",
+   "qui": "NINO",
+   "texte": "C'est l'immeuble de maman.",
+   "pause": 0.7
+  },
+  {
+   "id": "14",
+   "qui": "VICTOR",
+   "texte": "Alors, Nino ? Est-ce qu'il ment ?",
+   "pause": 0.5
+  },
+  {
+   "id": "15",
+   "qui": "NINO",
+   "texte": "Si je dis oui, je travaille pour mon père. Si je dis non, je perds un souvenir. Et maman perd sa maison.",
+   "pause": 0.5
+  },
+  {
+   "id": "16",
+   "qui": "VICTOR",
+   "texte": "Le contrat est là. Il ne manque que ton nom.",
+   "pause": 0.7
+  },
+  {
+   "id": "17",
+   "qui": "NINO",
+   "texte": "Et toi, tu signes, ou tu claques la porte ?",
+   "pause": 1.8
+  }
+ ]
+}

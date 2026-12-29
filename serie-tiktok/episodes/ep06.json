@@ -1,0 +1,164 @@
+{
+ "numero": 6,
+ "titre": "LA PARTIE DE POKER",
+ "repliques": [
+  {
+   "id": "01",
+   "qui": "NINO",
+   "texte": "Avec douze euros, ce soir, je vais gagner quatre-vingt mille euros.",
+   "pause": 0.35,
+   "ecrit": [
+    [
+     1,
+     2,
+     "12 €,"
+    ],
+    [
+     8,
+     10,
+     "80 000 €."
+    ]
+   ]
+  },
+  {
+   "id": "02",
+   "qui": "NINO",
+   "texte": "Parce qu'au poker, tout le monde ment. Et moi, je vois les mensonges.",
+   "pause": 0.4
+  },
+  {
+   "id": "03",
+   "qui": "NINO",
+   "texte": "L'arrière-salle de la pizzeria. Chaque vendredi, mon patron plume ses amis.",
+   "pause": 0.35
+  },
+  {
+   "id": "04",
+   "qui": "NINO",
+   "texte": "Il gagne toujours. Et personne ne s'est jamais demandé pourquoi.",
+   "pause": 0.4
+  },
+  {
+   "id": "05",
+   "qui": "PATRON",
+   "texte": "Le gamin veut jouer ? Avec douze euros ? Allez, assieds-toi, champion !",
+   "pause": 0.4,
+   "ecrit": [
+    [
+     5,
+     6,
+     "12 €"
+    ]
+   ]
+  },
+  {
+   "id": "06",
+   "qui": "NINO",
+   "texte": "Première main. Il pousse tous ses jetons. Et il sourit.",
+   "pause": 0.3
+  },
+  {
+   "id": "07",
+   "qui": "PATRON",
+   "texte": "J'ai un jeu magnifique. Tu devrais te coucher.",
+   "pause": 0.7
+  },
+  {
+   "id": "08",
+   "qui": "NINO",
+   "texte": "Plus un. Il n'a rien du tout. Je suis. Et je gagne !",
+   "pause": 0.35
+  },
+  {
+   "id": "09",
+   "qui": "NINO",
+   "texte": "Cent euros. Mille. Dix mille ! À chaque bluff, son chiffre monte. Et mon tas aussi.",
+   "pause": 0.4
+  },
+  {
+   "id": "10",
+   "qui": "PATRON",
+   "texte": "Cette fois, j'ai un carré de rois. Promis, juré, craché !",
+   "pause": 0.7
+  },
+  {
+   "id": "11",
+   "qui": "NINO",
+   "texte": "Il n'avait même pas une paire.",
+   "pause": 0.5
+  },
+  {
+   "id": "12",
+   "qui": "PATRON",
+   "texte": "Tu triches, Nino ! C'est pas possible !",
+   "pause": 0.35
+  },
+  {
+   "id": "13",
+   "qui": "NINO",
+   "texte": "Et vous, patron ? Vous avez quoi, dans la manche ?",
+   "pause": 0.45
+  },
+  {
+   "id": "14",
+   "qui": "PATRON",
+   "texte": "Moi ? Rien du tout ! Je suis un homme honnête !",
+   "pause": 0.8
+  },
+  {
+   "id": "15",
+   "qui": "NINO",
+   "texte": "Plus un. Plus un. Je tire sur sa manche. Trois as.",
+   "pause": 0.5
+  },
+  {
+   "id": "16",
+   "qui": "NINO",
+   "texte": "Silence. Les autres joueurs se lèvent. Et ils poussent tout l'argent vers moi.",
+   "pause": 0.3
+  },
+  {
+   "id": "17",
+   "qui": "NINO",
+   "texte": "Quatre-vingt mille euros. De quoi offrir une vraie maison à maman.",
+   "pause": 0.5,
+   "ecrit": [
+    [
+     0,
+     2,
+     "80 000 €."
+    ]
+   ]
+  },
+  {
+   "id": "18",
+   "qui": "NINO",
+   "texte": "Mais une joueuse n'a rien dit, de toute la soirée. Et elle me fixe.",
+   "pause": 0.4
+  },
+  {
+   "id": "19",
+   "qui": "IRIS",
+   "texte": "Joli don. Mais tu le caches très mal.",
+   "pause": 0.5
+  },
+  {
+   "id": "20",
+   "qui": "NINO",
+   "texte": "Elle glisse un papier dans ma poche. Et elle disparaît. Je le déplie.",
+   "pause": 0.5
+  },
+  {
+   "id": "21",
+   "qui": "IRIS",
+   "texte": "On est plusieurs à voir. Et on nous cherche.",
+   "pause": 0.8
+  },
+  {
+   "id": "22",
+   "qui": "NINO",
+   "texte": "Et toi, l'argent, tu le prends, ou tu le laisses ?",
+   "pause": 1.8
+  }
+ ]
+}

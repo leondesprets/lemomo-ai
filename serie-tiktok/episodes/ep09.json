@@ -1,0 +1,141 @@
+{
+ "numero": 9,
+ "titre": "LA JOURNALISTE",
+ "repliques": [
+  {
+   "id": "01",
+   "qui": "NINO",
+   "texte": "Elle a deux cent douze mensonges. C'est la personne la plus honnête de la ville. Et elle me suit.",
+   "pause": 0.4,
+   "ecrit": [
+    [
+     2,
+     4,
+     "212"
+    ]
+   ]
+  },
+  {
+   "id": "02",
+   "qui": "NINO",
+   "texte": "Zak a repris son téléphone, sans un mot. Depuis, il ne répond plus. Alors je marche.",
+   "pause": 0.35
+  },
+  {
+   "id": "03",
+   "qui": "NINO",
+   "texte": "Et derrière moi, toujours la même silhouette.",
+   "pause": 0.4
+  },
+  {
+   "id": "04",
+   "qui": "LENA",
+   "texte": "Nino ? Je m'appelle Léna. Je suis journaliste. Et je sais ce qui vous est arrivé.",
+   "pause": 0.5
+  },
+  {
+   "id": "05",
+   "qui": "NINO",
+   "texte": "Une journaliste, à deux cent douze. C'est presque un record.",
+   "pause": 0.35,
+   "ecrit": [
+    [
+     3,
+     5,
+     "212."
+    ]
+   ]
+  },
+  {
+   "id": "06",
+   "qui": "LENA",
+   "texte": "Je mens rarement. Dans mon métier, ça finit toujours par coûter cher.",
+   "pause": 0.3
+  },
+  {
+   "id": "07",
+   "qui": "NINO",
+   "texte": "Dans le mien aussi.",
+   "pause": 0.4
+  },
+  {
+   "id": "08",
+   "qui": "LENA",
+   "texte": "La foudre. Les chiffres. Les trous de mémoire. J'ai tort ?",
+   "pause": 0.6
+  },
+  {
+   "id": "09",
+   "qui": "NINO",
+   "texte": "Je ne réponds pas. Mentir me coûterait un souvenir. Alors, elle comprend.",
+   "pause": 0.4
+  },
+  {
+   "id": "10",
+   "qui": "NINO",
+   "texte": "Elle m'emmène à son journal. Tout au fond, il y a un mur. Couvert de photos.",
+   "pause": 0.4
+  },
+  {
+   "id": "11",
+   "qui": "LENA",
+   "texte": "Douze personnes frappées par la foudre. Douze survivants. Et en moins d'un mois, douze disparus.",
+   "pause": 0.5
+  },
+  {
+   "id": "12",
+   "qui": "NINO",
+   "texte": "Je reconnais un visage. La joueuse de poker. Celle du petit mot.",
+   "pause": 0.4
+  },
+  {
+   "id": "13",
+   "qui": "LENA",
+   "texte": "Iris Morel. Disparue hier soir.",
+   "pause": 0.5
+  },
+  {
+   "id": "14",
+   "qui": "NINO",
+   "texte": "On nous cherche. Voilà ce qu'elle voulait dire. Mais qui les cherche ?",
+   "pause": 0.4
+  },
+  {
+   "id": "15",
+   "qui": "LENA",
+   "texte": "Regardez les camionnettes, sur chaque photo. Toujours le même nom.",
+   "pause": 0.4
+  },
+  {
+   "id": "16",
+   "qui": "NINO",
+   "texte": "Véritasse. La tour de mon père.",
+   "pause": 0.6,
+   "ecrit": [
+    [
+     0,
+     0,
+     "Veritas."
+    ]
+   ]
+  },
+  {
+   "id": "17",
+   "qui": "LENA",
+   "texte": "Et ce matin, j'ai reçu une treizième photo. Sans un mot. Je suis désolée.",
+   "pause": 0.4
+  },
+  {
+   "id": "18",
+   "qui": "NINO",
+   "texte": "Elle l'accroche au mur. C'est moi. Chez moi. En train de dormir.",
+   "pause": 0.9
+  },
+  {
+   "id": "19",
+   "qui": "NINO",
+   "texte": "Et toi, tu l'aides, ou tu t'enfuis ?",
+   "pause": 1.8
+  }
+ ]
+}

@@ -1,0 +1,22 @@
+const pile = (p, T) => { const c = p.c, P = p.P; for (let i = 0; i < 40; i++) { const e = p.apres(p.t0 + i * .035, .3); if (e <= 0) continue; const x = 150 + (i * 137) % 780, y = 1240 - Math.floor(i / 8) * 95 + (i * 53) % 60; c.save(); c.translate(x, y - 500 * (1 - p.doux(e))); c.rotate(Math.sin(i * 9) * .5); P.rr(c, -115, -76, 230, 152, 8); P.trait(c, i % 3 ? '#fff3d6' : '#f0dcae', 9); P.poly(c, [[-115, -70], [0, 20], [115, -70]], false); c.strokeStyle = '#14121a'; c.lineWidth = 8; c.stroke(); p.texte('50 €', 0, 44, { t: 40, coul: '#1a8a4e', bord: 0 }); c.restore(); } };
+module.exports = require('../moteur/regie')(10, "L'AVEU DE ZAK", { ZAK: 4816, ZERO: 0 }, [
+  ['NINO', "Mon meilleur pote est payé pour être mon ami. {Cinquante euros|50 €} par semaine. Depuis le {cé pé|CP}.", .4, [{ f: 'parc', q: 'ZAK:triste', main: { ZAK: 'billets' } }], { m: 'triste' }],
+  ['NINO', "C'est lui qui me l'a dit. Ce soir, sur le terrain où on a tout partagé.", .4, [{ f: 'parc', q: 'NINO:dur+ZAK:triste', te: 'nuit' }]],
+  ['ZAK', "Je savais que tu viendrais. Vas-y, pose tes questions. Je mens plus.", .5, [{ f: 'parc', q: 'ZAK:triste', vrai: '$+.05' }]],
+  ['NINO', "Qui te paie ?", .4, [{ f: 'parc', q: 'NINO:dur', z: [1.08, 1.2] }], { m: 'menace' }],
+  ['ZAK', "Le type au chapeau. Un billet de cinquante, chaque lundi, dans ma boîte aux lettres.", .4, [{ f: 'rue', q: 'ZERO:ok', te: 'sepia', nc: 1, main: { ZERO: 'enveloppe' }, pil: ['CHAQUE LUNDI : 50 €', 'chaque', 'vert'] }]],
+  ['NINO', "Pour faire quoi ?", .4, [{ f: 'parc', q: 'NINO:dur+ZAK:triste', te: 'nuit' }]],
+  ['ZAK', "Être ton pote. Veiller sur toi. Et le prévenir, si un jour il y avait de l'orage.", .5, [{ f: 'parc', q: 'ZAK:peur' }]],
+  ['NINO', "De l'orage. Il savait. Depuis quatorze ans, il savait.", .5, [{ f: 'rue', q: 'NINO:choc', foudre: 0, pluie: 160, amb: 'pluie' }]],
+  ['NINO', "J'ai fait le calcul. Notre amitié, ça fait {trente-six mille quatre cents euros|36 400 €}.", .6, [{ f: 'parc', q: 'NINO:triste', carte: [['14 ANS × 50 €', 'noir'], ['= 36 400 €', 'rouge'], '36'] }], { m: 'triste' }],
+  ['ZAK', "Au début, c'était pour l'argent, je te jure. J'avais six ans, je voulais des bonbons.", .4, [{ f: 'parc', photo: { f: 'parc', leg: 'ZAK, 6 ANS', q: [['ZAK', 0, 'content', .8]] } }]],
+  ['ZAK', "Mais ça fait dix ans que je touche plus à ces billets. Regarde.", .4, [{ f: 'parc', q: 'ZAK:ok', main: { ZAK: 'enveloppe' }, vrai: '$' }]],
+  ['NINO', "Il ouvre son sac. Des enveloppes. Des centaines d'enveloppes. Toutes fermées.", .5, [{ f: 'parc', fl: 14, so: .35, dessin: pile, z: [1, 1.12], pil: ['JAMAIS OUVERTES', 'Toutes', 'vert'] }]],
+  ['ZAK', "Je suis resté parce que t'es mon frère.", 1.0, [{ f: 'parc', q: 'ZAK:triste', gc: 1, z: [1, 1.24] }], { m: 'silence' }],
+  ['NINO', "Je regarde son chiffre. Il ne bouge pas.", .6, [{ f: 'parc', q: 'ZAK:content', gc: 1, z: [1.05, 1.24], vrai: '$', halo: 'or' }], { m: 'triste' }],
+  ['NINO', "L'autre soir, le mensonge, ce n'était pas : t'es mon frère. C'était : je te cache rien.", .5, [{ f: 'parc', q: 'NINO:content', carte: [["« T'ES MON FRÈRE » : VRAI", 'vert'], ['« JE TE CACHE RIEN » : FAUX', 'rouge'], "t'es"] }]],
+  ['NINO', "Je veux lui dire que je lui pardonne. Mais mon téléphone sonne. Je me retourne. Deux secondes.", .4, [{ f: 'parc', q: 'NINO:content+ZAK:content' }, { a: 'Mais', f: 'parc', q: 'NINO:ok', main: { NINO: 'tel' }, sfx: [['zap', 'téléphone', .2], ['zap', 'sonne', .2]] }]],
+  ['NINO', "Le terrain est vide. Il ne reste que son bonnet.", .5, [{ f: 'parc', fl: 0, te: 'nuit', z: [1, 1.1], boum: 0 }, { a: 'Il', f: 'parc', q: 'NINO:choc', main: { NINO: 'bonnet' }, te: 'nuit' }], { m: 'menace' }],
+  ['NINO', "Et au loin, une camionnette noire. {Véritasse|Veritas}.", .6, [{ f: 'rue', fl: 3, z: [1.1, 1.3], te: 'nuit', pil: ['VERITAS', 'Veritas', 'rouge'], amb: 'moteur' }]],
+  ['NINO', "Et toi, tu lui aurais pardonné ?", 1.8, [{ f: 'parc', q: 'NINO:triste', main: { NINO: 'bonnet' }, te: 'nuit', carte: [['A : OUI, DIRECT', 'vert'], ['B : JAMAIS', 'rouge'], 0] }]],
+]);

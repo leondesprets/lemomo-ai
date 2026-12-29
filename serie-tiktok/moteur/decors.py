@@ -251,6 +251,69 @@ elif nom == 'boite':
     for i in range(14): boule(random.uniform(-.5, .5), random.uniform(-.3, .3), .96, .014, mat('#ff6a1c', .6, 0, 14))
     cyl(1.05, .5, .8, 1.05, .13, mat('#d8433f', .2)); boule(-1.0, -.45, .82, .05, C); zone(-.9, -.5, 2.6, 80, '#ffe0b8', .5, (0, 0, .9)); zone(1.4, 1.6, 2.2, 60, '#7fa0ff', .8, (0, 0, .9)); zone(0, -2.6, 1.6, 45, '#ffd2a0', 1.2, (0, -.4, .95))
     camera(y=-1.55, z=2.25, vise=.98, net=2.0, ouv=5)
+elif nom == 'poker':
+    monde('#1a1a2c', .25); B = mat('#4a2416', .35, bump=.1); V = mat('#0f7a4a', .9, bump=.3); Or = mat('#e0b050', .2, .95); box(-5, 5, -8, 5, -.1, 0, mat('#4a1626', .95, bump=.5), 0); box(-5, 5, 4, 4.2, 0, 5, mat('#4b1f35', .8, bump=.1), 0); box(-3.9, -3.7, -8, 4, 0, 5, mat('#42192d', .8), 0); box(3.7, 3.9, -8, 4, 0, 5, mat('#42192d', .8), 0); box(-5, 5, 3.9, 4, 0, 1.3, B)
+    for x in (-3, -1, 1, 3): box(x-.8, x+.8, 3.85, 3.92, .15, 1.15, mat('#5c3020', .35), .05)
+    o = cyl(0, 1.2, .82, .95, 2.3, B, None, 80); o.scale = (1, .62, 1); o = cyl(0, 1.2, .95, .98, 2.05, V, None, 80); o.scale = (1, .62, 1); cyl(0, 1.2, 0, .82, .5, B)
+    for i in range(34): x, y = random.gauss(0, .55), 1.1+random.gauss(0, .3); [cyl(x, y, .98+k*.045, 1.02+k*.045, .1, mat(random.choice(['#d8202f', '#2458c8', '#f2f0ea', '#14121a', '#e0b050']), .3)) for k in range(random.randint(1, 7))]
+    for i in range(5): o = box(-.13, .13, -.18, .18, 0, .006, mat('#fffdf6', .4), 0); o.location = (-.8+i*.4, .25, .985); o.rotation_euler = (0, 0, random.uniform(-.2, .2))
+    cyl(0, 1.2, 3.3, 5, .015, B); cyl(0, 1.2, 2.95, 3.4, .8, mat('#0f5a3a', .3), .25); boule(0, 1.2, 2.95, .2, mat('#ffe3a8', .5, 0, 14)); zone(0, 1.2, 2.85, 330, '#ffdca0', .7)
+    for x, c in ((-2.4, '#ff2f6d'), (2.4, '#2fd0ff')): box(x-.5, x+.5, 3.85, 3.95, 2.4, 3.4, mat(c, .4, 0, 4), .1); zone(x, 3.4, 2.8, 70, c, 1, (x*.5, 0, 1))
+    zone(0, -5, 4, 150, '#ffd9b0', 3, (0, 1, 1)); camera(vise=1.5)
+elif nom == 'redaction':
+    monde('#28324a', .3); box(-5, 5, -8, 5, -.1, 0, mat('#4a4f5c', .4, bump=.1), 0); box(-5, 5, 4, 4.2, 0, 5, motif('#8a5a48', '#764a3a', 3.4, 1), 0); box(-3.8, -3.6, -8, 4, 0, 5, mat('#3a4560', .8), 0); box(3.6, 3.8, -8, 4, 0, 5, mat('#3a4560', .8), 0); box(-2.4, 2.4, 3.85, 3.98, 1.5, 4.1, mat('#c89a62', .95, bump=.6), .02); box(-2.5, 2.5, 3.9, 4, 1.4, 4.2, mat('#5a3a22', .5), .03)
+    for i in range(20): x, z = random.uniform(-2.1, 2.1), random.uniform(1.75, 3.85); box(x-.18, x+.18, 3.82, 3.84, z-.14, z+.14, mat(random.choice(['#f2ecdc', '#ffe58a', '#dfe6f5', '#ffc9b8']), .8), 0); boule(x, 3.8, z+.1, .025, mat('#e0142f', .3))
+    for i in range(9): a, b = random.uniform(-2, 2), random.uniform(1.8, 3.8); o = cyl(0, 3.79, -.8, .8, .008, mat('#e0142f', .5)); o.location = (a*.6, 3.79, b*.5+1.4); o.rotation_euler = (0, random.uniform(-1.5, 1.5), 0)
+    for s in (-1, 1): box(s*2.3-1.1, s*2.3+1.1, 1.6, 2.6, .78, .86, mat('#c9a070', .5)); box(s*2.3-1, s*2.3+1, 1.8, 2.5, 0, .78, mat('#3a3f4e', .5)); box(s*2.3-.45, s*2.3+.45, 2.2, 2.26, 1.0, 1.55, mat('#8fd0ff', .3, 0, 2.5), .02); [box(s*2.3-.9+k*.02, s*2.3-.5+k*.02, 1.7, 2.05, .86+k*.05, .9+k*.05, mat('#e9e2d4', .8)) for k in range(6)]; zone(s*2.3, 1.9, 1.5, 30, '#8fd0ff', .6, (s*1.5, 0, 1))
+    for x in (-1.6, 1.6): cyl(x, 1.4, 3.6, 5, .012, mat('#111111')); cyl(x, 1.4, 3.35, 3.7, .3, mat('#e0a030', .3), .1); zone(x, 1.6, 3.3, 110, '#ffd9a0', .5)
+    zone(0, 1.5, 4.4, 120, '#ffe2b8', 1.5, (0, 4, 2.8)); zone(0, -5, 4, 170, '#cfe0ff', 3, (0, 1, 1)); camera(vise=1.9)
+elif nom == 'estrade':
+    monde('#1b2c66', .4); box(-8, 8, -8, 8, -.1, 0, mat('#1c2a55', .25), 0); box(-3.4, 3.4, 1.2, 6, 0, .3, mat('#dfe6f5', .3), .04); box(-3.5, 3.5, .8, 1.2, 0, .15, mat('#b9c4dc', .3), .03)
+    for i in range(16): x = -4.2+i*.56; c = '#2458c8' if i < 5 else '#f4f6fb' if i < 11 else '#d8202f'; cyl(x, 5.6, 0, 6, .3, mat(c, .75))
+    for i in range(12): a = i*math.pi/6; o = boule(math.cos(a)*1.0, 5.2, 4.1+math.sin(a)*1.0, .1, mat('#ffd23c', .3, 0, 4))
+    box(-.75, .75, 2.2, 2.9, .3, 1.35, mat('#2a3f86', .3), .05); box(-.9, .9, 2.1, 3.0, 1.35, 1.45, mat('#e0b050', .25, .8), .02)
+    for x in (-.3, 0, .3): cyl(x, 2.4, 1.45, 1.85, .015, mat('#15181f', .4)); boule(x, 2.4, 1.88, .05, mat('#15181f', .5))
+    for s in (-1, 1):
+        for k in range(3): cyl(s*(2.6+k*.35), 4.6, .3, 4.4, .03, mat('#e0b050', .2, .9)); box(min(s*(2.6+k*.35), s*(2.95+k*.35)), max(s*(2.6+k*.35), s*(2.95+k*.35)), 4.58, 4.62, 2.6, 4.2, mat(['#2458c8', '#f4f6fb', '#d8202f'][k], .7), .02)
+        zone(s*3, -2, 5, 420, '#ffffff', 1, (0, 3, 1.5))
+    zone(0, -5, 5, 260, '#e6eeff', 3, (0, 3, 1)); camera(vise=1.9)
+elif nom == 'plateau':
+    monde('#20104a', .4); box(-8, 8, -8, 8, -.1, 0, mat('#1a1040', .08, .3), 0); cyl(0, 2, 0, .15, 3.2, mat('#5a2fd0', .15), None, 80); cyl(0, 2, .15, .17, 3.0, mat('#e9e4ff', .1), None, 80)
+    for i in range(9): a = math.pi*(.1+.8*i/8); x, y = math.cos(a)*4.6, 2.2+math.sin(a)*3.4; o = box(-.5, .5, -.05, .05, .3, 4.8, mat(['#ff2f8f', '#7a3cff', '#22c8f0'][i%3], .4, 0, 2.4), .05); o.location.x += x; o.location.y += y; o.rotation_euler = (0, 0, a-math.pi/2)
+    box(-1.5, 1.5, 4.6, 4.75, 1.7, 3.9, mat('#0c0a1c', .2), .05); box(-1.4, 1.4, 4.55, 4.6, 1.8, 3.8, mat('#22c8f0', .3, 0, 1.6), 0); texte('EN DIRECT', 0, 4.5, 2.6, .55, mat('#ffffff', .4, 0, 7))
+    o = cyl(0, 2.4, .17, 1.0, 1.2, mat('#ff2f8f', .2), 1.5, 80); o.scale = (1, .5, 1); o = cyl(0, 2.4, 1.0, 1.08, 1.6, mat('#f4f0ff', .1), None, 80); o.scale = (1, .5, 1)
+    for x in (-3, -1.5, 0, 1.5, 3): cyl(x, .5, 4.7, 5.1, .16, mat('#111111', .4)); boule(x, .5, 4.68, .12, mat('#fff4d8', .4, 0, 25)); zone(x, .5, 4.6, 130, '#fff0d8', .4)
+    zone(-4, -4, 3, 180, '#ff5fb0', 2, (0, 2, 1)); zone(4, -4, 3, 180, '#4fc8ff', 2, (0, 2, 1)); camera(vise=1.9)
+elif nom == 'labo':
+    monde('#8fb8c8', .3); W2 = mat('#eef5f7', .35); box(-5, 5, -8, 5, -.1, 0, motif('#e4eef1', '#cfdfe4', 1.2, r=.12), 0); box(-5, 5, 4, 4.2, 0, 5, mat('#d9ecee', .6), 0); box(-3.8, -3.6, -8, 4, 0, 5, W2, 0); box(3.6, 3.8, -8, 4, 0, 5, W2, 0); box(-3.6, 3.6, 3, 4, 0, 1.0, mat('#3f9aa8', .4), .03); box(-3.6, 3.6, 2.9, 4, 1.0, 1.08, W2)
+    box(-3.4, 3.4, 3.5, 4, 2.3, 2.38, W2); box(-1.2, 1.2, 3.9, 3.98, 2.7, 4.2, mat('#7fe8ff', .3, 0, 1.4), .04)
+    for i in range(8): z = 2.85+i*.17; [boule(math.sin(i*.9+k*math.pi)*.45, 3.8, z, .05, mat(['#ff4f7f', '#2458c8'][k], .3, 0, 2)) for k in (0, 1)]; box(-abs(math.sin(i*.9))*.45, abs(math.sin(i*.9))*.45, 3.79, 3.81, z-.012, z+.012, mat('#ffffff', .4, 0, 2), 0)
+    for i in range(12): x = -3.1+i*.55; cyl(x, 3.6, 2.38, 2.38+random.uniform(.25, .5), .1, mat(random.choice(['#ff7a5a', '#4fd08a', '#5fa8ff', '#ffd23c', '#c77dff']), .05, 0, .6), .06)
+    for x, c in ((-2.4, '#4fd08a'), (-2.0, '#ff5f7a'), (2.1, '#5fa8ff')): cyl(x, 3.3, 1.08, 1.4, .16, mat(c, .05, 0, .7), .05); cyl(x, 3.3, 1.4, 1.6, .05, W2)
+    box(.4, 1.3, 3.1, 3.7, 1.08, 1.6, mat('#5a6a78', .4), .05); box(.5, 1.2, 3.07, 3.1, 1.2, 1.5, mat('#3df08a', .3, 0, 3), 0)
+    for x in (-1.8, 1.8): box(x-.7, x+.7, -1, 2.5, 4.7, 4.75, mat('#ffffff', .4, 0, 3), 0)
+    zone(0, 0, 4.6, 90, '#f0fbff', 3); zone(0, -5, 3.5, 60, '#bfe6ff', 3, (0, 2, 1)); camera(vise=1.8)
+elif nom == 'sous_sol':
+    monde('#0c1c2c', .35); M = mat('#3a4452', .45, .6, bump=.1); box(-5, 5, -8, 16, -.1, 0, mat('#26303c', .2, .3, wet=True), 0); box(-5, 5, 15, 15.2, 0, 5, M, 0); box(-5, 5, -8, 16, 4.2, 4.3, mat('#1a222c', .7), 0)
+    for s in (-1, 1):
+        box(min(s*3.4, s*3.6), max(s*3.4, s*3.6), -8, 15, 0, 5, M, 0)
+        for i in range(6):
+            y = .4+i*2.4; X = s*2.75; cyl(X, y, 0, .35, .62, mat('#1a222c', .3, .8)); cyl(X, y, 3.0, 3.4, .62, mat('#1a222c', .3, .8)); cyl(X, y, .35, 3.0, .54, mat('#4fc8ff', .15, 0, .9)); [cyl(X+math.cos(a)*.57, y+math.sin(a)*.57, .35, 3.0, .025, mat('#9fb0c0', .2, .9)) for a in (0, 1.57, 3.14, 4.71)]
+            zone(s*2.0, y, 1.8, 55, '#4fc8ff', .8, (0, y, .5))
+    cyl(0, 13.6, 0, .4, 1.0, mat('#1a222c', .3, .8)); cyl(0, 13.6, .4, 3.2, .9, mat('#ff4055', .2, 0, 1.6)); zone(0, 12, 2, 180, '#ff4055', 1, (0, 6, 0)); 
+    for y in (1, 5, 9, 13): box(-.25, .25, y-.7, y+.7, 4.12, 4.2, mat('#cfeaff', .4, 0, 8), 0); zone(0, y, 4.0, 60, '#bfe0ff', .8)
+    zone(0, -5, 4, 160, '#a8d0ff', 3, (0, 2, 1)); camera(vise=1.7)
+elif nom == 'antenne':
+    monde('#141c44', .6); T2 = mat('#2a3040', .5, .6); box(-6, 6, -8, 8, -.1, 0, mat('#2e3444', .25, wet=True), 0); box(-6, 6, 7.6, 8, 0, .9, mat('#3a4256', .6), .03)
+    for i in range(30): x, y = random.uniform(-40, 40), random.uniform(25, 60); h = random.uniform(-6, 3.5); box(x-1.6, x+1.6, y, y+3, -20, h, mat('#1c2440', .7), 0); [box(x-1.3+k*.6, x-1.0+k*.6, y-.03, y, h-1-j*1.1, h-.5-j*1.1, mat('#ffcf80', .5, 0, 3), 0) for k in range(5) for j in range(5) if random.random() < .45]
+    for i in range(9):
+        z = i*1.05; w = 1.05-i*.1; w2 = w-.1
+        for sx, sy in ((-1, -1), (1, -1), (1, 1), (-1, 1)): o = cyl(sx*(w+w2)/2, 4.5+sy*(w+w2)/2, z, z+1.08, .05, T2)
+        box(-w, w, 4.5-w-.03, 4.5-w+.03, z, z+.06, T2, 0); o = box(-w*1.35, w*1.35, -.025, .025, -.025, .025, T2, 0); o.location = (0, 4.5-w, z+.55); o.rotation_euler = (0, .82*(-1)**i, 0)
+    cyl(0, 4.5, 9.2, 12, .05, T2); boule(0, 4.5, 7.9, .35, mat('#ff4055', .3, 0, 12)); zone(0, 3.6, 7, 260, '#ff4055', 1, (0, 1, 1))
+    for i, z in enumerate((2.6, 4.2, 5.8)): bpy.ops.mesh.primitive_torus_add(major_radius=1.25-i*.22, minor_radius=.06, location=(0, 4.5, z)); bpy.context.object.data.materials.append(mat('#5fd0ff', .3, 0, 7)); zone(0, 3.0, z, 90, '#5fd0ff', 1, (0, 0, 0))
+    for s in (-1, 1): box(s*3-.6, s*3+.6, 4, 5.4, 0, 1.6, mat('#4a5468', .5, .4), .04); [box(s*3-.4, s*3+.4, 3.96, 4, .3+k*.3, .42+k*.3, mat('#1a2030', .6), 0) for k in range(4)]
+    zone(0, -5, 4, 190, '#9fb8ff', 3, (0, 3, 1.5)); camera(vise=2.5)
 r = sc.render; r.engine = 'CYCLES'; sc.cycles.samples = spp; sc.cycles.use_denoising = True; sc.cycles.max_bounces = 6; r.threads_mode = 'AUTO'
 r.resolution_x, r.resolution_y, r.resolution_percentage = 1188, 2112, ech; sc.view_settings.view_transform = 'AgX'; sc.view_settings.look = 'AgX - Medium High Contrast'; sc.view_settings.exposure = .3
 r.image_settings.file_format = 'PNG'; r.filepath = out; bpy.ops.render.render(write_still=True)

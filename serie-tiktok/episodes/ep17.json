@@ -1,0 +1,127 @@
+{
+ "numero": 17,
+ "titre": "DEUX PÈRES",
+ "repliques": [
+  {
+   "id": "01",
+   "qui": "NINO",
+   "texte": "L'un a un million de mensonges. L'autre, zéro. Et l'un des deux est mon père.",
+   "pause": 0.4
+  },
+  {
+   "id": "02",
+   "qui": "NINO",
+   "texte": "Léna connaît un laboratoire. Un test A.D.N.. Résultat en trois minutes.",
+   "pause": 0.35,
+   "ecrit": [
+    [
+     6,
+     6,
+     "ADN."
+    ]
+   ]
+  },
+  {
+   "id": "03",
+   "qui": "NINO",
+   "texte": "Un cheveu de Victor, pris sur son fauteuil. Un cheveu de Monsieur Zéro, dans son chapeau. Et ma salive.",
+   "pause": 0.4
+  },
+  {
+   "id": "04",
+   "qui": "LENA",
+   "texte": "C'est parti. Trois minutes, Nino. Respire.",
+   "pause": 0.4
+  },
+  {
+   "id": "05",
+   "qui": "NINO",
+   "texte": "Victor. Il a mes yeux. Il a ma peau. Il m'a cherché pendant vingt ans. Mais il ne m'a jamais dit pourquoi.",
+   "pause": 0.5
+  },
+  {
+   "id": "06",
+   "qui": "NINO",
+   "texte": "Monsieur Zéro. Il a épousé ma mère. Il a veillé sur moi. Et il ne sait même plus qui je suis.",
+   "pause": 0.5
+  },
+  {
+   "id": "07",
+   "qui": "LENA",
+   "texte": "Deux minutes.",
+   "pause": 0.4
+  },
+  {
+   "id": "08",
+   "qui": "NINO",
+   "texte": "J'appelle maman. Encore. Messagerie.",
+   "pause": 0.5
+  },
+  {
+   "id": "09",
+   "qui": "MAMAN",
+   "texte": "Vous êtes bien chez Rosa. Laissez un message. Et si c'est toi, Nino, mange quelque chose.",
+   "pause": 0.7
+  },
+  {
+   "id": "10",
+   "qui": "LENA",
+   "texte": "Une minute. Tu préfères lequel ?",
+   "pause": 0.7
+  },
+  {
+   "id": "11",
+   "qui": "NINO",
+   "texte": "Je ne sais pas. Et ça, c'est la vérité.",
+   "pause": 0.5
+  },
+  {
+   "id": "12",
+   "qui": "LENA",
+   "texte": "Tu sais, un père, c'est pas forcément un résultat de laboratoire.",
+   "pause": 0.4
+  },
+  {
+   "id": "13",
+   "qui": "NINO",
+   "texte": "La machine s'arrête. Une enveloppe nous attend. Fermée. Avec mon nom dessus.",
+   "pause": 0.4
+  },
+  {
+   "id": "14",
+   "qui": "NINO",
+   "texte": "Mes mains tremblent. Je déchire. J'ouvre.",
+   "pause": 0.7
+  },
+  {
+   "id": "15",
+   "qui": "NINO",
+   "texte": "Vide. Il n'y a rien dedans.",
+   "pause": 0.6
+  },
+  {
+   "id": "16",
+   "qui": "LENA",
+   "texte": "C'est impossible. Personne n'est entré !",
+   "pause": 0.4
+  },
+  {
+   "id": "17",
+   "qui": "NINO",
+   "texte": "Elle le croit. Mais la fenêtre est ouverte. Et par terre, il y a un fil de laine. Jaune.",
+   "pause": 0.7
+  },
+  {
+   "id": "18",
+   "qui": "NINO",
+   "texte": "Quelqu'un ne veut pas que je sache. Quelqu'un qui porte du jaune.",
+   "pause": 0.6
+  },
+  {
+   "id": "19",
+   "qui": "NINO",
+   "texte": "Et toi, t'es team Victor, ou team Zéro ?",
+   "pause": 1.8
+  }
+ ]
+}

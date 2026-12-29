@@ -1,0 +1,120 @@
+{
+ "numero": 12,
+ "titre": "LE FAUX COUPABLE",
+ "repliques": [
+  {
+   "id": "01",
+   "qui": "NINO",
+   "texte": "Il dit qu'il est innocent. Son chiffre ne bouge pas. Et il va prendre vingt ans de prison.",
+   "pause": 0.4
+  },
+  {
+   "id": "02",
+   "qui": "NINO",
+   "texte": "Je n'ai pas signé. J'ai dit à tout le monde que Duval mentait, et j'ai claqué la porte. Deux jours plus tard, Léna m'appelle.",
+   "pause": 0.4
+  },
+  {
+   "id": "03",
+   "qui": "LENA",
+   "texte": "L'immeuble de ta mère a brûlé cette nuit. Elle va bien ! Mais ils ont arrêté Karim, le gardien.",
+   "pause": 0.5
+  },
+  {
+   "id": "04",
+   "qui": "NINO",
+   "texte": "Au tribunal, tout le monde a déjà décidé. Sauf lui.",
+   "pause": 0.3
+  },
+  {
+   "id": "05",
+   "qui": "KARIM",
+   "texte": "Je n'ai pas allumé cet incendie ! Je le jure sur mes enfants !",
+   "pause": 0.5
+  },
+  {
+   "id": "06",
+   "qui": "NINO",
+   "texte": "Il dit vrai. Je suis le seul à le savoir. Et je n'ai aucune preuve.",
+   "pause": 0.4
+  },
+  {
+   "id": "07",
+   "qui": "NINO",
+   "texte": "Le témoin principal s'avance. C'est Duval.",
+   "pause": 0.3
+  },
+  {
+   "id": "08",
+   "qui": "DUVAL",
+   "texte": "Je l'ai vu, de mes yeux, avec un bidon d'essence !",
+   "pause": 0.8
+  },
+  {
+   "id": "09",
+   "qui": "NINO",
+   "texte": "Plus un. Je me lève. Il ment ! Cet homme ment !",
+   "pause": 0.4
+  },
+  {
+   "id": "10",
+   "qui": "P3",
+   "texte": "Et comment le savez-vous, jeune homme ?",
+   "pause": 0.5
+  },
+  {
+   "id": "11",
+   "qui": "NINO",
+   "texte": "Je le vois au-dessus de sa tête. Si je réponds ça, on m'enferme aussi.",
+   "pause": 0.5
+  },
+  {
+   "id": "12",
+   "qui": "NINO",
+   "texte": "Alors je réfléchis. Une seule question. Une seule, et il se trahit tout seul.",
+   "pause": 0.4
+  },
+  {
+   "id": "13",
+   "qui": "NINO",
+   "texte": "Monsieur Duval, de quelle couleur était ce bidon ?",
+   "pause": 0.4
+  },
+  {
+   "id": "14",
+   "qui": "DUVAL",
+   "texte": "Rouge ! Avec une poignée noire ! Je m'en souviens très bien !",
+   "pause": 0.5
+  },
+  {
+   "id": "15",
+   "qui": "LENA",
+   "texte": "Il dit vrai, monsieur le juge. On l'a retrouvé ce matin. Dans le coffre de sa voiture.",
+   "pause": 0.5
+  },
+  {
+   "id": "16",
+   "qui": "NINO",
+   "texte": "Karim est libre. Et Duval ne me regarde pas dans les yeux. Il regarde au-dessus de ma tête.",
+   "pause": 0.5
+  },
+  {
+   "id": "17",
+   "qui": "DUVAL",
+   "texte": "Joli chiffre, petit.",
+   "pause": 0.7
+  },
+  {
+   "id": "18",
+   "qui": "NINO",
+   "texte": "Lui aussi, il voit. Et il a vu le mien.",
+   "pause": 0.6
+  },
+  {
+   "id": "19",
+   "qui": "NINO",
+   "texte": "Et toi, à ma place, tu aurais parlé, ou tu te serais tu ?",
+   "pause": 1.8
+  }
+ ]
+}

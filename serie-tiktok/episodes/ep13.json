@@ -1,0 +1,135 @@
+{
+ "numero": 13,
+ "titre": "LA PRÉSIDENTE",
+ "repliques": [
+  {
+   "id": "01",
+   "qui": "NINO",
+   "texte": "Un million deux cent quatre mille mensonges. Le plus gros chiffre du pays. Et c'est elle qui nous dirige.",
+   "pause": 0.4,
+   "ecrit": [
+    [
+     0,
+     5,
+     "1 204 377"
+    ]
+   ]
+  },
+  {
+   "id": "02",
+   "qui": "NINO",
+   "texte": "Madame Faure. La Présidente. Ce soir, elle parle en direct. Et Léna m'a fait entrer.",
+   "pause": 0.35
+  },
+  {
+   "id": "03",
+   "qui": "LENA",
+   "texte": "À chaque mensonge, tu me fais un signe. Moi, je note tout.",
+   "pause": 0.4
+  },
+  {
+   "id": "04",
+   "qui": "FAURE",
+   "texte": "Mes chers compatriotes. Je pense à vous, chaque jour, chaque nuit.",
+   "pause": 0.7
+  },
+  {
+   "id": "05",
+   "qui": "FAURE",
+   "texte": "Les impôts vont baisser ! Les hôpitaux vont très bien ! Et je lis toutes vos lettres !",
+   "pause": 0.7
+  },
+  {
+   "id": "06",
+   "qui": "NINO",
+   "texte": "Plus un. Plus un. Plus un ! Le compteur s'affole. Léna n'a plus de place dans son carnet.",
+   "pause": 0.35
+  },
+  {
+   "id": "07",
+   "qui": "FAURE",
+   "texte": "Moi, présidente, je n'ai jamais pris un seul centime !",
+   "pause": 0.8
+  },
+  {
+   "id": "08",
+   "qui": "NINO",
+   "texte": "Mais ça, tout le monde s'en doute. Ce n'est pas un scoop. Alors Léna lève la main.",
+   "pause": 0.4
+  },
+  {
+   "id": "09",
+   "qui": "LENA",
+   "texte": "Madame la Présidente ! Que savez-vous des douze disparus ?",
+   "pause": 0.5
+  },
+  {
+   "id": "10",
+   "qui": "NINO",
+   "texte": "Son sourire disparaît. Une demi-seconde. Pas plus.",
+   "pause": 0.4
+  },
+  {
+   "id": "11",
+   "qui": "FAURE",
+   "texte": "Quels disparus ?",
+   "pause": 0.9
+  },
+  {
+   "id": "12",
+   "qui": "LENA",
+   "texte": "Et de la société Véritasse ?",
+   "pause": 0.5,
+   "ecrit": [
+    [
+     4,
+     4,
+     "Veritas"
+    ]
+   ]
+  },
+  {
+   "id": "13",
+   "qui": "FAURE",
+   "texte": "Je n'ai absolument aucun lien avec Véritasse.",
+   "pause": 1,
+   "ecrit": [
+    [
+     6,
+     6,
+     "Veritas."
+    ]
+   ]
+  },
+  {
+   "id": "14",
+   "qui": "NINO",
+   "texte": "Plus un. Elle les connaît. Elle les protège.",
+   "pause": 0.5
+  },
+  {
+   "id": "15",
+   "qui": "NINO",
+   "texte": "Et derrière elle, dans l'ombre du rideau, il y a quelqu'un. Mon père.",
+   "pause": 0.5
+  },
+  {
+   "id": "16",
+   "qui": "NINO",
+   "texte": "Il me voit. Il ne se cache même pas. Il pose un doigt sur ses lèvres.",
+   "pause": 0.5
+  },
+  {
+   "id": "17",
+   "qui": "LENA",
+   "texte": "On a de quoi tous les faire tomber. Mais si je publie, ils sauront que c'est toi.",
+   "pause": 0.5
+  },
+  {
+   "id": "18",
+   "qui": "NINO",
+   "texte": "Et toi, tu balances tout, ou tu te protèges ?",
+   "pause": 1.8
+  }
+ ]
+}

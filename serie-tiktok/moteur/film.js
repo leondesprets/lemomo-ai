@@ -9,9 +9,9 @@ const cal = JSON.parse(fs.readFileSync(path.join(trav, 'calage.json'))); const D
 const clamp = (x, a = 0, b = 1) => Math.min(b, Math.max(a, x)), lerp = (a, b, k) => a + (b - a) * k;
 const doux = k => { k = clamp(k); return k * k * (3 - 2 * k); };
 const pop = k => { k = clamp(k); return k >= 1 ? 1 : 1 + 2.7 * Math.pow(k - 1, 3) + 1.7 * Math.pow(k - 1, 2); };  // dépasse puis revient
-const nb = n => String(Math.round(n)).replace(/\B(?=(\d{3})+(?!\d))/g, ' ');
+const nb = n => typeof n === 'string' ? n : String(Math.round(n)).replace(/\B(?=(\d{3})+(?!\d))/g, ' ');
 const ligne = id => cal.lignes.find(l => l.id === id), mot = (id, i) => ligne(id).mots[i][1];
-const COUL = { NINO: OR, ZAK: '#b9f24a', PATRON: '#d9a2ff', MAMAN: '#ff9cc0', ZERO: '#bfe8ff', VICTOR: '#ff9d3c', HOTESSE: '#ff8fbd' };
+const COUL = { NINO: OR, ZAK: '#b9f24a', PATRON: '#d9a2ff', MAMAN: '#ff9cc0', ZERO: '#bfe8ff', VICTOR: '#ff9d3c', HOTESSE: '#ff8fbd', LENA: '#ff9a86', FAURE: '#dfe6f5', ANIM: '#7fe3f7', IRIS: '#c3cdff', DUVAL: '#ffbe8a', KARIM: '#e8c08f', GARDE: '#c9c3b4', P1: '#ffb45e', P2: '#ff9a8c', P3: '#a9c4ff' };
 
 class Plan {   // boîte à outils passée à chaque scène
   constructor(c, t, a, b, img) { Object.assign(this, { c, t, t0: a, t1: b, k: (t - a) / (b - a), e: t - a, img }); this.sec = 0; this.cam = { z: 1, x: 0, y: 0 }; }

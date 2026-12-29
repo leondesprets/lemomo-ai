@@ -1,0 +1,18 @@
+module.exports = require('../moteur/regie')(21, 'LE TROISIÈME MENSONGE', { MAMAN: 2, ZERO: 0, GARDE: 8840, VICTOR: 1000000 }, [
+  ['NINO', "J'ai retrouvé maman. Et son chiffre est passé à trois.", .4, [{ f: 'labo', q: 'MAMAN:triste', te: 'nuit', plus: ['MAMAN', 'trois'] }], { m: 'menace' }],
+  ['NINO', "Monsieur Zéro l'avait cachée là où personne ne cherche. Dans la tour. Juste sous les pieds de mon père.", .4, [{ f: 'tour', fl: 0, z: [1, 1.15], pluie: 120, amb: 'pluie' }, { a: 'Juste', f: 'hall', q: 'NINO:peur', marche: 9, te: 'nuit' }], { m: 'enquete' }],
+  ['NINO', "J'arrive en courant. Mais je ne suis pas seul. Un garde m'a suivi.", .4, [{ f: 'hall', q: 'NINO:choc+GARDE:dur', te: 'nuit', nc: 1, boum: 'Un' }]],
+  ['GARDE', "Madame ! Vous connaissez ce garçon ?", .7, [{ f: 'labo', q: 'GARDE:dur+MAMAN:choc', te: 'nuit', mets: { MAMAN: 2 } }], { m: 'menace' }],
+  ['NINO', "Elle me regarde. Si elle dit oui, ils m'emmènent.", .5, [{ f: 'labo', q: 'NINO:peur+MAMAN:peur', te: 'nuit', amb: 'coeur' }]],
+  ['MAMAN', "Non. Je n'ai jamais vu ce garçon de ma vie.", 1.1, [{ f: 'labo', q: 'MAMAN:dur', gc: 1, te: 'nuit', z: [1, 1.24], plus: ['MAMAN', '$+.2'] }], { m: 'silence' }],
+  ['NINO', "Plus un. Trois. Le garde hausse les épaules, et il s'en va.", .4, [{ f: 'labo', q: 'NINO:triste', te: 'nuit' }], { m: 'triste' }],
+  ['NINO', "Le mensonge le plus dur de sa vie. Et il vient de me sauver.", .5, [{ f: 'labo', q: 'NINO:content+MAMAN:triste', te: 'nuit', halo: 'or' }]],
+  ['MAMAN', "Pardon, mon chéri. Je viens de perdre un souvenir de toi. Et je ne sais même pas lequel.", .6, [{ f: 'labo', q: 'MAMAN:triste', te: 'violet', pil: ['UN SOUVENIR EN MOINS', 'souvenir', 'violet'] }]],
+  ['NINO', "Elle sort une feuille de sa poche. Le test. La fenêtre, le fil jaune : c'était elle. C'est qui, mon père ?", .5, [{ f: 'labo', q: 'MAMAN:triste', main: { MAMAN: 'lettre' }, te: 'nuit' }, { a: "C'est#1", f: 'labo', q: 'NINO:dur+MAMAN:triste', te: 'nuit' }], { m: 'enquete' }],
+  ['MAMAN', "Victor. Mais la nuit où je me suis enfuie, celui qui nous a sauvés, c'est Gabriel. Mon premier mari.", .5, [{ f: 'labo', q: 'MAMAN:ok', te: 'nuit', pil: ['TON PÈRE : VICTOR', 0, 'orange'] }, { a: 'celui', f: 'rue', q: 'ZERO:ok+MAMAN:peur', nc: 1, te: 'sepia', pluie: 200, amb: 'pluie' }]],
+  ['MAMAN', "Il a menti à Victor, pendant des années, pour nous protéger. Il a oublié son nom. Il m'a oubliée, moi.", .7, [{ f: 'bureau', q: 'ZERO:ok+VICTOR:dur', nc: 1, te: 'sepia' }, { a: 'Il#2', f: 'voiture', q: 'ZERO:ok', te: 'nuit', gc: 1 }], { m: 'triste' }],
+  ['NINO', "Attends, maman. Les souvenirs qui s'effacent. Je ne t'en ai jamais parlé. Comment tu sais ?", .5, [{ f: 'labo', q: 'NINO:louche', te: 'nuit', z: [1.05, 1.24] }], { m: 'menace' }],
+  ['NINO', "Elle relève ses cheveux. Et là, sur sa tempe, il y a une toute petite cicatrice. Un éclair.", .6, [{ f: 'labo', q: 'MAMAN:triste', te: 'nuit', nc: 1, z: [1.1, 1.32], cam: [-60, 40], amb: 'coeur', dessin: (p, T) => { const k = p.pop(p.apres(T('cicatrice'), .35)); if (k <= 0) return; const c = p.c; c.save(); c.translate(690, 905); c.scale(1.35 * k, 1.35 * k); p.P.poly(c, [[-4, -52], [36, -52], [14, -12], [40, -12], [-22, 56], [-6, 6], [-32, 6]]); c.shadowColor = '#ffe34d'; c.shadowBlur = 40 + 20 * Math.sin(p.t * 9); p.P.trait(c, '#ffe34d', 9); c.restore(); }, sfx: [['zap', 'cicatrice', .4]] }]],
+  ['MAMAN', "La même foudre que ton père. Vingt ans que je vois les chiffres, Nino. Même le tien.", .9, [{ f: 'labo', q: 'MAMAN:ok', gc: 1, te: 'nuit', boum: '$', z: [1.04, 1.22] }]],
+  ['NINO', "Et toi, tu savais qu'elle savait ?", 1.8, [{ f: 'labo', q: 'NINO:choc+MAMAN:triste', te: 'nuit', carte: [["A : JE L'AVAIS VU", 'vert'], ['B : PAS DU TOUT', 'rouge'], 0] }]],
+]);

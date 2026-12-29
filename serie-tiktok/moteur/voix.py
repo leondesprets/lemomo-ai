@@ -11,12 +11,12 @@ def tts():
     c = so.OfflineTtsSupertonicModelConfig(**{k: f'{d}/{k}.int8.onnx' for k in
         ('duration_predictor', 'text_encoder', 'vector_estimator', 'vocoder')},
         tts_json=f'{d}/tts.json', unicode_indexer=f'{d}/unicode_indexer.bin', voice_style=f'{d}/voice.bin')
-    return so.OfflineTts(so.OfflineTtsConfig(model=so.OfflineTtsModelConfig(supertonic=c, num_threads=4)))
+    return so.OfflineTts(so.OfflineTtsConfig(model=so.OfflineTtsModelConfig(supertonic=c, num_threads=int(os.environ.get('FILS', 4)))))
 
 def asr():
     d = glob.glob(f'{MOD}/*parakeet*')[0]; g = lambda p: glob.glob(f'{d}/{p}*.onnx')[0]
     return so.OfflineRecognizer.from_transducer(g('encoder'), g('decoder'), g('joiner'), f'{d}/tokens.txt',
-                                                num_threads=4, model_type='nemo_transducer')
+                                                num_threads=int(os.environ.get('FILS', 4)), model_type='nemo_transducer')
 
 def ecoute(R, x):
     y = np.interp(np.arange(0, len(x), SR / 16000), np.arange(len(x)), x).astype('float32')
@@ -67,9 +67,12 @@ def main(ep, out):
             attendu = [norm(m) for m in r['texte'].split() if norm(m)]
             for essai in range(4):   # plusieurs prises, on garde la mieux articulée
                 g = so.GenerationConfig(); g.sid = c['voix']; g.num_steps = 24
-                g.speed = r.get('vitesse', c['vitesse']); g.extra = {'lang': 'fr'}
-                x = rogne(np.array(T.generate(r['texte'], g).samples, 'float32')); txt, w = ecoute(R, x)
+                ton = c.get('ton', 1); g.speed = r.get('vitesse', c['vitesse']) / ton; g.extra = {'lang': 'fr'}
+                x = np.array(T.generate(r['texte'], g).samples, 'float32')
+                if ton != 1: x = np.interp(np.arange(0, len(x) - 1, ton), np.arange(len(x)), x).astype('float32')   # voix plus grave ou plus aiguë
+                x = rogne(x); txt, w = ecoute(R, x)
                 s = difflib.SequenceMatcher(None, attendu, [norm(q) for q, _ in w]).ratio()
+                if best is not None and abs(s - best[0]) < .02: break   # même résultat deux fois : l'écart vient de l'écriture (chiffres), pas de la voix
                 if best is None or s > best[0]: best = (s, x, txt, w)
                 if s > .97: break
             s, x, txt, w = best; acc.append(s)

@@ -1,0 +1,146 @@
+{
+ "numero": 10,
+ "titre": "L'AVEU DE ZAK",
+ "repliques": [
+  {
+   "id": "01",
+   "qui": "NINO",
+   "texte": "Mon meilleur pote est payé pour être mon ami. Cinquante euros par semaine. Depuis le cé pé.",
+   "pause": 0.4,
+   "ecrit": [
+    [
+     9,
+     10,
+     "50 €"
+    ],
+    [
+     15,
+     16,
+     "CP."
+    ]
+   ]
+  },
+  {
+   "id": "02",
+   "qui": "NINO",
+   "texte": "C'est lui qui me l'a dit. Ce soir, sur le terrain où on a tout partagé.",
+   "pause": 0.4
+  },
+  {
+   "id": "03",
+   "qui": "ZAK",
+   "texte": "Je savais que tu viendrais. Vas-y, pose tes questions. Je mens plus.",
+   "pause": 0.5
+  },
+  {
+   "id": "04",
+   "qui": "NINO",
+   "texte": "Qui te paie ?",
+   "pause": 0.4
+  },
+  {
+   "id": "05",
+   "qui": "ZAK",
+   "texte": "Le type au chapeau. Un billet de cinquante, chaque lundi, dans ma boîte aux lettres.",
+   "pause": 0.4
+  },
+  {
+   "id": "06",
+   "qui": "NINO",
+   "texte": "Pour faire quoi ?",
+   "pause": 0.4
+  },
+  {
+   "id": "07",
+   "qui": "ZAK",
+   "texte": "Être ton pote. Veiller sur toi. Et le prévenir, si un jour il y avait de l'orage.",
+   "pause": 0.5
+  },
+  {
+   "id": "08",
+   "qui": "NINO",
+   "texte": "De l'orage. Il savait. Depuis quatorze ans, il savait.",
+   "pause": 0.5
+  },
+  {
+   "id": "09",
+   "qui": "NINO",
+   "texte": "J'ai fait le calcul. Notre amitié, ça fait trente-six mille quatre cents euros.",
+   "pause": 0.6,
+   "ecrit": [
+    [
+     8,
+     12,
+     "36 400 €."
+    ]
+   ]
+  },
+  {
+   "id": "10",
+   "qui": "ZAK",
+   "texte": "Au début, c'était pour l'argent, je te jure. J'avais six ans, je voulais des bonbons.",
+   "pause": 0.4
+  },
+  {
+   "id": "11",
+   "qui": "ZAK",
+   "texte": "Mais ça fait dix ans que je touche plus à ces billets. Regarde.",
+   "pause": 0.4
+  },
+  {
+   "id": "12",
+   "qui": "NINO",
+   "texte": "Il ouvre son sac. Des enveloppes. Des centaines d'enveloppes. Toutes fermées.",
+   "pause": 0.5
+  },
+  {
+   "id": "13",
+   "qui": "ZAK",
+   "texte": "Je suis resté parce que t'es mon frère.",
+   "pause": 1
+  },
+  {
+   "id": "14",
+   "qui": "NINO",
+   "texte": "Je regarde son chiffre. Il ne bouge pas.",
+   "pause": 0.6
+  },
+  {
+   "id": "15",
+   "qui": "NINO",
+   "texte": "L'autre soir, le mensonge, ce n'était pas : t'es mon frère. C'était : je te cache rien.",
+   "pause": 0.5
+  },
+  {
+   "id": "16",
+   "qui": "NINO",
+   "texte": "Je veux lui dire que je lui pardonne. Mais mon téléphone sonne. Je me retourne. Deux secondes.",
+   "pause": 0.4
+  },
+  {
+   "id": "17",
+   "qui": "NINO",
+   "texte": "Le terrain est vide. Il ne reste que son bonnet.",
+   "pause": 0.5
+  },
+  {
+   "id": "18",
+   "qui": "NINO",
+   "texte": "Et au loin, une camionnette noire. Véritasse.",
+   "pause": 0.6,
+   "ecrit": [
+    [
+     6,
+     6,
+     "Veritas."
+    ]
+   ]
+  },
+  {
+   "id": "19",
+   "qui": "NINO",
+   "texte": "Et toi, tu lui aurais pardonné ?",
+   "pause": 1.8
+  }
+ ]
+}

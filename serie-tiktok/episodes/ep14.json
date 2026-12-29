@@ -1,0 +1,139 @@
+{
+ "numero": 14,
+ "titre": "EN DIRECT",
+ "repliques": [
+  {
+   "id": "01",
+   "qui": "NINO",
+   "texte": "J'ai soixante secondes, en direct à la télé, pour prouver mon don à tout le pays.",
+   "pause": 0.4,
+   "ecrit": [
+    [
+     1,
+     1,
+     "60"
+    ]
+   ]
+  },
+  {
+   "id": "02",
+   "qui": "NINO",
+   "texte": "Personne n'a cru l'article de Léna. Alors la télé m'a invité. Pour se moquer de moi.",
+   "pause": 0.35
+  },
+  {
+   "id": "03",
+   "qui": "ANIM",
+   "texte": "Voici Nino, le livreur qui voit les mensonges ! Dix invités, dix phrases. C'est parti !",
+   "pause": 0.4
+  },
+  {
+   "id": "04",
+   "qui": "P1",
+   "texte": "J'ai trois enfants !",
+   "pause": 0.25
+  },
+  {
+   "id": "05",
+   "qui": "NINO",
+   "texte": "Faux.",
+   "pause": 0.3
+  },
+  {
+   "id": "06",
+   "qui": "P2",
+   "texte": "J'ai déjà volé un vélo.",
+   "pause": 0.25
+  },
+  {
+   "id": "07",
+   "qui": "NINO",
+   "texte": "Vrai.",
+   "pause": 0.3
+  },
+  {
+   "id": "08",
+   "qui": "P3",
+   "texte": "Je n'ai pas peur du noir !",
+   "pause": 0.25
+  },
+  {
+   "id": "09",
+   "qui": "NINO",
+   "texte": "Faux. Vrai. Faux. Vrai. Je n'hésite jamais. Le public ne rit plus.",
+   "pause": 0.4
+  },
+  {
+   "id": "10",
+   "qui": "P2",
+   "texte": "J'adore votre émission !",
+   "pause": 0.25
+  },
+  {
+   "id": "11",
+   "qui": "NINO",
+   "texte": "Faux. Désolé.",
+   "pause": 0.3
+  },
+  {
+   "id": "12",
+   "qui": "ANIM",
+   "texte": "Dix sur dix ! C'est... C'est impossible !",
+   "pause": 0.5
+  },
+  {
+   "id": "13",
+   "qui": "NINO",
+   "texte": "Dix millions de personnes regardent. En une minute, tout le pays connaît mon visage.",
+   "pause": 0.4
+  },
+  {
+   "id": "14",
+   "qui": "ANIM",
+   "texte": "Une dernière question, Nino. Et vous ? Avez-vous déjà menti ?",
+   "pause": 0.9
+  },
+  {
+   "id": "15",
+   "qui": "NINO",
+   "texte": "Silence. Si je dis non, c'est un mensonge. Un énorme mensonge.",
+   "pause": 0.4
+  },
+  {
+   "id": "16",
+   "qui": "NINO",
+   "texte": "Et plus le mensonge est gros, plus le souvenir est grand. Je sais déjà lequel va partir. Le visage de maman.",
+   "pause": 0.5
+  },
+  {
+   "id": "17",
+   "qui": "NINO",
+   "texte": "Mais si je dis oui, est-ce qu'ils vont encore me croire ?",
+   "pause": 0.4
+  },
+  {
+   "id": "18",
+   "qui": "ANIM",
+   "texte": "Nino ? On attend votre réponse.",
+   "pause": 0.4
+  },
+  {
+   "id": "19",
+   "qui": "NINO",
+   "texte": "Et là, au dernier rang, un homme en noir se lève. Il secoue la tête. Non. Ne mens pas.",
+   "pause": 0.5
+  },
+  {
+   "id": "20",
+   "qui": "NINO",
+   "texte": "J'ouvre la bouche.",
+   "pause": 0.8
+  },
+  {
+   "id": "21",
+   "qui": "NINO",
+   "texte": "Et toi, tu réponds quoi ? Oui, ou non ?",
+   "pause": 1.8
+  }
+ ]
+}
