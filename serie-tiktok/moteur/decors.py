@@ -218,6 +218,20 @@ elif nom == 'bureau':
         for k in range(5): box(min(s*2.88, s*3.4), max(s*2.88, s*3.4), 3.8, 3.9, .3+k*.8, .36+k*.8, Or, 0); [box(s*3.2-.26+j*.08, s*3.2-.2+j*.08, 3.75, 3.9, .36+k*.8, .36+k*.8+random.uniform(.35, .58), mat(random.choice(['#a11d2b', '#2f7a6a', '#d9a23a', '#2467a9']), .6), 0) for j in range(7)]
         zone(s*2.6, 3.2, 3.8, 45, '#ffbf70', .4)
     zone(0, -5, 4.8, 260, '#ffd3a0', 3, (0, 1, 1)); zone(0, 4, 4.8, 160, '#8fb0ff', 3, (0, 0, 0)); camera(vise=1.9, net=7, ouv=1.8)
+elif nom == 'tribunal':
+    monde('#5a4a3a', .3); B = mat('#6b3a20', .3, bump=.08); B2 = mat('#4c2715', .35); Or = mat('#e0b050', .2, .95); P = mat('#e8dcc4', .8); box(-6, 6, -8, 8, -.1, 0, motif('#e6d8bd', '#8a5a3a', 1.1, r=.15), 0); box(-6, 6, 7, 7.2, 0, 9, P, 0)
+    for i in range(12): box(-5.5+i*.92, -4.64+i*.92, 6.85, 7, .2, 3.2, B, .04)
+    box(-6, 6, 6.8, 7, 3.2, 3.4, B2)
+    for s in (-1, 1):
+        box(min(s*4, s*4.2), max(s*4, s*4.2), -8, 7, 0, 9, P, 0)
+        for y in (0, 3.2, 6.2): cyl(s*3.6, y, .4, 7.4, .3, mat('#f2e9d8', .4)); box(s*3.6-.42, s*3.6+.42, y-.42, y+.42, 0, .4, P); box(s*3.6-.42, s*3.6+.42, y-.42, y+.42, 7.4, 7.7, Or)
+        for y in (1.6, 4.7): box(min(s*3.96, s*4), max(s*3.96, s*4), y-.6, y+.6, 2, 6.6, mat('#ffe9bd', .5, 0, 3), 0)
+    box(-2.6, 2.6, 4.6, 5.8, 0, 2.0, B, .05); box(-2.8, 2.8, 4.45, 5.9, 2.0, 2.15, B2, .03); box(-.8, .8, 5.6, 6, 2.1, 4.6, mat('#8c1c26', .5), .08); box(-.95, .95, 5.75, 6.1, 1.9, 4.8, B2, .05)
+    # balance de la justice
+    cyl(0, 6.7, 5.0, 6.9, .05, Or); boule(0, 6.7, 6.95, .12, Or); box(-1.0, 1.0, 6.67, 6.73, 6.55, 6.62, Or)
+    for s in (-1, 1): [cyl(s*.95+d, 6.7, 5.75, 6.55, .012, Or) for d in (-.22, .22)]; cyl(s*.95, 6.7, 5.62, 5.75, .18, Or, .36)
+    for s in (-1, 1): box(s*2.2-.9, s*2.2+.9, 2.2, 2.9, 0, 1.1, B, .04)
+    zone(-3, 0, 7, 420, '#ffdca0', 2, (0, 5, 1)); zone(0, -5, 5, 260, '#ffe2b8', 3, (0, 3, 1)); camera(vise=2.2, ouv=2.2)
 r = sc.render; r.engine = 'CYCLES'; sc.cycles.samples = spp; sc.cycles.use_denoising = True; sc.cycles.max_bounces = 6; r.threads_mode = 'AUTO'
 r.resolution_x, r.resolution_y, r.resolution_percentage = 1188, 2112, ech; sc.view_settings.view_transform = 'AgX'; sc.view_settings.look = 'AgX - Medium High Contrast'; sc.view_settings.exposure = .3
 r.image_settings.file_format = 'PNG'; r.filepath = out; bpy.ops.render.render(write_still=True)

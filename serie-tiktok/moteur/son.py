@@ -66,7 +66,7 @@ for a, b, st in J['musique']:
 ir = bruit(1.4) * np.exp(-T(1.4) * 4.5); ir = filt(ir, 4000) / np.sqrt((ir**2).sum()); mouille = lambda x, g: x + g * fftconvolve(x, ir)[:N]
 # la musique s'efface sous la voix
 e = np.convolve(np.abs(v), np.ones(SR // 8) / (SR // 8), 'same'); duck = 1 - .52 * np.clip(e / .045, 0, 1); duck = np.convolve(duck, np.ones(SR // 10) / (SR // 10), 'same')
-fondm = mouille(mus, .3) * .23 * duck + amb * .5 * (.45 + .55 * duck) + .85 * mouille(sfx, .22) * (.6 + .4 * duck)
+fondm = mouille(mus, .3) * .19 * duck + amb * .5 * (.45 + .55 * duck) + .85 * mouille(sfx, .22) * (.6 + .4 * duck)
 L = v * .95 + fondm; R = v * .95 + np.roll(fondm, 330) * .97
 y = np.tanh(np.stack([L, R], 1) * 1.35) / 1.2; f = int(.35 * SR); y[-f:] *= np.linspace(1, 0, f)[:, None]
 sf.write(out, y.astype('float32'), SR); print('voix/fond dB', round(20*np.log10(np.sqrt((v[np.abs(v)>.01]**2).mean())/np.sqrt((fondm**2).mean())), 1))

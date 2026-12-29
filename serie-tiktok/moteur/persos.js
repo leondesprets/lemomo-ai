@@ -8,6 +8,7 @@ const CAST = {
   ZERO:   { peau: ['#f4f1ea', '#b9b6c0'], iris: '#14121a', haut: ['#2c2b38', '#0f0e15'], manche: '#22212c', jambe: '#0c0b10', larg: 168, haut_t: 400, tete: 'zero' },
   VICTOR: { peau: ['#5fe9e4', '#1b9fb0'], iris: '#ff9d1e', haut: ['#3b4370', '#1d2240'], manche: '#323961', jambe: '#171a2c', larg: 188, haut_t: 330, tete: 'victor' },
   HOTESSE:{ peau: ['#ffd76b', '#eba92c'], iris: '#d8367a', haut: ['#f04f8c', '#b8245f'], manche: '#e0437d', jambe: '#33203f', larg: 140, haut_t: 320, tete: 'hotesse' },
+  BEBE:   { peau: ['#7ff2ee', '#35bfc9'], iris: '#ff9d1e', haut: ['#fff6e0', '#e6d3a8'], manche: '#fff0cf', jambe: '#fff6e0', larg: 120, haut_t: 170, tete: 'bebe' },
   P1:     { peau: ['#ffb45e', '#e07f22'], iris: '#3a5bd0', haut: ['#3a7be0', '#2453a8'], manche: '#326fd0', jambe: '#26304a', larg: 150, haut_t: 300, tete: 'oeuf' },
   P2:     { peau: ['#ff7d6b', '#d1453a'], iris: '#1d8a6a', haut: ['#35b07a', '#1f7a53'], manche: '#2fa070', jambe: '#3b2f4d', larg: 140, haut_t: 330, tete: 'long' },
   P3:     { peau: ['#8fb4ff', '#4e76d6'], iris: '#d0482a', haut: ['#e9e2d4', '#b8ae9c'], manche: '#ddd4c4', jambe: '#4a3a30', larg: 185, haut_t: 290, tete: 'rond' },
@@ -113,6 +114,12 @@ const TETES = {
     yeux(c, o, { iris: K.iris, ey: -8, r: 52, sourcil: '#16223c', lid: K.peau[1], ex: 74 }); bouche(c, o, 116, 62);
     ell(c, 0, 46, 24, 19); trait(c, '#17949f', 9); c.beginPath(); c.moveTo(0, 74); c.bezierCurveTo(30, 58, 90, 66, 122, 100); c.bezierCurveTo(80, 116, 36, 112, 0, 94); c.bezierCurveTo(-36, 112, -80, 116, -122, 100); c.bezierCurveTo(-90, 66, -30, 58, 0, 74); c.closePath(); trait(c, '#16223c', 9);
   },
+  bebe(c, o, K) {
+    c.beginPath(); c.moveTo(0, -160); c.bezierCurveTo(-70, -250, 60, -270, 34, -196); c.strokeStyle = NOIR; c.lineWidth = 26; c.stroke(); c.strokeStyle = '#ffb52e'; c.lineWidth = 11; c.stroke();
+    for (const s of [-1, 1]) { ell(c, s * 172, 24, 30, 38); trait(c, K.peau[1]); } rr(c, -168, -165, 336, 330, 130); trait(c, grad(c, -165, 165, K.peau));
+    for (const s of [-1, 1]) { ell(c, s * 116, 74, 34, 22); c.fillStyle = 'rgba(255,90,140,.4)'; c.fill(); }
+    yeux(c, o, { iris: K.iris, ey: 0, r: 56, ex: 74, sans: true, lid: K.peau[1] }); ell(c, 0, 100, 50, 36); trait(c, '#ff6f91', 10); ell(c, 0, 100, 20, 20); trait(c, '#ffd23c', 8);
+  },
   hotesse(c, o, K) {
     ell(c, 0, -20, 186, 196); trait(c, '#d8362f'); for (const s of [-1, 1]) { rr(c, s * 150 - 42, -40, 84, 200, 42); trait(c, '#d8362f'); }
     ell(c, 0, 0, 146, 168); trait(c, grad(c, -160, 160, K.peau)); c.beginPath(); c.moveTo(-148, -20); c.bezierCurveTo(-150, -200, 150, -200, 148, -20); c.bezierCurveTo(90, -104, 10, -110, -30, -128); c.bezierCurveTo(-60, -90, -120, -70, -148, -20); c.closePath(); trait(c, '#d8362f', 10);
@@ -155,10 +162,10 @@ function perso(c, nom, o) {
   if (o.devant) ['g', 'd'].forEach(faire);
   if (o.objet) { c.save(); o.objet(c, M, yh); c.restore(); }
   // tête
-  const ht = { nino: 172, zak: 162, patron: 180, maman: 168, zero: 208, victor: 182, hotesse: 168, oeuf: 172, long: 188, rond: 162 }[K.tete];
+  const ht = { nino: 172, zak: 162, patron: 180, maman: 168, zero: 208, bebe: 165, victor: 182, hotesse: 168, oeuf: 172, long: 188, rond: 162 }[K.tete];
   rr(c, -36, yh - 34, 72, 60, 10); trait(c, K.peau[1], 11);
   const hy = yh - 16 - ht + resp * .5 - o.parle * 12; c.save(); c.translate(0, hy); c.rotate(Math.sin(t * 1.7 + nom.length) * .022 + o.parle * .03 * Math.sin(t * 9) + (o.tilt || 0)); TETES[K.tete](c, o, K); c.restore(); c.restore();
-  const top = { nino: o.foudre ? 335 : 250, zak: 320, patron: 420, maman: 342, zero: 334, victor: 264, hotesse: 220, oeuf: 226, long: 215, rond: 168 }[K.tete];
+  const top = { nino: o.foudre ? 335 : 250, zak: 320, patron: 420, maman: 342, zero: 334, bebe: 250, victor: 264, hotesse: 220, oeuf: 226, long: 215, rond: 168 }[K.tete];
   return { x: o.x + Math.sin(o.pench) * 700 * o.s, y: o.y + (saut + hy - top) * o.s, tete: o.y + (saut + hy) * o.s };
 }
 module.exports = { perso, rr, trait, poly, ell, grad, NOIR, CAST };
