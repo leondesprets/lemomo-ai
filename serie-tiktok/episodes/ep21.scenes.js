@@ -1,5 +1,6 @@
 module.exports = require('../moteur/regie')(21, 'LE TROISIÈME MENSONGE', { MAMAN: 2, ZERO: 0, GARDE: 8840, VICTOR: 1000000 }, [
   ['NINO', "J'ai retrouvé maman. Et son chiffre est passé à trois.", .4, [{ f: 'labo', q: 'MAMAN:triste', te: 'nuit', plus: ['MAMAN', 'trois'] }], { m: 'menace' }],
+  ['NINO', "Demain, à minuit, l'antenne s'allume pour toujours. Avant ça, je dois la revoir. Et savoir qui est mon père.", .4, [{ f: 'antenne', fl: 2, z: [1, 1.15] }, { a: 'Avant', f: 'rue', q: 'NINO:dur', marche: 8, te: 'nuit' }]],
   ['NINO', "Monsieur Zéro l'avait cachée là où personne ne cherche. Dans la tour. Juste sous les pieds de mon père.", .4, [{ f: 'tour', fl: 0, z: [1, 1.15], pluie: 120, amb: 'pluie' }, { a: 'Juste', f: 'hall', q: 'NINO:peur', marche: 9, te: 'nuit' }], { m: 'enquete' }],
   ['NINO', "J'arrive en courant. Mais je ne suis pas seul. Un garde m'a suivi.", .4, [{ f: 'hall', q: 'NINO:choc+GARDE:dur', te: 'nuit', nc: 1, boum: 'Un' }]],
   ['GARDE', "Madame ! Vous connaissez ce garçon ?", .7, [{ f: 'labo', q: 'GARDE:dur+MAMAN:choc', te: 'nuit', mets: { MAMAN: 2 } }], { m: 'menace' }],

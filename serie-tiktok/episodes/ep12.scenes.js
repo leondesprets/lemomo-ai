@@ -1,7 +1,7 @@
 module.exports = require('../moteur/regie')(12, 'LE FAUX COUPABLE', { KARIM: 1904, DUVAL: 31252, LENA: 212, P3: 2210 }, [
   ['NINO', "Il dit qu'il est innocent. Son chiffre ne bouge pas. Et il va prendre vingt ans de prison.", .4, [{ f: 'tribunal', q: 'KARIM:triste', z: [1, 1.14] }], { m: 'menace' }],
   ['NINO', "Je n'ai pas signé. J'ai dit à tout le monde que Duval mentait, et j'ai claqué la porte. Deux jours plus tard, Léna m'appelle.", .4, [{ f: 'bureau', q: 'NINO:dur+DUVAL:choc' }, { a: 'Deux', f: 'salon', q: 'NINO:ok', main: { NINO: 'tel' } }], { m: 'enquete' }],
-  ['LENA', "L'immeuble de ta mère a brûlé cette nuit. Elle va bien ! Mais ils ont arrêté Karim, le gardien.", .5, [{ f: 'rue', q: 'LENA:peur', te: 'feu', braises: 40 }], { m: 'menace' }],
+  ['LENA', "Quelqu'un a mis le feu à la cave de ta mère, cette nuit. Elle va bien ! Mais ils ont arrêté Karim, le gardien de l'immeuble.", .5, [{ f: 'rue', q: 'LENA:peur', te: 'feu', braises: 40 }], { m: 'menace' }],
   ['NINO', "Au tribunal, tout le monde a déjà décidé. Sauf lui.", .3, [{ f: 'tribunal', z: [1, 1.15], fl: 2, foule: { n: 5, h: 'dur', y: 1560, s: .62 } }]],
   ['KARIM', "Je n'ai pas allumé cet incendie ! Je le jure sur mes enfants !", .5, [{ f: 'tribunal', q: 'KARIM:peur', gc: 1, vrai: '$+.05' }]],
   ['NINO', "Il dit vrai. Je suis le seul à le savoir. Et je n'ai aucune preuve.", .4, [{ f: 'tribunal', q: 'NINO:triste' }], { m: 'triste' }],

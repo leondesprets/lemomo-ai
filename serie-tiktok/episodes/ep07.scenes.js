@@ -2,7 +2,7 @@ const bras = (p, T, L) => { const c = p.c, P = p.P, e = p.doux(p.apres(p.t0, .4)
   [['NE MENS PLUS', 'Ne', -80, 132, '#c3202c'], ["Tu l'as déjà fait", 'Tu', 60, 84, '#14121a'], ['40 FOIS', '40', 180, 140, '#c3202c']].forEach(([s, r, y, t, k]) => p.texte(s, 75, y, { t, coul: k, bord: 0, police: 'Anton', rot: -.02, alpha: p.apres(T(r) - .05, .25) })); c.restore(); };
 module.exports = require('../moteur/regie')(7, 'LE PRIX', { ZAK: 4815 }, [
   ['NINO', "J'ai dit un seul mensonge. Et j'ai oublié le jour de mon anniversaire.", .4, [{ f: 'salon', q: 'NINO:peur', te: 'violet', tremble: 2 }], { m: 'menace' }],
-  ['NINO', "Ce matin, il y a {quatre-vingt mille euros|80 000 €} dans mon sac. Et Zak débarque.", .35, [{ f: 'salon', q: 'NINO:content', main: { NINO: 'sac' }, pil: ['80 000 €', '80', 'vert'] }, { a: 'Zak', f: 'salon', q: 'ZAK:content', o: { ZAK: { d: [70, 100] } } }], { m: 'enquete' }],
+  ['NINO', "Ce matin, il y a {quatre-vingt mille euros|80 000 €} dans mon sac. Assez pour partir loin d'ici. Mais maman refuse. Et là, Zak débarque.", .35, [{ f: 'salon', q: 'NINO:content', main: { NINO: 'sac' }, pil: ['80 000 €', '80', 'vert'] }, { a: 'Mais', f: 'cuisine', q: 'NINO:triste+MAMAN:dur', nc: 1 }, { a: 'Et', f: 'salon', q: 'ZAK:content', o: { ZAK: { d: [70, 100] } } }], { m: 'enquete' }],
   ['ZAK', "Alors frérot, ce poker ? T'as gagné combien ?", .5, [{ f: 'salon', q: 'NINO:peur+ZAK:content' }]],
   ['NINO', "Rien. J'ai tout perdu.", .6, [{ f: 'salon', q: 'NINO:louche', z: [1.05, 1.25], pil: ['MENSONGE', '$', 'rouge'], sfx: [['zap', '$', .4]] }]],
   ['NINO', "Ma tête tourne. Comme dans les miroirs. Et puis, ça passe.", .4, [{ f: 'miroirs', te: 'violet', q: 'NINO:peur', o: { NINO: { tilt: .12 } }, tremble: 5, amb: 'bourdon' }], { m: 'menace' }],

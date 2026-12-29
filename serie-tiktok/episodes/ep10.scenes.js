@@ -1,7 +1,7 @@
 const pile = (p, T) => { const c = p.c, P = p.P; for (let i = 0; i < 40; i++) { const e = p.apres(p.t0 + i * .035, .3); if (e <= 0) continue; const x = 150 + (i * 137) % 780, y = 1240 - Math.floor(i / 8) * 95 + (i * 53) % 60; c.save(); c.translate(x, y - 500 * (1 - p.doux(e))); c.rotate(Math.sin(i * 9) * .5); P.rr(c, -115, -76, 230, 152, 8); P.trait(c, i % 3 ? '#fff3d6' : '#f0dcae', 9); P.poly(c, [[-115, -70], [0, 20], [115, -70]], false); c.strokeStyle = '#14121a'; c.lineWidth = 8; c.stroke(); p.texte('50 €', 0, 44, { t: 40, coul: '#1a8a4e', bord: 0 }); c.restore(); } };
 module.exports = require('../moteur/regie')(10, "L'AVEU DE ZAK", { ZAK: 4816, ZERO: 0 }, [
   ['NINO', "Mon meilleur pote est payé pour être mon ami. {Cinquante euros|50 €} par semaine. Depuis le {cé pé|CP}.", .4, [{ f: 'parc', q: 'ZAK:triste', main: { ZAK: 'billets' } }], { m: 'triste' }],
-  ['NINO', "C'est lui qui me l'a dit. Ce soir, sur le terrain où on a tout partagé.", .4, [{ f: 'parc', q: 'NINO:dur+ZAK:triste', te: 'nuit' }]],
+  ['NINO', "Après la photo chez Léna, je n'ai plus confiance en personne. Alors je retrouve Zak, sur notre terrain. Et il me dit tout.", .4, [{ f: 'redaction', q: 'NINO:peur', te: 'nuit', main: { NINO: 'photo' } }, { a: 'Alors', f: 'parc', q: 'NINO:dur+ZAK:triste', te: 'nuit' }]],
   ['ZAK', "Je savais que tu viendrais. Vas-y, pose tes questions. Je mens plus.", .5, [{ f: 'parc', q: 'ZAK:triste', vrai: '$+.05' }]],
   ['NINO', "Qui te paie ?", .4, [{ f: 'parc', q: 'NINO:dur', z: [1.08, 1.2] }], { m: 'menace' }],
   ['ZAK', "Le type au chapeau. Un billet de cinquante, chaque lundi, dans ma boîte aux lettres.", .4, [{ f: 'rue', q: 'ZERO:ok', te: 'sepia', nc: 1, main: { ZERO: 'enveloppe' }, pil: ['CHAQUE LUNDI : 50 €', 'chaque', 'vert'] }]],

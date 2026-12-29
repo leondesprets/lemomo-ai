@@ -1,5 +1,6 @@
 module.exports = require('../moteur/regie')(13, 'LA PRÉSIDENTE', { FAURE: 1204377, LENA: 212, VICTOR: 1000000 }, [
   ['NINO', "{Un million deux cent quatre mille|1 204 377} mensonges. Le plus gros chiffre du pays. Et c'est elle qui nous dirige.", .4, [{ f: 'estrade', q: 'FAURE:content', z: [1, 1.14] }], { m: 'enquete' }],
+  ['NINO', "Duval travaillait pour {Véritasse|Veritas}. Et quelqu'un, tout en haut, protège {Véritasse|Veritas}. Léna veut savoir si c'est elle.", .4, [{ f: 'tribunal', q: 'DUVAL:louche', nc: 1, te: 'nuit' }, { a: 'Et', f: 'tour', fl: 0, z: [1, 1.15], te: 'nuit' }, { a: 'Léna', f: 'redaction', q: 'NINO:ok+LENA:dur', nc: 1, main: { LENA: 'carnet' } }]],
   ['NINO', "Madame Faure. La Présidente. Ce soir, elle parle en direct. Et Léna m'a fait entrer.", .35, [{ f: 'estrade', z: [1, 1.18], fl: 0 }, { a: 'Et', f: 'estrade', q: 'NINO:content+LENA:content', main: { LENA: 'carnet' }, nc: 1 }]],
   ['LENA', "À chaque mensonge, tu me fais un signe. Moi, je note tout.", .4, [{ f: 'estrade', q: 'LENA:louche', main: { LENA: 'carnet' } }]],
   ['FAURE', "Mes chers compatriotes. Je pense à vous, chaque jour, chaque nuit.", .7, [{ f: 'estrade', q: 'FAURE:content', gc: 1, plus: ['FAURE', '$+.1'] }]],
