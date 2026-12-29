@@ -2,7 +2,7 @@ module.exports = require('../moteur/regie')(24, 'BONJOUR, MADAME', {}, [
   ['NINO', "Je m'appelle Nino. Je livre des pizzas. Et je ne sais pas qui est cette femme.", .5, [{ f: 'pizzeria', q: 'NINO:ok', main: { NINO: 'pizza' }, z: [1, 1.12] }, { a: 'Et', f: 'pizzeria', q: 'MAMAN:content', z: [1, 1.14] }], { m: 'triste' }],
   ['NINO', "Elle vient tous les jours, à midi pile. Un gros chignon violet. Des lunettes dorées.", .5, [{ f: 'pizzeria', q: 'NINO:ok+MAMAN:content' }]],
   ['NINO', "Depuis trois mois, les chiffres ont disparu. On me dit que j'ai sauvé tout le monde. Moi, je me souviens d'un éclair. Et puis d'un trou.", .5, [{ f: 'antenne', fl: 0, z: [1, 1.12], pil: ['3 MOIS PLUS TARD', 0] }, { a: 'Moi', f: 'antenne', q: 'NINO:triste', foudre: 'éclair', te: 'nuit' }]],
-  ['PATRON', "Nino ! Ta prime est là. Et cette fois, c'est vrai !", .4, [{ f: 'pizzeria', q: 'PATRON:content', main: { PATRON: 'billets' } }], { m: 'enquete' }],
+  ['PATRON', "Nino ! Voilà ta prime. Et cette fois, c'est vrai !", .4, [{ f: 'pizzeria', q: 'PATRON:content', main: { PATRON: 'billets' } }], { m: 'enquete' }],
   ['NINO', "Zak passe tous les soirs. Gratuitement.", .3, [{ f: 'pizzeria', q: 'NINO:content+ZAK:content' }]],
   ['ZAK', "Bah ouais, frérot. Cadeau de la maison !", .4, [{ f: 'pizzeria', q: 'ZAK:content', main: { ZAK: 'pizza' } }]],
   ['NINO', "Mon père, lui, a tout avoué à la police. En dix minutes. Il ne sait pas mentir.", .5, [{ f: 'tribunal', q: 'VICTOR:triste+GARDE:dur' }]],

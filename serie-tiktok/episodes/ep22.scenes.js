@@ -5,7 +5,7 @@ module.exports = require('../moteur/regie')(22, 'LE CHIFFRE DE NINO', { MAMAN: 3
   ['MAMAN', "Tu es sûr de vouloir savoir ?", .5, [{ f: 'cuisine', q: 'NINO:peur+MAMAN:triste', te: 'nuit', o: { NINO: { cpt: ['?', -1] } } }]],
   ['MAMAN', "La nuit de l'orage, tu étais à {six cent onze|611}. Ce soir, tu es à {six cent cinquante-trois|653}.", .7, [{ f: 'cuisine', q: 'NINO:peur', te: 'nuit', o: { NINO: { cpt: [611, '611'] } } }, { a: 'Ce', f: 'cuisine', q: 'NINO:choc', te: 'nuit', o: { NINO: { cpt: [653, '653'] } }, boum: '$', sfx: [['plus', '653', .6]] }]],
   ['NINO', "Quarante-deux mensonges, depuis la foudre. Moi, je ne me souviens que de trois.", .5, [{ f: 'cuisine', q: 'NINO:peur', te: 'violet', carte: [['MENSONGES : 42', 'rouge'], ['DONT JE ME SOUVIENS : 3', 'violet'], 0] }], { m: 'enquete' }],
-  ['NINO', "Il y a trente-neuf trous dans ma mémoire. Qu'est-ce que j'ai fait, maman ?", .5, [{ f: 'miroirs', q: 'NINO:choc', te: 'violet' }]],
+  ['NINO', "Il me manque trente-neuf souvenirs. Qu'est-ce que j'ai fait, maman ?", .5, [{ f: 'miroirs', q: 'NINO:choc', te: 'violet' }]],
   ['MAMAN', "Un matin, tu es rentré à l'aube. Tu m'as donné ce téléphone. Et tu m'as fait promettre de me taire.", .5, [{ f: 'cuisine', q: 'MAMAN:triste', te: 'nuit', main: { MAMAN: 'tel' } }], { m: 'triste' }],
   ['NINO', "Une seule vidéo. J'appuie.", .6, [{ f: 'cuisine', q: 'NINO:peur', te: 'nuit', main: { NINO: 'tel' }, z: [1.05, 1.22], amb: 'coeur' }], { m: 'menace' }],
   ['NINO', "Salut, Nino. C'est toi. Si tu regardes ça, c'est que tu as tout oublié.", .5, [video('dur')]],

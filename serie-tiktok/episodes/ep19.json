@@ -23,7 +23,7 @@
   {
    "id": "04",
    "qui": "VICTOR",
-   "texte": "Oui.",
+   "texte": "Oui. C'était moi.",
    "pause": 0.8
   },
   {
@@ -101,7 +101,7 @@
   {
    "id": "17",
    "qui": "VICTOR",
-   "texte": "Un monde sans mensonge, Nino. Regarde-moi, et dis-moi que j'ai tort.",
+   "texte": "Un monde sans mensonge. Regarde-moi, Nino, et dis-moi que j'ai tort.",
    "pause": 0.7
   },
   {

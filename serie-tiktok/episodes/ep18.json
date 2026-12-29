@@ -5,13 +5,13 @@
   {
    "id": "01",
    "qui": "NINO",
-   "texte": "Sous la tour de mon père, il y a douze personnes enfermées. Et une place vide, à mon nom.",
+   "texte": "Sous la tour de mon père, il y a douze personnes enfermées. Et une place vide, avec mon nom dessus.",
    "pause": 0.4
   },
   {
    "id": "02",
    "qui": "ZERO",
-   "texte": "Prends mon badge. Moins six. Et surtout, ne touche pas aux tubes.",
+   "texte": "Prends mon badge, et descends au niveau moins six. Et surtout, ne touche pas aux tubes.",
    "pause": 0.4
   },
   {

@@ -17,19 +17,19 @@
   {
    "id": "03",
    "qui": "NINO",
-   "texte": "Vingt heures pile. L'antenne s'allume. Et au-dessus de chaque tête, un chiffre apparaît. Pour tout le monde.",
+   "texte": "À vingt heures pile, l'antenne s'allume. Et au-dessus de chaque tête, un chiffre apparaît. Pour tout le monde.",
    "pause": 0.5
   },
   {
    "id": "04",
    "qui": "P1",
-   "texte": "Attends. T'as trente mille, toi ?",
+   "texte": "Attends... Tu as trente mille mensonges ?",
    "pause": 0.3,
    "ecrit": [
     [
-     2,
      3,
-     "30 000,"
+     5,
+     "30 000 mensonges"
     ]
    ]
   },
@@ -96,7 +96,7 @@
   {
    "id": "15",
    "qui": "NINO",
-   "texte": "Vingt heures dix. Tout s'éteint. Dans la rue, plus personne ne se tient la main.",
+   "texte": "Il est vingt heures dix. Tout s'éteint. Dans la rue, plus personne ne se tient la main.",
    "pause": 0.5
   },
   {
