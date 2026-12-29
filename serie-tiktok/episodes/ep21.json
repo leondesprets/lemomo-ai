@@ -11,89 +11,95 @@
   {
    "id": "02",
    "qui": "NINO",
-   "texte": "Monsieur Zéro l'avait cachée là où personne ne cherche. Dans la tour. Juste sous les pieds de mon père.",
+   "texte": "Demain, à minuit, l'antenne s'allume pour toujours. Avant ça, je dois la revoir. Et savoir qui est mon père.",
    "pause": 0.4
   },
   {
    "id": "03",
    "qui": "NINO",
-   "texte": "J'arrive en courant. Mais je ne suis pas seul. Un garde m'a suivi.",
+   "texte": "Monsieur Zéro l'avait cachée là où personne ne cherche. Dans la tour. Juste sous les pieds de mon père.",
    "pause": 0.4
   },
   {
    "id": "04",
+   "qui": "NINO",
+   "texte": "J'arrive en courant. Mais je ne suis pas seul. Un garde m'a suivi.",
+   "pause": 0.4
+  },
+  {
+   "id": "05",
    "qui": "GARDE",
    "texte": "Madame ! Vous connaissez ce garçon ?",
    "pause": 0.7
   },
   {
-   "id": "05",
+   "id": "06",
    "qui": "NINO",
    "texte": "Elle me regarde. Si elle dit oui, ils m'emmènent.",
    "pause": 0.5
   },
   {
-   "id": "06",
+   "id": "07",
    "qui": "MAMAN",
    "texte": "Non. Je n'ai jamais vu ce garçon de ma vie.",
    "pause": 1.1
   },
   {
-   "id": "07",
+   "id": "08",
    "qui": "NINO",
    "texte": "Plus un. Trois. Le garde hausse les épaules, et il s'en va.",
    "pause": 0.4
   },
   {
-   "id": "08",
+   "id": "09",
    "qui": "NINO",
    "texte": "Le mensonge le plus dur de sa vie. Et il vient de me sauver.",
    "pause": 0.5
   },
   {
-   "id": "09",
+   "id": "10",
    "qui": "MAMAN",
    "texte": "Pardon, mon chéri. Je viens de perdre un souvenir de toi. Et je ne sais même pas lequel.",
    "pause": 0.6
   },
   {
-   "id": "10",
+   "id": "11",
    "qui": "NINO",
    "texte": "Elle sort une feuille de sa poche. Le test. La fenêtre, le fil jaune : c'était elle. C'est qui, mon père ?",
    "pause": 0.5
   },
   {
-   "id": "11",
+   "id": "12",
    "qui": "MAMAN",
    "texte": "Victor. Mais la nuit où je me suis enfuie, celui qui nous a sauvés, c'est Gabriel. Mon premier mari.",
    "pause": 0.5
   },
   {
-   "id": "12",
+   "id": "13",
    "qui": "MAMAN",
    "texte": "Il a menti à Victor, pendant des années, pour nous protéger. Il a oublié son nom. Il m'a oubliée, moi.",
    "pause": 0.7
   },
   {
-   "id": "13",
+   "id": "14",
    "qui": "NINO",
    "texte": "Attends, maman. Les souvenirs qui s'effacent. Je ne t'en ai jamais parlé. Comment tu sais ?",
    "pause": 0.5
   },
   {
-   "id": "14",
+   "id": "15",
    "qui": "NINO",
    "texte": "Elle relève ses cheveux. Et là, sur sa tempe, il y a une toute petite cicatrice. Un éclair.",
    "pause": 0.6
   },
   {
-   "id": "15",
+   "id": "16",
    "qui": "MAMAN",
    "texte": "La même foudre que ton père. Vingt ans que je vois les chiffres, Nino. Même le tien.",
    "pause": 0.9
   },
   {
-   "id": "16",
+   "id": "17",
    "qui": "NINO",
    "texte": "Et toi, tu savais qu'elle savait ?",
    "pause": 1.8

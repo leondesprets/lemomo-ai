@@ -10,12 +10,18 @@
   },
   {
    "id": "02",
+   "qui": "NINO",
+   "texte": "Maman et moi, on est rentrés, en cachette. Ce soir, à minuit, l'antenne s'allume. Mais avant, je veux savoir.",
+   "pause": 0.4
+  },
+  {
+   "id": "03",
    "qui": "MAMAN",
    "texte": "Tu es sûr de vouloir savoir ?",
    "pause": 0.5
   },
   {
-   "id": "03",
+   "id": "04",
    "qui": "MAMAN",
    "texte": "La nuit de l'orage, tu étais à six cent onze. Ce soir, tu es à six cent cinquante-trois.",
    "pause": 0.7,
@@ -33,91 +39,91 @@
    ]
   },
   {
-   "id": "04",
+   "id": "05",
    "qui": "NINO",
    "texte": "Quarante-deux mensonges, depuis la foudre. Moi, je ne me souviens que de trois.",
    "pause": 0.5
   },
   {
-   "id": "05",
+   "id": "06",
    "qui": "NINO",
    "texte": "Il me manque trente-neuf souvenirs. Qu'est-ce que j'ai fait, maman ?",
    "pause": 0.5
   },
   {
-   "id": "06",
+   "id": "07",
    "qui": "MAMAN",
    "texte": "Un matin, tu es rentré à l'aube. Tu m'as donné ce téléphone. Et tu m'as fait promettre de me taire.",
    "pause": 0.5
   },
   {
-   "id": "07",
+   "id": "08",
    "qui": "NINO",
    "texte": "Une seule vidéo. J'appuie.",
    "pause": 0.6
   },
   {
-   "id": "08",
+   "id": "09",
    "qui": "NINO",
    "texte": "Salut, Nino. C'est toi. Si tu regardes ça, c'est que tu as tout oublié.",
    "pause": 0.5
   },
   {
-   "id": "09",
+   "id": "10",
    "qui": "NINO",
    "texte": "Les chiffres pour tout le monde. Le plan de minuit. Ce n'est pas papa qui l'a inventé.",
    "pause": 0.5
   },
   {
-   "id": "10",
+   "id": "11",
    "qui": "NINO",
    "texte": "C'est moi. C'est nous.",
    "pause": 1
   },
   {
-   "id": "11",
+   "id": "12",
    "qui": "NINO",
    "texte": "Non. Non, non, non.",
    "pause": 0.4
   },
   {
-   "id": "12",
+   "id": "13",
    "qui": "VICTOR",
    "texte": "C'est la plus belle idée qu'on m'ait jamais donnée.",
    "pause": 0.5
   },
   {
-   "id": "13",
+   "id": "14",
    "qui": "NINO",
    "texte": "J'en avais marre qu'on me mente. Alors je suis monté le voir, et je lui ai donné l'idée.",
    "pause": 0.4
   },
   {
-   "id": "14",
+   "id": "15",
    "qui": "NINO",
    "texte": "Et puis, j'ai compris ce que ça allait détruire. L'antenne ne supporte que la vérité. Un énorme mensonge, en direct, et elle grille.",
    "pause": 0.6
   },
   {
-   "id": "15",
+   "id": "16",
    "qui": "NINO",
    "texte": "La vidéo s'arrête. Le monstre de cette histoire, ce n'était pas mon père. C'était moi.",
    "pause": 0.5
   },
   {
-   "id": "16",
+   "id": "17",
    "qui": "MAMAN",
    "texte": "Un monstre n'aurait pas laissé de message.",
    "pause": 0.6
   },
   {
-   "id": "17",
+   "id": "18",
    "qui": "NINO",
    "texte": "Il est vingt-trois heures. Il nous reste une heure.",
    "pause": 0.5
   },
   {
-   "id": "18",
+   "id": "19",
    "qui": "NINO",
    "texte": "Et toi, tu l'avais deviné ?",
    "pause": 1.8

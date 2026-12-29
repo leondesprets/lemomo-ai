@@ -10,96 +10,102 @@
   },
   {
    "id": "02",
+   "qui": "NINO",
+   "texte": "L'enveloppe du test était vide. Mais avant de savoir qui est mon père, je dois retrouver Zak. Et Monsieur Zéro sait où il est.",
+   "pause": 0.4
+  },
+  {
+   "id": "03",
    "qui": "ZERO",
    "texte": "Prends mon badge, et descends au niveau moins six. Et surtout, ne touche pas aux tubes.",
    "pause": 0.4
   },
   {
-   "id": "03",
+   "id": "04",
    "qui": "NINO",
    "texte": "L'ascenseur descend. Moins un. Moins trois. Moins six.",
    "pause": 0.4
   },
   {
-   "id": "04",
+   "id": "05",
    "qui": "NINO",
    "texte": "Un long couloir bleu. Douze tubes. Et dans chaque tube, quelqu'un qui dort.",
    "pause": 0.4
   },
   {
-   "id": "05",
+   "id": "06",
    "qui": "NINO",
    "texte": "Les photos du mur de Léna. Ils sont tous là. Même Iris.",
    "pause": 0.5
   },
   {
-   "id": "06",
+   "id": "07",
    "qui": "NINO",
    "texte": "Et tout au bout, un treizième tube. Rouge. Vide. Avec une étiquette. Nino.",
    "pause": 0.7
   },
   {
-   "id": "07",
+   "id": "08",
    "qui": "ZAK",
    "texte": "Psst ! Frérot ! Par ici !",
    "pause": 0.3
   },
   {
-   "id": "08",
+   "id": "09",
    "qui": "NINO",
    "texte": "Zak ! Ils t'ont fait quoi ?",
    "pause": 0.4
   },
   {
-   "id": "09",
+   "id": "10",
    "qui": "ZAK",
    "texte": "Rien. Ils m'ont juste posé des questions sur toi. Cent fois. Et cent fois, j'ai répondu : je connais pas ce mec.",
    "pause": 0.5
   },
   {
-   "id": "10",
+   "id": "11",
    "qui": "NINO",
    "texte": "Je regarde son chiffre. Il a pris plus cent. Cent mensonges, pour me protéger.",
    "pause": 0.5
   },
   {
-   "id": "11",
+   "id": "12",
    "qui": "NINO",
    "texte": "Je n'ai jamais vu un aussi beau chiffre.",
    "pause": 0.6
   },
   {
-   "id": "12",
+   "id": "13",
    "qui": "ZAK",
    "texte": "Écoute. Ta foudre, là. C'était pas un hasard. Viens voir l'écran.",
    "pause": 0.4
   },
   {
-   "id": "13",
+   "id": "14",
    "qui": "NINO",
    "texte": "Un plan de la ville. Douze éclairs. Douze croix. Et une treizième, sur ma rue. Avec l'heure exacte.",
    "pause": 0.5
   },
   {
-   "id": "14",
+   "id": "15",
    "qui": "ZAK",
    "texte": "Il y a une antenne sur le toit. C'est elle qui lance la foudre. Et elle te visait, toi.",
    "pause": 0.5
   },
   {
-   "id": "15",
+   "id": "16",
    "qui": "NINO",
    "texte": "Mon père a juré de ne jamais laisser la foudre me toucher. Et c'est lui qui me l'a envoyée.",
    "pause": 0.5
   },
   {
-   "id": "16",
+   "id": "17",
    "qui": "NINO",
    "texte": "L'alarme ! On a trente secondes. Peut-être moins.",
    "pause": 0.4
   },
   {
-   "id": "17",
+   "id": "18",
    "qui": "NINO",
    "texte": "Et toi, tu libères tout le monde, ou tu t'enfuis avec Zak ?",
    "pause": 1.8
