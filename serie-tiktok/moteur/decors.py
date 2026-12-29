@@ -174,6 +174,50 @@ elif nom == 'tour':
     for y in (5, 9, 13): lampadaire(-3.2, y, '#bfdcff', 180, 1); lampadaire(3.2, y, '#bfdcff', 180, -1)
     for x0, x1, y, h, c in ((-22, -9, 34, 24, '#26345a'), (9, 24, 36, 30, '#2b3a63'), (-9, -5.5, 45, 40, '#202c4d')): immeuble(x0, x1, y, y+6, h, mat(c, .8), ['#ffd27a', '#7fd6ff'], 'S', .3)
     camera(vise=3.4, net=14, ouv=2.8)
+elif nom == 'hall':
+    monde('#39466b', .35); M = mat('#e9e4da', .12); D = mat('#1a2036', .25, .3); Or = mat('#e0b050', .2, .95); box(-6, 6, -8, 9, -.1, 0, motif('#e6dfd2', '#2a3150', .7, r=.08), 0); box(-6, 6, 8, 8.2, 0, 9, D, 0)
+    for s in (-1, 1):
+        box(min(s*4, s*4.2), max(s*4, s*4.2), -8, 8, 0, 9, mat('#39456e', .4), 0)
+        for y in (1, 4, 7): cyl(s*3.1, y, 0, 9, .3, M); cyl(s*3.1, y, 0, .3, .42, Or); zone(s*3.0, y-.7, .5, 45, '#ffcf8a', .3, (s*3.1, y, 5))
+    box(-6, 6, -8, 8, 8.8, 9, D, 0)
+    for r0 in (1.1, 1.7):
+        bpy.ops.mesh.primitive_torus_add(major_radius=r0, minor_radius=.05, location=(0, 3.5, 7.2 - r0*.6)); bpy.context.object.data.materials.append(mat('#ffe2a8', .5, 0, 9))
+    zone(0, 3.5, 6, 420, '#ffdba0', 1.5); texte('VERITAS', 0, 7.9, 4.3, 1.25, mat('#ffd98a', .3, 0, 6))
+    box(-2.2, 2.2, 4.2, 5.2, 0, 1.15, D, .05); box(-2.35, 2.35, 4.1, 5.3, 1.15, 1.24, Or, .03); box(-2.2, 2.2, 4.17, 4.2, .1, .16, mat('#8fd0ff', .5, 0, 8), 0)
+    for x in (-1.5, 1.5): box(x-.62, x+.62, 7.9, 8, 0, 2.9, mat('#c9ced8', .2, 1)); box(x-.01, x+.01, 7.88, 7.9, 0, 2.9, D, 0); box(x-.2, x+.2, 7.88, 7.95, 3.0, 3.15, mat('#ff4a3a', .5, 0, 8), 0)
+    zone(0, -5, 5, 320, '#bcd0ff', 3, (0, 2, 1)); camera(vise=2.0, ouv=2.4)
+elif nom == 'ascenseur':
+    monde('#30405f', .3); A = mat('#aeb8cc', .22, 1, bump=.02); D = mat('#1a2036', .3, .4); box(-1.6, 1.6, -7, 1.6, -.1, 0, motif('#23294a', '#e6dfd2', 1.2, r=.1), 0)
+    for i in range(6): box(-1.6+i*.535, -1.08+i*.535, 1.55, 1.62, .15, 3.7, A, .015)
+    for s in (-1, 1):
+        for i in range(7): box(min(s*1.55, s*1.62), max(s*1.55, s*1.62), -5.4+i, -4.45+i, .15, 3.7, A, .015)
+        cyl(s*1.42, 0, 0, .01, .01, D); o = cyl(s*1.44, -1.8, 0, 6.4, .045, mat('#e0b050', .2, .95)); o.rotation_euler = (math.pi/2, 0, 0); o.location = (s*1.44, -1.8, 1.05)
+        box(min(s*1.3, s*1.36), max(s*1.3, s*1.36), -6, 1.4, 3.68, 3.72, mat('#9fd4ff', .5, 0, 14), 0)
+    box(-1.7, 1.7, -7, 1.7, 3.75, 3.85, D, 0); box(-1.3, 1.3, 1.4, 1.46, 3.68, 3.72, mat('#9fd4ff', .5, 0, 14), 0); box(-.62, .62, 1.48, 1.56, 2.75, 3.4, mat('#07080d', .15), .03); o = cyl(0, 1.5, 0, .02, .02, D)
+    zone(0, -1, 3.6, 130, '#cfe4ff', 1.5); camera(y=-4.6, vise=1.75, net=5.5, ouv=3)
+elif nom == 'miroirs':
+    monde('#10152a', .4); sc.cycles.max_bounces = 14; Mi = mat('#dfe9ff', .015, 1); Or = mat('#e0b050', .2, .95); box(-2.6, 2.6, -9, 9, -.1, 0, mat('#0b0d18', .04, .3), 0); box(-2.6, 2.6, -9, 9, 5.4, 5.5, mat('#0b0d18', .1, .5), 0)
+    for s in (-1, 1): box(min(s*2.5, s*2.6), max(s*2.5, s*2.6), -9, 9, 0, 5.4, Mi, 0)
+    box(-2.6, 2.6, 8.9, 9, 0, 5.4, mat('#131a33', .3, .2), 0)
+    for i in range(0, 8, 2):
+        y = -3 + i*2; L = mat('#7fd0ff' if i % 4 else '#c79bff', .5, 0, 2.2)
+        for s in (-1, 1): box(min(s*2.44, s*2.5), max(s*2.44, s*2.5), y-.03, y+.03, 0, 5.4, L, 0)
+        box(-2.5, 2.5, y-.03, y+.03, 5.34, 5.4, L, 0)
+    for x in (-2.45, 2.45): box(x-.03, x+.03, 8.84, 8.9, 0, 5.4, Or, 0)
+    zone(0, -8, 5.2, 60, '#b9c8ff', 2, (0, 2, 1)); zone(0, 6, 5.3, 40, '#7f9cff', 1.5); camera(vise=1.9, net=8, ouv=3)
+elif nom == 'bureau':
+    monde('#26366b', .6); D = mat('#171b2d', .3, .3); Or = mat('#e0b050', .2, .95); B = mat('#4a2a1c', .3); box(-7, 7, -8, 5, -.1, 0, mat('#1a1d2c', .08, .2), 0); box(-2.4, 2.4, -4, 3.4, 0, .02, mat('#7a1526', .9, bump=.3), 0); box(-7, 7, -8, 5, 5.2, 5.3, D, 0)
+    for i in range(6): box(-5+i*2-.05, -5+i*2+.05, 4.9, 5.1, 0, 5.2, D, 0)
+    box(-7, 7, 4.9, 5.1, 0, .25, D, 0); box(-7, 7, 4.9, 5.05, 3.6, 3.68, D, 0)
+    for i in range(46):   # ville au loin, vue d'en haut
+        x = random.uniform(-34, 34); y = random.uniform(34, 62); h = random.uniform(-9, 4.4); box(x-1.5, x+1.5, y, y+3, -40, h, mat(random.choice(['#1d2747', '#232f55', '#182040']), .8), 0)
+        for _ in range(9): wx, wz = x+random.uniform(-1.2, 1.2), h-random.uniform(.5, 9); box(wx-.18, wx+.18, y-.06, y, wz-.28, wz+.28, mat(random.choice(['#ffd27a', '#ffe9b8', '#8fd6ff', '#ff8a5a']), .5, 0, 5), 0)
+    boule(5.5, 70, 15.5, 2.6, mat('#fff4d8', .5, 0, 7))
+    for s in (-1, 1):
+        box(min(s*2.9, s*3.5), max(s*2.9, s*3.5), 3.9, 4.7, 0, 4.2, B)
+        for k in range(5): box(min(s*2.88, s*3.4), max(s*2.88, s*3.4), 3.8, 3.9, .3+k*.8, .36+k*.8, Or, 0); [box(s*3.2-.26+j*.08, s*3.2-.2+j*.08, 3.75, 3.9, .36+k*.8, .36+k*.8+random.uniform(.35, .58), mat(random.choice(['#a11d2b', '#2f7a6a', '#d9a23a', '#2467a9']), .6), 0) for j in range(7)]
+        zone(s*2.6, 3.2, 3.8, 45, '#ffbf70', .4)
+    zone(0, -5, 4.8, 260, '#ffd3a0', 3, (0, 1, 1)); zone(0, 4, 4.8, 160, '#8fb0ff', 3, (0, 0, 0)); camera(vise=1.9, net=7, ouv=1.8)
 r = sc.render; r.engine = 'CYCLES'; sc.cycles.samples = spp; sc.cycles.use_denoising = True; sc.cycles.max_bounces = 6; r.threads_mode = 'AUTO'
 r.resolution_x, r.resolution_y, r.resolution_percentage = 1188, 2112, ech; sc.view_settings.view_transform = 'AgX'; sc.view_settings.look = 'AgX - Medium High Contrast'; sc.view_settings.exposure = .3
 r.image_settings.file_format = 'PNG'; r.filepath = out; bpy.ops.render.render(write_still=True)

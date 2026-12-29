@@ -11,7 +11,7 @@ const doux = k => { k = clamp(k); return k * k * (3 - 2 * k); };
 const pop = k => { k = clamp(k); return k >= 1 ? 1 : 1 + 2.7 * Math.pow(k - 1, 3) + 1.7 * Math.pow(k - 1, 2); };  // dépasse puis revient
 const nb = n => String(Math.round(n)).replace(/\B(?=(\d{3})+(?!\d))/g, ' ');
 const ligne = id => cal.lignes.find(l => l.id === id), mot = (id, i) => ligne(id).mots[i][1];
-const COUL = { NINO: OR, ZAK: '#b9f24a', PATRON: '#d9a2ff', MAMAN: '#ff9cc0', ZERO: '#bfe8ff' };
+const COUL = { NINO: OR, ZAK: '#b9f24a', PATRON: '#d9a2ff', MAMAN: '#ff9cc0', ZERO: '#bfe8ff', VICTOR: '#ff9d3c', HOTESSE: '#ff8fbd' };
 
 class Plan {   // boîte à outils passée à chaque scène
   constructor(c, t, a, b, img) { Object.assign(this, { c, t, t0: a, t1: b, k: (t - a) / (b - a), e: t - a, img }); this.sec = 0; this.cam = { z: 1, x: 0, y: 0 }; }

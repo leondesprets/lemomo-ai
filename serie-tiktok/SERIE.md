@@ -18,7 +18,7 @@
 | **Zak**, meilleur pote | tête verte, bonnet orange, casque audio, sweat « Z » | 4 812 | vert |
 | **Le patron (M. Boulard)** | tête en poire violette, toque, moustache, chaîne en or | 96 412 | violet |
 | **M. Zéro** | visage pâle et long, chapeau noir, yeux lumineux | 0 | bleu glacé |
-| **Victor**, le père | tête carrée turquoise, moustache | ??? | orange |
+| **Victor**, le père | tête carrée turquoise, moustache, cheveux gominés, costume bleu nuit | 1 000 000 | orange |
 | **Léna**, journaliste (ép. 9) | tête triangulaire corail, frange, carnet | 212 | corail |
 | **La Présidente (Mme Faure)** (ép. 13) | tête en diamant argenté, tailleur blanc | 1 204 377 | argent |
 
@@ -28,8 +28,8 @@ Chaque épisode suit la même recette : une phrase choc en 3 secondes, un chiffr
 ### Acte 1 — Le don
 1. **Un seul mensonge.** *« Ma mère n'a menti qu'une seule fois dans sa vie. »* La foudre, les chiffres, le mensonge de maman qui passe à 2. **Fin :** l'homme au zéro : « Ton père t'attend. » → *Tu le suis ou tu claques la porte ?* ✅
 2. **L'homme au zéro.** *« Cet homme n'a jamais menti. Et il me fait peur. »* Nino le suit. Dans sa voiture, il répond à trois questions, toutes vraies, toutes glaçantes, et il ne connaît pas son propre nom. Maman court derrière la voiture. **Fin :** « Si ton père te dit qu'il t'aime, regarde son chiffre. » → *Tu montes ou tu t'enfuis ?* ✅
-3. **Le miroir.** *« Tout le monde a un chiffre. Sauf moi. »* Au 40e étage de la tour Veritas, un mur de miroirs. Nino n'y voit rien au-dessus de sa tête. **Fin :** un fauteuil se retourne : son père. Chiffre : 1 000 000. → *Tu lui parles ou tu pars ?*
-4. **Un million.** *« Mon père a menti un million de fois. »* Victor jure qu'il a voulu le retrouver. Le chiffre ne bouge pas : c'est vrai. « C'est ta mère qui m'a fait disparaître. » Toujours vrai. **Fin :** « Demande-lui ce qu'elle a brûlé. » → *Tu crois qui ?*
+3. **Le miroir.** *« Tout le monde a un chiffre. Sauf moi. »* Au 40e étage de la tour Veritas, un mur de miroirs. Nino n'y voit rien au-dessus de sa tête. Il ment exprès pour tester, et oublie le prénom de sa grand-mère. **Fin :** un fauteuil se retourne : son père. Chiffre : 1 000 000. « Je t'aime. » Nino regarde le chiffre. → *Plus un, ou il dit la vérité ?* ✅
+4. **Un million.** *« Mon père a menti un million de fois. »* Au « je t'aime », le chiffre n'a pas bougé. Victor jure qu'il a voulu le retrouver. Le chiffre ne bouge pas : c'est vrai. « C'est ta mère qui m'a fait disparaître. » Toujours vrai. **Fin :** « Demande-lui ce qu'elle a brûlé. » → *Tu crois qui ?*
 5. **La boîte brûlée.** *« Ma mère a brûlé 312 lettres. »* Rosa avoue : Victor écrivait chaque semaine. Elle voulait protéger Nino. **Fin :** une lettre a survécu : « Ne laisse jamais la foudre toucher notre fils. » → *Tu lui pardonnes ?*
 6. **La partie de poker.** *« Avec 12 euros, je vais gagner 80 000. »* Bluffer, c'est mentir : Nino voit tout. Il plume le patron, qui trichait. **Fin :** un joueur lui glisse un mot : « On est plusieurs à voir. » → *Tu prends l'argent ?*
 7. **Le prix.** *« J'ai dit un mensonge. J'ai oublié mon anniversaire. »* Nino ment à Zak pour cacher l'argent, et un souvenir s'efface. Il teste, il comprend. **Fin :** sur sa main, son écriture : « NE MENS PLUS. Tu l'as déjà fait 40 fois. » → *Tu effacerais quel souvenir ?*

@@ -6,6 +6,8 @@ const CAST = {
   PATRON: { peau: ['#b07be0', '#7a45ae'], iris: '#2fae5a', haut: ['#fffaf0', '#d9cfbf'], manche: '#f4ecdf', jambe: '#26242e', larg: 215, haut_t: 320, tete: 'patron' },
   MAMAN:  { peau: ['#ffa3c0', '#e8638f'], iris: '#3d7be8', haut: ['#ffd54a', '#e0a01c'], manche: '#f5c02f', jambe: '#6d3b57', larg: 162, haut_t: 330, tete: 'maman' },
   ZERO:   { peau: ['#f4f1ea', '#b9b6c0'], iris: '#14121a', haut: ['#2c2b38', '#0f0e15'], manche: '#22212c', jambe: '#0c0b10', larg: 168, haut_t: 400, tete: 'zero' },
+  VICTOR: { peau: ['#5fe9e4', '#1b9fb0'], iris: '#ff9d1e', haut: ['#3b4370', '#1d2240'], manche: '#323961', jambe: '#171a2c', larg: 188, haut_t: 330, tete: 'victor' },
+  HOTESSE:{ peau: ['#ffd76b', '#eba92c'], iris: '#d8367a', haut: ['#f04f8c', '#b8245f'], manche: '#e0437d', jambe: '#33203f', larg: 140, haut_t: 320, tete: 'hotesse' },
   P1:     { peau: ['#ffb45e', '#e07f22'], iris: '#3a5bd0', haut: ['#3a7be0', '#2453a8'], manche: '#326fd0', jambe: '#26304a', larg: 150, haut_t: 300, tete: 'oeuf' },
   P2:     { peau: ['#ff7d6b', '#d1453a'], iris: '#1d8a6a', haut: ['#35b07a', '#1f7a53'], manche: '#2fa070', jambe: '#3b2f4d', larg: 140, haut_t: 330, tete: 'long' },
   P3:     { peau: ['#8fb4ff', '#4e76d6'], iris: '#d0482a', haut: ['#e9e2d4', '#b8ae9c'], manche: '#ddd4c4', jambe: '#4a3a30', larg: 185, haut_t: 290, tete: 'rond' },
@@ -101,6 +103,23 @@ const TETES = {
     bouche(c, { ...o, humeur: 'dur' }, 122, 46);
     ell(c, 0, -152, 256, 44); trait(c, '#16151d'); c.beginPath(); c.moveTo(-136, -160); c.lineTo(-118, -330); c.quadraticCurveTo(0, -296, 118, -330); c.lineTo(136, -160); c.quadraticCurveTo(0, -128, -136, -160); c.closePath(); trait(c, grad(c, -330, -150, ['#33313f', '#121118'])); c.beginPath(); c.moveTo(-133, -186); c.quadraticCurveTo(0, -154, 133, -186); c.strokeStyle = '#f4f1ea'; c.lineWidth = 24; c.stroke();
   },
+  victor(c, o, K) {
+    for (const s of [-1, 1]) { ell(c, s * 172, 20, 34, 44); trait(c, K.peau[1]); }
+    rr(c, -168, -172, 336, 354, 84); trait(c, grad(c, -170, 180, K.peau)); rr(c, 20, -120, 120, 40, 20); c.fillStyle = 'rgba(255,255,255,.18)'; c.fill();
+    c.beginPath(); c.moveTo(-182, -20); c.bezierCurveTo(-204, -190, -150, -262, -20, -258); c.bezierCurveTo(130, -262, 206, -190, 182, -20); c.bezierCurveTo(160, -80, 150, -110, 112, -128); c.bezierCurveTo(20, -100, -70, -120, -118, -146); c.bezierCurveTo(-150, -110, -164, -80, -182, -20); c.closePath(); trait(c, grad(c, -260, -60, ['#2b3f63', '#16223c']));
+    for (const s of [-1, 1]) { c.beginPath(); c.moveTo(s * 178, -52); c.bezierCurveTo(s * 180, -110, s * 168, -150, s * 150, -176); c.strokeStyle = '#c9d4e6'; c.lineWidth = 15; c.stroke(); }
+    c.beginPath(); c.moveTo(-90, -236); c.quadraticCurveTo(10, -170, 120, -206); c.strokeStyle = 'rgba(255,255,255,.2)'; c.lineWidth = 10; c.stroke();
+    for (const s of [-1, 1]) for (const [x, y] of [[120, 60], [138, 76]]) { ell(c, s * x, y, 7, 7); c.fillStyle = '#12848f'; c.fill(); }
+    yeux(c, o, { iris: K.iris, ey: -8, r: 52, sourcil: '#16223c', lid: K.peau[1], ex: 74 }); bouche(c, o, 116, 62);
+    ell(c, 0, 46, 24, 19); trait(c, '#17949f', 9); c.beginPath(); c.moveTo(0, 74); c.bezierCurveTo(30, 58, 90, 66, 122, 100); c.bezierCurveTo(80, 116, 36, 112, 0, 94); c.bezierCurveTo(-36, 112, -80, 116, -122, 100); c.bezierCurveTo(-90, 66, -30, 58, 0, 74); c.closePath(); trait(c, '#16223c', 9);
+  },
+  hotesse(c, o, K) {
+    ell(c, 0, -20, 186, 196); trait(c, '#d8362f'); for (const s of [-1, 1]) { rr(c, s * 150 - 42, -40, 84, 200, 42); trait(c, '#d8362f'); }
+    ell(c, 0, 0, 146, 168); trait(c, grad(c, -160, 160, K.peau)); c.beginPath(); c.moveTo(-148, -20); c.bezierCurveTo(-150, -200, 150, -200, 148, -20); c.bezierCurveTo(90, -104, 10, -110, -30, -128); c.bezierCurveTo(-60, -90, -120, -70, -148, -20); c.closePath(); trait(c, '#d8362f', 10);
+    for (const s of [-1, 1]) { ell(c, s * 100, 62, 28, 18); c.fillStyle = 'rgba(255,70,110,.35)'; c.fill(); }
+    yeux(c, o, { iris: K.iris, ey: -8, r: 46, ex: 60, lid: K.peau[1], sourcil: '#8c1f1a' }); ell(c, 0, 44, 14, 11); trait(c, '#dc962a', 8); bouche(c, o, 84, 66);
+    c.beginPath(); c.moveTo(-160, 10); c.quadraticCurveTo(-150, 110, -60, 112); c.strokeStyle = NOIR; c.lineWidth = 14; c.stroke(); ell(c, -56, 112, 15, 12); trait(c, '#fff', 7);
+  },
   oeuf(c, o, K) { ell(c, 0, -10, 150, 184); trait(c, grad(c, -190, 170, K.peau)); c.beginPath(); c.arc(0, -96, 126, Math.PI, 0); c.closePath(); trait(c, '#2453a8'); rr(c, -166, -112, 332, 34, 17); trait(c, '#ffd23c'); yeux(c, o, { iris: K.iris, ey: -10, r: 46, ex: 62, lid: K.peau[1] }); bouche(c, o, 90, 56); },
   long(c, o, K) { for (const s of [-1, 1]) { rr(c, s * 142 - 46, -150, 92, 330, 44); trait(c, '#3a1d2a'); } rr(c, -132, -200, 264, 390, 116); trait(c, grad(c, -200, 190, K.peau)); c.beginPath(); c.moveTo(-134, -60); c.bezierCurveTo(-140, -260, 140, -260, 134, -60); c.bezierCurveTo(60, -120, -60, -120, -134, -60); c.closePath(); trait(c, '#3a1d2a'); yeux(c, o, { iris: K.iris, ey: 0, r: 46, ex: 58, lid: K.peau[1] }); bouche(c, o, 104, 48); },
   rond(c, o, K) { ell(c, 0, 0, 180, 164); trait(c, grad(c, -160, 160, K.peau)); for (const s of [-1, 1]) { ell(c, s * 150, -90, 46, 46); trait(c, '#f2f0ea'); } yeux(c, o, { iris: K.iris, ey: -24, r: 46, ex: 64, lunettes: true, lid: K.peau[1], sourcil: '#f2f0ea' }); bouche(c, o, 78, 60); },
@@ -129,15 +148,17 @@ function perso(c, nom, o) {
   if (nom === 'PATRON') { rr(c, -120, yh + 110, 240, 400, 20); trait(c, '#c3202c', 10); c.beginPath(); c.moveTo(-118, yh - 10); c.quadraticCurveTo(0, yh + 170, 118, yh - 10); c.strokeStyle = NOIR; c.lineWidth = 24; c.stroke(); c.strokeStyle = '#ffd23c'; c.lineWidth = 13; c.setLineDash([16, 6]); c.stroke(); c.setLineDash([]); ell(c, 0, yh + 92, 27, 27); trait(c, '#ffd23c', 8); }
   if (nom === 'MAMAN') { rr(c, -92, yh + 74, 184, 600, 24); trait(c, '#2fa58f', 10); for (let i = 0; i < 14; i++) { ell(c, -62 + (i % 4) * 42 + (i >> 2) % 2 * 18, yh + 110 + (i >> 2) * 66, 8, 8); c.fillStyle = '#fff'; c.fill(); } for (const s of [-1, 1]) { c.beginPath(); c.moveTo(s * 74, yh + 76); c.lineTo(s * 86, yh - 6); c.strokeStyle = NOIR; c.lineWidth = 30; c.stroke(); c.strokeStyle = '#2fa58f'; c.lineWidth = 14; c.stroke(); } }
   if (nom === 'ZERO') { poly(c, [[-54, yh], [54, yh], [0, yh + 210]]); trait(c, '#f4f1ea', 9); poly(c, [[-15, yh + 4], [15, yh + 4], [22, yh + 130], [0, yh + 170], [-22, yh + 130]]); trait(c, '#14121a', 6); for (const s of [-1, 1]) { poly(c, [[s * 54, yh - 6], [s * 118, yh + 60], [s * 66, yh + 104], [0, yh + 226]], false); c.strokeStyle = '#4a4860'; c.lineWidth = 7; c.stroke(); } }
+  if (nom === 'VICTOR') { poly(c, [[-62, yh], [62, yh], [0, yh + 220]]); trait(c, '#fffaf0', 9); poly(c, [[-18, yh + 4], [18, yh + 4], [28, yh + 140], [0, yh + 186], [-28, yh + 140]]); trait(c, '#ff8a2a', 7); for (const s of [-1, 1]) { poly(c, [[s * 62, yh - 6], [s * 132, yh + 60], [s * 74, yh + 108], [0, yh + 236]], false); c.strokeStyle = '#6f7bb8'; c.lineWidth = 8; c.stroke(); } rr(c, 84, yh + 140, 62, 12, 4); c.fillStyle = '#ff8a2a'; c.fill(); }
+  if (nom === 'HOTESSE') { poly(c, [[-50, yh], [50, yh], [0, yh + 110]]); trait(c, '#fff', 9); rr(c, 20, yh + 130, 92, 44, 8); trait(c, '#ffd23c', 7); }
   if (nom[0] === 'P' && nom.length === 2) { c.beginPath(); c.moveTo(0, yh); c.lineTo(0, yb); c.strokeStyle = 'rgba(20,18,26,.6)'; c.lineWidth = 7; c.stroke(); }
   const og = c.createLinearGradient(-L, 0, L, 0); og.addColorStop(0, 'rgba(255,255,255,.13)'); og.addColorStop(.55, 'rgba(0,0,0,0)'); og.addColorStop(1, 'rgba(0,0,0,.26)'); c.fillStyle = og; c.fillRect(-400, yh - 10, 800, 900); c.restore();
   if (o.devant) ['g', 'd'].forEach(faire);
   if (o.objet) { c.save(); o.objet(c, M, yh); c.restore(); }
   // tête
-  const ht = { nino: 172, zak: 162, patron: 180, maman: 168, zero: 208, oeuf: 172, long: 188, rond: 162 }[K.tete];
+  const ht = { nino: 172, zak: 162, patron: 180, maman: 168, zero: 208, victor: 182, hotesse: 168, oeuf: 172, long: 188, rond: 162 }[K.tete];
   rr(c, -36, yh - 34, 72, 60, 10); trait(c, K.peau[1], 11);
   const hy = yh - 16 - ht + resp * .5 - o.parle * 12; c.save(); c.translate(0, hy); c.rotate(Math.sin(t * 1.7 + nom.length) * .022 + o.parle * .03 * Math.sin(t * 9) + (o.tilt || 0)); TETES[K.tete](c, o, K); c.restore(); c.restore();
-  const top = { nino: o.foudre ? 335 : 250, zak: 320, patron: 420, maman: 342, zero: 334, oeuf: 226, long: 215, rond: 168 }[K.tete];
+  const top = { nino: o.foudre ? 335 : 250, zak: 320, patron: 420, maman: 342, zero: 334, victor: 264, hotesse: 220, oeuf: 226, long: 215, rond: 168 }[K.tete];
   return { x: o.x + Math.sin(o.pench) * 700 * o.s, y: o.y + (saut + hy - top) * o.s, tete: o.y + (saut + hy) * o.s };
 }
 module.exports = { perso, rr, trait, poly, ell, grad, NOIR, CAST };
