@@ -66,7 +66,13 @@ for a, b, st in J['musique']:
 ir = bruit(1.4) * np.exp(-T(1.4) * 4.5); ir = filt(ir, 4000) / np.sqrt((ir**2).sum()); mouille = lambda x, g: x + g * fftconvolve(x, ir)[:N]
 # la musique s'efface sous la voix
 e = np.convolve(np.abs(v), np.ones(SR // 8) / (SR // 8), 'same'); duck = 1 - .52 * np.clip(e / .045, 0, 1); duck = np.convolve(duck, np.ones(SR // 10) / (SR // 10), 'same')
-fondm = mouille(mus, .3) * .19 * duck + amb * .5 * (.45 + .55 * duck) + .85 * mouille(sfx, .22) * (.6 + .4 * duck)
+# un bruitage ne couvre jamais un mot : pendant une réplique, il reste au moins 9 dB sous la voix
+lisse = lambda x, s: np.convolve(x, np.ones(int(SR * s)) / int(SR * s), 'same')
+effets = .85 * mouille(sfx, .22) * (.6 + .4 * duck); parle = np.zeros(N, 'float32')
+for l in json.load(open(f'{D}/calage.json'))['lignes']:
+    a, b = int(l['t0'] * SR), int(l['t1'] * SR); parle[a:b] = np.sqrt((v[a:b] ** 2).mean())
+es = np.sqrt(lisse(effets ** 2, .12)); g = np.where(parle > 0, np.minimum(1, .33 * parle / (es + 1e-6)), 1); effets = effets * lisse(g, .04)
+fondm = mouille(mus, .3) * .19 * duck + amb * .5 * (.45 + .55 * duck) + effets
 L = v * .95 + fondm; R = v * .95 + np.roll(fondm, 330) * .97
 y = np.tanh(np.stack([L, R], 1) * 1.35) / 1.2; f = int(.35 * SR); y[-f:] *= np.linspace(1, 0, f)[:, None]
 sf.write(out, y.astype('float32'), SR); print('voix/fond dB', round(20*np.log10(np.sqrt((v[np.abs(v)>.01]**2).mean())/np.sqrt((fondm**2).mean())), 1))

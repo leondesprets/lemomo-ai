@@ -2,7 +2,7 @@ module.exports = require('../moteur/regie')(19, 'LE PLAN DE VICTOR', { VICTOR: 1
   ['NINO', "Demain, à minuit, tout le pays verra les chiffres. Tout le monde saura qui ment.", .4, [{ f: 'antenne', q: 'NINO:peur', z: [1, 1.12], foule: { n: 4, y: 1330, s: .42, c: 0 } }], { m: 'menace' }],
   ['NINO', "J'ai ouvert les tubes. Tous les douze sont dehors, avec Zak. Mais moi, ils m'ont attrapé. Mon père m'attend sur le toit.", .4, [{ f: 'sous_sol', q: 'NINO:dur+ZAK:choc', nc: 1, te: 'rouge' }, { a: 'Mais', f: 'sous_sol', q: 'GARDE:dur+NINO:peur+GARDE:dur' }, { a: 'Mon', f: 'antenne', fl: 0, z: [1, 1.15] }]],
   ['NINO', "La foudre. C'était toi ?", .5, [{ f: 'antenne', q: 'NINO:dur+VICTOR:ok' }]],
-  ['VICTOR', "Oui.", .8, [{ f: 'antenne', q: 'VICTOR:ok', gc: 1, boum: '$', z: [1.05, 1.2] }]],
+  ['VICTOR', "Oui. C'était moi.", .8, [{ f: 'antenne', q: 'VICTOR:ok', gc: 1, boum: '$', z: [1.05, 1.2] }]],
   ['NINO', "Ça ne bouge pas. Il ne se cache même pas.", .4, [{ f: 'antenne', q: 'NINO:choc' }]],
   ['VICTOR', "J'avais juré de ne jamais le faire. J'ai tenu vingt ans. Mais mes yeux s'éteignent. Il me fallait un héritier.", .5, [{ f: 'antenne', q: 'VICTOR:triste', gc: 1 }], { m: 'triste' }],
   ['NINO', "Un héritier pour quoi ?", .4, [{ f: 'antenne', q: 'NINO:dur' }]],
@@ -15,6 +15,6 @@ module.exports = require('../moteur/regie')(19, 'LE PLAN DE VICTOR', { VICTOR: 1
   ['NINO', "Ça ne bouge pas. Il y croit vraiment. Et c'est ça, le plus terrible.", .5, [{ f: 'antenne', q: 'NINO:peur', z: [1.05, 1.22] }], { m: 'menace' }],
   ['NINO', "Et ce plan, il est de toi ?", .5, [{ f: 'antenne', q: 'NINO:louche+VICTOR:louche' }]],
   ['VICTOR', "C'est la plus belle idée qu'on m'ait jamais donnée.", .7, [{ f: 'antenne', q: 'VICTOR:louche', gc: 1, pil: ['DONNÉE... PAR QUI ?', '$', 'orange'] }]],
-  ['VICTOR', "Un monde sans mensonge, Nino. Regarde-moi, et dis-moi que j'ai tort.", .7, [{ f: 'antenne', q: 'VICTOR:dur', z: [1.05, 1.26], amb: 'coeur' }]],
+  ['VICTOR', "Un monde sans mensonge. Regarde-moi, Nino, et dis-moi que j'ai tort.", .7, [{ f: 'antenne', q: 'VICTOR:dur', z: [1.05, 1.26], amb: 'coeur' }]],
   ['NINO', "Et toi, tu lui réponds quoi ?", 1.8, [{ f: 'antenne', q: 'NINO:peur+VICTOR:dur', carte: [['A : IL A TORT', 'rouge'], ['B : IL A RAISON', 'vert'], 0] }]],
 ]);

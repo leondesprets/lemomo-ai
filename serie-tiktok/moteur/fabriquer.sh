@@ -11,5 +11,5 @@ for d in $( (node moteur/regie.js "episodes/ep$n.scenes.js"; grep -oE "fond\('[a
 [ -n "${GARDER_VOIX:-}" ] || python3 moteur/voix.py "episodes/ep$n.json" "$W"
 node moteur/film.js "episodes/ep$n.scenes.js" "$W" "$DEC" "$W/image.mp4"
 python3 moteur/son.py "$W" "$W/mix.wav"
-ffmpeg -v error -y -i "$W/image.mp4" -i "$W/mix.wav" -c:v libx264 -preset medium -crf 20 -pix_fmt yuv420p -af loudnorm=I=-14:TP=-1.5:LRA=9 -ar 44100 -c:a aac -b:a 192k -movflags +faststart -shortest "video/ep$n.mp4"
+ffmpeg -v error -y -i "$W/image.mp4" -i "$W/mix.wav" -c:v copy -af loudnorm=I=-14:TP=-1.5:LRA=9 -ar 44100 -c:a aac -b:a 192k -movflags +faststart -shortest "video/ep$n.mp4"
 echo "video/ep$n.mp4"
