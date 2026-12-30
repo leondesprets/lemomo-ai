@@ -1,0 +1,115 @@
+{
+ "numero": 20,
+ "titre": "LA RÉPÉTITION",
+ "repliques": [
+  {
+   "id": "01",
+   "qui": "NINO",
+   "texte": "Pendant dix minutes, tout mon quartier a vu les chiffres. Dix minutes. Ça a suffi.",
+   "pause": 0.4
+  },
+  {
+   "id": "02",
+   "qui": "NINO",
+   "texte": "Mon père voulait faire un essai. Il m'a laissé sortir. Pour que je voie.",
+   "pause": 0.4
+  },
+  {
+   "id": "03",
+   "qui": "NINO",
+   "texte": "À vingt heures pile, l'antenne s'allume. Et au-dessus de chaque tête, un chiffre apparaît. Pour tout le monde.",
+   "pause": 0.5
+  },
+  {
+   "id": "04",
+   "qui": "P1",
+   "texte": "Attends... Tu as trente mille mensonges ?",
+   "pause": 0.3,
+   "ecrit": [
+    [
+     3,
+     5,
+     "30 000 mensonges"
+    ]
+   ]
+  },
+  {
+   "id": "05",
+   "qui": "P2",
+   "texte": "Et toi, t'as vu le tien ? Tu m'as encore menti hier !",
+   "pause": 0.4
+  },
+  {
+   "id": "06",
+   "qui": "NINO",
+   "texte": "Première minute. Les couples se regardent. Et plus personne ne parle.",
+   "pause": 0.4
+  },
+  {
+   "id": "07",
+   "qui": "P2",
+   "texte": "Tu m'as dit que tu m'aimais. C'était vrai combien de fois ?",
+   "pause": 0.6
+  },
+  {
+   "id": "08",
+   "qui": "NINO",
+   "texte": "Troisième minute. Un enfant demande à son père pourquoi il a le plus gros chiffre de la rue.",
+   "pause": 0.4
+  },
+  {
+   "id": "09",
+   "qui": "NINO",
+   "texte": "Cinquième minute. Les gens se cachent. Des capuches, des chapeaux, des cartons sur la tête. Ça ne sert à rien.",
+   "pause": 0.4
+  },
+  {
+   "id": "10",
+   "qui": "NINO",
+   "texte": "À la pizzeria, toute la file d'attente recule. Tout le monde fixe mon patron.",
+   "pause": 0.4
+  },
+  {
+   "id": "11",
+   "qui": "PATRON",
+   "texte": "D'accord. D'accord ! Le poker était truqué. La mozzarella, c'est pas de la mozzarella. Et Nino, tes primes, je les ai gardées.",
+   "pause": 0.5
+  },
+  {
+   "id": "12",
+   "qui": "NINO",
+   "texte": "Ça ne bouge pas.",
+   "pause": 0.5
+  },
+  {
+   "id": "13",
+   "qui": "PATRON",
+   "texte": "Et le soir, quand je ferme, je suis tout seul. Et j'ai peur.",
+   "pause": 0.7
+  },
+  {
+   "id": "14",
+   "qui": "NINO",
+   "texte": "Ça ne bouge toujours pas. Il dit la vérité, pour la première fois de sa vie. Et il sourit.",
+   "pause": 0.6
+  },
+  {
+   "id": "15",
+   "qui": "NINO",
+   "texte": "Il est vingt heures dix. Tout s'éteint. Dans la rue, plus personne ne se tient la main.",
+   "pause": 0.5
+  },
+  {
+   "id": "16",
+   "qui": "NINO",
+   "texte": "Dix minutes. Et demain, ce sera pour toujours.",
+   "pause": 0.7
+  },
+  {
+   "id": "17",
+   "qui": "NINO",
+   "texte": "Et toi, tu voudrais que tout le monde voie ton chiffre ?",
+   "pause": 1.8
+  }
+ ]
+}

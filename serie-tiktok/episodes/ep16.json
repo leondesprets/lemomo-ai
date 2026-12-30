@@ -1,0 +1,114 @@
+{
+ "numero": 16,
+ "titre": "CE QUE VEUT DIRE ZÉRO",
+ "repliques": [
+  {
+   "id": "01",
+   "qui": "NINO",
+   "texte": "J'avais tort, depuis le début. Zéro, ça ne veut pas dire honnête.",
+   "pause": 0.5
+  },
+  {
+   "id": "02",
+   "qui": "NINO",
+   "texte": "Je le retrouve dans sa voiture, sous la pluie. Il m'attendait.",
+   "pause": 0.4
+  },
+  {
+   "id": "03",
+   "qui": "NINO",
+   "texte": "Où est ma mère ?",
+   "pause": 0.5
+  },
+  {
+   "id": "04",
+   "qui": "ZERO",
+   "texte": "En sécurité. Je ne l'ai pas enlevée. Je l'ai cachée. De ton père.",
+   "pause": 0.5
+  },
+  {
+   "id": "05",
+   "qui": "NINO",
+   "texte": "Zéro. Il dit vrai. Mais comment tu fais, pour ne jamais mentir ?",
+   "pause": 0.5
+  },
+  {
+   "id": "06",
+   "qui": "ZERO",
+   "texte": "Tu n'as pas compris. J'ai menti, Nino. Plus que tous les autres.",
+   "pause": 0.5
+  },
+  {
+   "id": "07",
+   "qui": "NINO",
+   "texte": "Impossible. Ton chiffre est à zéro.",
+   "pause": 0.5
+  },
+  {
+   "id": "08",
+   "qui": "ZERO",
+   "texte": "La foudre m'a frappé, moi aussi. Et j'ai continué à mentir. Un mensonge, un souvenir. Un mensonge, un souvenir.",
+   "pause": 0.5
+  },
+  {
+   "id": "09",
+   "qui": "ZERO",
+   "texte": "Un matin, il ne restait plus rien. Ni mon nom. Ni mon visage. Et le compteur est reparti à zéro.",
+   "pause": 0.7
+  },
+  {
+   "id": "10",
+   "qui": "NINO",
+   "texte": "Zéro, ce n'est pas un homme honnête. C'est un homme effacé.",
+   "pause": 0.6
+  },
+  {
+   "id": "11",
+   "qui": "NINO",
+   "texte": "Et c'est exactement ce qui m'attend. Mais alors, pourquoi tu as payé Zak ?",
+   "pause": 0.4
+  },
+  {
+   "id": "12",
+   "qui": "ZERO",
+   "texte": "J'avais un mot, dans ma poche. C'était mon écriture. Veille sur le petit Nino.",
+   "pause": 0.5
+  },
+  {
+   "id": "13",
+   "qui": "ZERO",
+   "texte": "Alors j'ai veillé. J'ai payé ton ami. J'ai travaillé pour ton père, pour garder un œil sur lui.",
+   "pause": 0.4
+  },
+  {
+   "id": "14",
+   "qui": "NINO",
+   "texte": "Sans même savoir pourquoi.",
+   "pause": 0.4
+  },
+  {
+   "id": "15",
+   "qui": "ZERO",
+   "texte": "Et il y avait ceci. Je l'ai sur moi depuis vingt ans. Je ne sais pas ce que c'est.",
+   "pause": 0.5
+  },
+  {
+   "id": "16",
+   "qui": "NINO",
+   "texte": "Une vieille photo. Un jeune homme au chapeau noir. Une femme en robe blanche.",
+   "pause": 0.5
+  },
+  {
+   "id": "17",
+   "qui": "NINO",
+   "texte": "C'est un mariage. C'est lui... et maman.",
+   "pause": 1
+  },
+  {
+   "id": "18",
+   "qui": "NINO",
+   "texte": "Alors, à ton avis, c'est qui, mon père ?",
+   "pause": 1.8
+  }
+ ]
+}

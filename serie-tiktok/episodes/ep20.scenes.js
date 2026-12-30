@@ -1,0 +1,20 @@
+const heure = (h) => ({ pil: [h, 0, 'bleu'] });
+module.exports = require('../moteur/regie')(20, 'LA RÉPÉTITION', { P1: 12408, P2: 30122, P3: 21954, PATRON: 96441 }, [
+  ['NINO', "Pendant dix minutes, tout mon quartier a vu les chiffres. Dix minutes. Ça a suffi.", .4, [{ f: 'rue', z: [1, 1.14], fl: 4, foule: { n: 6, y: 1540, s: .58, c: 0, h: 'choc' } }], { m: 'menace' }],
+  ['NINO', "Mon père voulait faire un essai. Il m'a laissé sortir. Pour que je voie.", .4, [{ f: 'antenne', q: 'VICTOR:content', nc: 1 }, { a: 'Pour', f: 'rue', q: 'NINO:peur', marche: 8 }]],
+  ['NINO', "À vingt heures pile, l'antenne s'allume. Et au-dessus de chaque tête, un chiffre apparaît. Pour tout le monde.", .5, [{ f: 'antenne', fl: 0, z: [1, 1.25], foudre: "l'antenne", fy: 420 }, { a: 'Et', f: 'parc', fl: 4, z: [1, 1.12], foule: { n: 5, y: 1580, s: .64, c: 'chiffre', h: 'choc' }, sfx: [['pop', 'chiffre', .6], ['plus', 'chiffre+.3', .5]] }]],
+  ['P1', "Attends... Tu as {trente mille mensonges|30 000 mensonges} ?", .3, [{ f: 'rue', q: 'P1:choc+P2:peur' }], { m: 'enquete' }],
+  ['P2', "Et toi, t'as vu le tien ? Tu m'as encore menti hier !", .4, [{ f: 'rue', q: 'P1:peur+P2:dur' }]],
+  ['NINO', "Première minute. Les couples se regardent. Et plus personne ne parle.", .4, [{ f: 'rue', q: 'NINO:peur', ...heure('20 H 01') }], { m: 'triste' }],
+  ['P2', "Tu m'as dit que tu m'aimais. C'était vrai combien de fois ?", .6, [{ f: 'parc', q: 'P1:triste+P2:triste', te: 'nuit' }]],
+  ['NINO', "Troisième minute. Un enfant demande à son père pourquoi il a le plus gros chiffre de la rue.", .4, [{ f: 'rue', q: 'P3:peur+BEBE:ok', o: { BEBE: { y: 1810, s: .8 } }, ...heure('20 H 03') }]],
+  ['NINO', "Cinquième minute. Les gens se cachent. Des capuches, des chapeaux, des cartons sur la tête. Ça ne sert à rien.", .4, [{ f: 'rue', fl: 5, z: [1, 1.14], foule: { n: 5, y: 1640, s: .7, h: 'peur', c: 0, marche: 7 }, ...heure('20 H 05'), dessin: (p) => { for (const x of [315, 765]) { const y = 1640 + (x === 315 ? 70 : 70) - 510 + Math.abs(Math.sin(p.t * 7)) * -8; p.P.rr(p.c, x - 135, y - 150, 270, 250, 10); p.P.trait(p.c, '#c99a5e', 12); p.P.rr(p.c, x - 135, y - 150, 270, 50, 10); p.P.trait(p.c, '#dcb27a', 9); for (const s of [-1, 1]) { p.P.ell(p.c, x + s * 48, y - 10, 20, 22); p.c.fillStyle = '#14121a'; p.c.fill(); } } } }], { m: 'enquete' }],
+  ['NINO', "À la pizzeria, toute la file d'attente recule. Tout le monde fixe mon patron.", .4, [{ f: 'pizzeria', q: 'PATRON:peur', gc: 1, z: [1, 1.24], ...heure('20 H 07') }]],
+  ['PATRON', "D'accord. D'accord ! Le poker était truqué. La mozzarella, c'est pas de la mozzarella. Et Nino, tes primes, je les ai gardées.", .5, [{ f: 'pizzeria', q: 'PATRON:choc', gc: 1 }]],
+  ['NINO', "Ça ne bouge pas.", .5, [{ f: 'pizzeria', q: 'NINO:choc+PATRON:triste', vrai: '$' }], { m: 'triste' }],
+  ['PATRON', "Et le soir, quand je ferme, je suis tout seul. Et j'ai peur.", .7, [{ f: 'pizzeria', q: 'PATRON:triste', gc: 1, te: 'nuit', z: [1, 1.24] }]],
+  ['NINO', "Ça ne bouge toujours pas. Il dit la vérité, pour la première fois de sa vie. Et il sourit.", .6, [{ f: 'pizzeria', q: 'NINO:content+PATRON:content', halo: 'or' }]],
+  ['NINO', "Il est vingt heures dix. Tout s'éteint. Dans la rue, plus personne ne se tient la main.", .5, [{ f: 'rue', q: 'NINO:triste', te: 'nuit', so: .45, ...heure('20 H 10') }], { m: 'menace' }],
+  ['NINO', "Dix minutes. Et demain, ce sera pour toujours.", .7, [{ f: 'antenne', q: 'NINO:peur', boum: '$', amb: 'bourdon' }]],
+  ['NINO', "Et toi, tu voudrais que tout le monde voie ton chiffre ?", 1.8, [{ f: 'rue', q: 'NINO:peur', carte: [["A : OUI, J'ASSUME", 'vert'], ['B : SURTOUT PAS', 'rouge'], 0] }]],
+]);

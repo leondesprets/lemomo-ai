@@ -1,0 +1,115 @@
+{
+ "numero": 23,
+ "titre": "MINUIT MOINS UNE",
+ "repliques": [
+  {
+   "id": "01",
+   "qui": "NINO",
+   "texte": "Pour sauver tout le monde, je dois dire un seul mensonge. Le plus gros de ma vie.",
+   "pause": 0.4
+  },
+  {
+   "id": "02",
+   "qui": "NINO",
+   "texte": "Vingt-trois heures cinquante. On monte sur le toit. Zak, Léna, maman, et moi.",
+   "pause": 0.4
+  },
+  {
+   "id": "03",
+   "qui": "NINO",
+   "texte": "En bas, la place est noire de monde. Toutes les télés du pays attendent minuit.",
+   "pause": 0.4
+  },
+  {
+   "id": "04",
+   "qui": "VICTOR",
+   "texte": "Dans dix minutes, plus personne ne pourra mentir. Approche, mon fils. C'est ton œuvre.",
+   "pause": 0.5
+  },
+  {
+   "id": "05",
+   "qui": "NINO",
+   "texte": "Il a raison. L'idée, c'était la mienne. Alors c'est à moi de l'arrêter.",
+   "pause": 0.4
+  },
+  {
+   "id": "06",
+   "qui": "NINO",
+   "texte": "Les gardes avancent. Et Monsieur Zéro se met devant eux.",
+   "pause": 0.4
+  },
+  {
+   "id": "07",
+   "qui": "MAMAN",
+   "texte": "Merci, Gabriel.",
+   "pause": 0.5
+  },
+  {
+   "id": "08",
+   "qui": "ZERO",
+   "texte": "Gabriel ? C'est joli. C'est qui ?",
+   "pause": 0.9
+  },
+  {
+   "id": "09",
+   "qui": "NINO",
+   "texte": "Il ne sait toujours pas pourquoi il nous protège. Mais il nous protège.",
+   "pause": 0.5
+  },
+  {
+   "id": "10",
+   "qui": "NINO",
+   "texte": "Vingt-trois heures cinquante-huit. Je prends le micro.",
+   "pause": 0.4
+  },
+  {
+   "id": "11",
+   "qui": "NINO",
+   "texte": "Petit mensonge, petit souvenir. Mais là, il en faut un énorme. Je sais ce que je vais perdre. Et maman le sait aussi.",
+   "pause": 0.5
+  },
+  {
+   "id": "12",
+   "qui": "MAMAN",
+   "texte": "Vas-y, mon chéri. Je me souviendrai pour nous deux.",
+   "pause": 0.9
+  },
+  {
+   "id": "13",
+   "qui": "ZAK",
+   "texte": "Et moi, je te la raconterai tous les jours. Gratuitement.",
+   "pause": 0.5
+  },
+  {
+   "id": "14",
+   "qui": "VICTOR",
+   "texte": "Nino, non ! Tu vas la perdre pour toujours !",
+   "pause": 0.5
+  },
+  {
+   "id": "15",
+   "qui": "NINO",
+   "texte": "Vingt-trois heures cinquante-neuf. Je la regarde. Son chignon. Ses lunettes. Ses chaussons, sous la pluie. J'essaie de tout garder.",
+   "pause": 0.6
+  },
+  {
+   "id": "16",
+   "qui": "NINO",
+   "texte": "J'ouvre la bouche. Et je dis le plus gros mensonge du monde.",
+   "pause": 1
+  },
+  {
+   "id": "17",
+   "qui": "NINO",
+   "texte": "Je n'ai jamais aimé ma mère.",
+   "pause": 1.7,
+   "vitesse": 0.84
+  },
+  {
+   "id": "18",
+   "qui": "NINO",
+   "texte": "Et toi, tu aurais sacrifié quoi ?",
+   "pause": 1.8
+  }
+ ]
+}

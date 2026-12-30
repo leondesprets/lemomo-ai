@@ -1,0 +1,133 @@
+{
+ "numero": 8,
+ "titre": "MEILLEUR POTE",
+ "repliques": [
+  {
+   "id": "01",
+   "qui": "NINO",
+   "texte": "Zak m'a dit : t'es mon frère. Et son chiffre a fait : plus un.",
+   "pause": 0.4
+  },
+  {
+   "id": "02",
+   "qui": "NINO",
+   "texte": "Zak et moi, c'est depuis le cé pé. Quatorze ans. Il connaît tous mes secrets. Sauf un.",
+   "pause": 0.4,
+   "ecrit": [
+    [
+     6,
+     7,
+     "CP."
+    ]
+   ]
+  },
+  {
+   "id": "03",
+   "qui": "NINO",
+   "texte": "Ce soir, je veux tout lui dire. L'argent. Mon père. Les chiffres. Ma mémoire qui s'en va.",
+   "pause": 0.4
+  },
+  {
+   "id": "04",
+   "qui": "ZAK",
+   "texte": "T'es bizarre en ce moment, frérot. Tu sais que tu peux tout me dire ?",
+   "pause": 0.5
+  },
+  {
+   "id": "05",
+   "qui": "NINO",
+   "texte": "Vrai. Ça ne bouge pas. Alors, avant de parler, je lui pose une question.",
+   "pause": 0.35
+  },
+  {
+   "id": "06",
+   "qui": "NINO",
+   "texte": "Et toi, Zak ? Tu me caches quelque chose ?",
+   "pause": 0.7
+  },
+  {
+   "id": "07",
+   "qui": "ZAK",
+   "texte": "Moi ? Je te cache rien. T'es mon frère.",
+   "pause": 1.1
+  },
+  {
+   "id": "08",
+   "qui": "NINO",
+   "texte": "Plus un.",
+   "pause": 0.8
+  },
+  {
+   "id": "09",
+   "qui": "NINO",
+   "texte": "J'aurais préféré reprendre la foudre.",
+   "pause": 0.5
+  },
+  {
+   "id": "10",
+   "qui": "NINO",
+   "texte": "Il me sourit. Il ne sait pas que je vois. Il ne sait pas que je sais.",
+   "pause": 0.4
+  },
+  {
+   "id": "11",
+   "qui": "NINO",
+   "texte": "Quatorze ans. Les goûters, les bagarres, les vacances. Qu'est-ce qui était faux ?",
+   "pause": 0.5
+  },
+  {
+   "id": "12",
+   "qui": "ZAK",
+   "texte": "Ça va ? T'es tout bleu. Enfin, plus que d'habitude.",
+   "pause": 0.5
+  },
+  {
+   "id": "13",
+   "qui": "NINO",
+   "texte": "Je ne peux même pas répondre que ça va. Ce serait mentir.",
+   "pause": 0.4
+  },
+  {
+   "id": "14",
+   "qui": "ZAK",
+   "texte": "Je vais nous chercher à boire. Bouge pas !",
+   "pause": 0.4
+  },
+  {
+   "id": "15",
+   "qui": "NINO",
+   "texte": "Il laisse son téléphone sur le banc. Et le téléphone s'allume.",
+   "pause": 0.4
+  },
+  {
+   "id": "16",
+   "qui": "NINO",
+   "texte": "Je ne devrais pas regarder. Je regarde.",
+   "pause": 0.5
+  },
+  {
+   "id": "17",
+   "qui": "ZERO",
+   "texte": "Il a compris, pour les miroirs ? Continue de le surveiller.",
+   "pause": 0.6
+  },
+  {
+   "id": "18",
+   "qui": "NINO",
+   "texte": "Mon meilleur pote travaille pour l'homme qui me fait le plus peur.",
+   "pause": 0.6
+  },
+  {
+   "id": "19",
+   "qui": "ZAK",
+   "texte": "Nino ? Pourquoi tu tiens mon téléphone ?",
+   "pause": 0.8
+  },
+  {
+   "id": "20",
+   "qui": "NINO",
+   "texte": "Et toi, tu l'affrontes, ou tu fais semblant ?",
+   "pause": 1.8
+  }
+ ]
+}

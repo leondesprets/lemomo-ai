@@ -1,0 +1,176 @@
+{
+ "numero": 4,
+ "titre": "UN MILLION",
+ "repliques": [
+  {
+   "id": "01",
+   "qui": "NINO",
+   "texte": "Mon père a menti un million de fois. Et il vient de me dire : je t'aime.",
+   "pause": 0.3,
+   "ecrit": [
+    [
+     4,
+     5,
+     "1 000 000"
+    ]
+   ]
+  },
+  {
+   "id": "02",
+   "qui": "NINO",
+   "texte": "Je regarde son chiffre. Je m'attends à voir plus un.",
+   "pause": 1.0,
+   "ecrit": [
+    [
+     8,
+     9,
+     "+1."
+    ]
+   ]
+  },
+  {
+   "id": "03",
+   "qui": "NINO",
+   "texte": "Rien. Un million, pile. C'est vrai. Il m'aime.",
+   "pause": 0.5,
+   "ecrit": [
+    [
+     1,
+     2,
+     "1 000 000,"
+    ]
+   ]
+  },
+  {
+   "id": "04",
+   "qui": "NINO",
+   "texte": "Alors pourquoi tu n'es jamais venu ?",
+   "pause": 0.5
+  },
+  {
+   "id": "05",
+   "qui": "VICTOR",
+   "texte": "Je t'ai cherché pendant vingt ans. Je t'ai écrit, chaque semaine.",
+   "pause": 0.7,
+   "ecrit": [
+    [
+     4,
+     4,
+     "20"
+    ]
+   ]
+  },
+  {
+   "id": "06",
+   "qui": "NINO",
+   "texte": "Ça ne bouge pas. Vrai, encore.",
+   "pause": 0.35
+  },
+  {
+   "id": "07",
+   "qui": "NINO",
+   "texte": "Et ton million de mensonges, il vient d'où ?",
+   "pause": 0.4
+  },
+  {
+   "id": "08",
+   "qui": "VICTOR",
+   "texte": "J'étais avocat. Je défendais les pires menteurs du pays. Un mensonge par client, par juge, par jour. Et j'étais le meilleur.",
+   "pause": 0.4
+  },
+  {
+   "id": "09",
+   "qui": "VICTOR",
+   "texte": "Puis la foudre m'est tombée dessus. Depuis, plus un seul mensonge.",
+   "pause": 0.6
+  },
+  {
+   "id": "10",
+   "qui": "NINO",
+   "texte": "La foudre ? Lui aussi ! Alors, vas-y. Mens. Juste une fois, pour voir.",
+   "pause": 0.4
+  },
+  {
+   "id": "11",
+   "qui": "VICTOR",
+   "texte": "Non. Pour nous, mentir, ça coûte trop cher.",
+   "pause": 0.6
+  },
+  {
+   "id": "12",
+   "qui": "NINO",
+   "texte": "Trop cher ? Je repense à mamie. À son prénom, que j'ai oublié. Non. Aucun rapport.",
+   "pause": 0.45
+  },
+  {
+   "id": "13",
+   "qui": "NINO",
+   "texte": "Il me reste une question. La seule qui compte. Qui t'a fait disparaître de ma vie ?",
+   "pause": 0.9
+  },
+  {
+   "id": "14",
+   "qui": "VICTOR",
+   "texte": "Ta mère.",
+   "pause": 1.0
+  },
+  {
+   "id": "15",
+   "qui": "NINO",
+   "texte": "Un million. Pile. Ça ne bouge toujours pas.",
+   "pause": 0.4,
+   "ecrit": [
+    [
+     0,
+     1,
+     "1 000 000."
+    ]
+   ]
+  },
+  {
+   "id": "16",
+   "qui": "VICTOR",
+   "texte": "Une nuit, elle s'est enfuie avec toi dans les bras. Tu avais trois jours. Je ne t'ai jamais revu.",
+   "pause": 0.6,
+   "ecrit": [
+    [
+     12,
+     12,
+     "3"
+    ]
+   ]
+  },
+  {
+   "id": "17",
+   "qui": "NINO",
+   "texte": "Ma mère ? Celle qui m'a tout avoué, pour le Père Noël ? Impossible.",
+   "pause": 0.5
+  },
+  {
+   "id": "18",
+   "qui": "VICTOR",
+   "texte": "Rentre chez toi, Nino. Et demande-lui ce qu'elle a brûlé.",
+   "pause": 0.8
+  },
+  {
+   "id": "19",
+   "qui": "NINO",
+   "texte": "Je redescends, sous la pluie. Mon téléphone vibre. C'est maman. Un seul message.",
+   "pause": 0.5
+  },
+  {
+   "id": "20",
+   "qui": "MAMAN",
+   "texte": "Méfie-toi. Il ne ment jamais. C'est ça, son piège.",
+   "pause": 0.8,
+   "vitesse": 0.95
+  },
+  {
+   "id": "21",
+   "qui": "NINO",
+   "texte": "Et toi, tu crois qui ? Papa, ou maman ?",
+   "pause": 1.8,
+   "vitesse": 1.0
+  }
+ ]
+}

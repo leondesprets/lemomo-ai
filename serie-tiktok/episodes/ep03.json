@@ -1,0 +1,209 @@
+{
+ "numero": 3,
+ "titre": "LE MIROIR",
+ "repliques": [
+  {
+   "id": "01",
+   "qui": "NINO",
+   "texte": "Tout le monde a un chiffre au-dessus de la tête. Tout le monde. Sauf moi.",
+   "pause": 0.35
+  },
+  {
+   "id": "02",
+   "qui": "NINO",
+   "texte": "Je suis dans la tour de mon père. Un père que je croyais mort.",
+   "pause": 0.3
+  },
+  {
+   "id": "03",
+   "qui": "HOTESSE",
+   "texte": "Bienvenue chez Véritasse ! Ici, personne ne ment jamais !",
+   "pause": 0.6,
+   "ecrit": [
+    [
+     2,
+     2,
+     "VERITAS !"
+    ]
+   ]
+  },
+  {
+   "id": "04",
+   "qui": "NINO",
+   "texte": "Plus un. Ça commence bien.",
+   "pause": 0.35,
+   "ecrit": [
+    [
+     0,
+     1,
+     "+1."
+    ]
+   ]
+  },
+  {
+   "id": "05",
+   "qui": "NINO",
+   "texte": "L'homme au zéro appuie sur le bouton quarante. Mais il ne monte pas avec moi.",
+   "pause": 0.25,
+   "ecrit": [
+    [
+     7,
+     7,
+     "40."
+    ]
+   ]
+  },
+  {
+   "id": "06",
+   "qui": "ZERO",
+   "texte": "Là-haut, ne mens pas. Jamais.",
+   "pause": 0.7
+  },
+  {
+   "id": "07",
+   "qui": "NINO",
+   "texte": "Dixième étage. Vingtième. Trentième. J'ai les mains qui tremblent.",
+   "pause": 0.6,
+   "ecrit": [
+    [
+     0,
+     0,
+     "10e"
+    ],
+    [
+     2,
+     2,
+     "20e."
+    ],
+    [
+     3,
+     3,
+     "30e."
+    ]
+   ]
+  },
+  {
+   "id": "08",
+   "qui": "NINO",
+   "texte": "Les portes s'ouvrent. Et là, des miroirs. Partout. Du sol au plafond.",
+   "pause": 0.35
+  },
+  {
+   "id": "09",
+   "qui": "NINO",
+   "texte": "Enfin ! Je vais voir mon chiffre à moi. Je lève les yeux.",
+   "pause": 0.8
+  },
+  {
+   "id": "10",
+   "qui": "NINO",
+   "texte": "Rien. Il n'y a rien du tout.",
+   "pause": 0.45
+  },
+  {
+   "id": "11",
+   "qui": "NINO",
+   "texte": "Alors je fais un test. Je mens, exprès. Je m'appelle Zak !",
+   "pause": 0.8
+  },
+  {
+   "id": "12",
+   "qui": "NINO",
+   "texte": "Toujours rien. Juste un vertige. Bizarre. C'était quoi, déjà, le prénom de ma grand-mère ?",
+   "pause": 0.8
+  },
+  {
+   "id": "13",
+   "qui": "VICTOR",
+   "texte": "Tu ne le verras jamais, Nino. Moi non plus, je n'ai jamais vu le mien.",
+   "pause": 0.5
+  },
+  {
+   "id": "14",
+   "qui": "NINO",
+   "texte": "Cette voix. Au fond de la pièce, il y a un fauteuil. De dos.",
+   "pause": 0.4
+  },
+  {
+   "id": "15",
+   "qui": "NINO",
+   "texte": "Lui aussi, il voit les chiffres ?",
+   "pause": 0.5
+  },
+  {
+   "id": "16",
+   "qui": "NINO",
+   "texte": "Le fauteuil tourne. Lentement.",
+   "pause": 1.1,
+   "vitesse": 0.95
+  },
+  {
+   "id": "17",
+   "qui": "NINO",
+   "texte": "Mes yeux. Mon visage. La moustache de la photo. C'est lui.",
+   "pause": 0.45
+  },
+  {
+   "id": "18",
+   "qui": "NINO",
+   "texte": "Et au-dessus de sa tête, ça défile. Mille. Cent mille. Un million !",
+   "pause": 0.6,
+   "ecrit": [
+    [
+     7,
+     7,
+     "1 000."
+    ],
+    [
+     8,
+     9,
+     "100 000."
+    ],
+    [
+     10,
+     11,
+     "1 000 000 !"
+    ]
+   ]
+  },
+  {
+   "id": "19",
+   "qui": "NINO",
+   "texte": "Mon père a menti un million de fois.",
+   "pause": 0.6,
+   "ecrit": [
+    [
+     4,
+     5,
+     "1 000 000"
+    ]
+   ]
+  },
+  {
+   "id": "20",
+   "qui": "VICTOR",
+   "texte": "Nino. Mon fils. Je t'aime.",
+   "pause": 0.7
+  },
+  {
+   "id": "21",
+   "qui": "NINO",
+   "texte": "Le conseil de l'homme au zéro : regarde bien son chiffre. Alors, je regarde.",
+   "pause": 0.9
+  },
+  {
+   "id": "22",
+   "qui": "NINO",
+   "texte": "Et toi, tu dis quoi ? Plus un, ou il dit la vérité ?",
+   "pause": 1.8,
+   "ecrit": [
+    [
+     5,
+     6,
+     "+1,"
+    ]
+   ],
+   "vitesse": 1.0
+  }
+ ]
+}

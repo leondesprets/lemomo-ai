@@ -1,0 +1,155 @@
+{
+ "numero": 5,
+ "titre": "LA BOÎTE BRÛLÉE",
+ "repliques": [
+  {
+   "id": "01",
+   "qui": "NINO",
+   "texte": "Ma mère a brûlé mille quarante lettres. Une par semaine, pendant vingt ans.",
+   "pause": 0.35,
+   "ecrit": [
+    [
+     4,
+     5,
+     "1 040"
+    ],
+    [
+     11,
+     11,
+     "20"
+    ]
+   ]
+  },
+  {
+   "id": "02",
+   "qui": "NINO",
+   "texte": "Deux heures du matin. Je rentre, trempé. Elle m'attend dans la cuisine.",
+   "pause": 0.35,
+   "ecrit": [
+    [
+     0,
+     0,
+     "2"
+    ]
+   ]
+  },
+  {
+   "id": "03",
+   "qui": "NINO",
+   "texte": "Maman. Qu'est-ce que tu as brûlé ?",
+   "pause": 0.8
+  },
+  {
+   "id": "04",
+   "qui": "MAMAN",
+   "texte": "Assieds-toi, mon chéri.",
+   "pause": 0.45
+  },
+  {
+   "id": "05",
+   "qui": "NINO",
+   "texte": "Elle sort une vieille boîte en fer, toute noire. Dedans, il n'y a que des cendres.",
+   "pause": 0.4
+  },
+  {
+   "id": "06",
+   "qui": "MAMAN",
+   "texte": "Ton père t'écrivait. Chaque lundi. Et chaque lundi, je brûlais sa lettre. Je n'en ai lu qu'une seule.",
+   "pause": 0.5
+  },
+  {
+   "id": "07",
+   "qui": "NINO",
+   "texte": "Son chiffre ne bouge pas. Deux. Elle dit la vérité.",
+   "pause": 0.35,
+   "ecrit": [
+    [
+     5,
+     5,
+     "2."
+    ]
+   ]
+  },
+  {
+   "id": "08",
+   "qui": "NINO",
+   "texte": "J'ai grandi sans père, maman ! À chaque anniversaire, j'attendais une carte. Pourquoi tu m'as fait ça ?",
+   "pause": 0.7
+  },
+  {
+   "id": "09",
+   "qui": "MAMAN",
+   "texte": "Il t'a dit qu'il t'avait cherché. Est-ce qu'il t'a dit pourquoi ?",
+   "pause": 0.8
+  },
+  {
+   "id": "10",
+   "qui": "NINO",
+   "texte": "Non. Il ne me l'a pas dit. Et moi, je n'ai rien remarqué.",
+   "pause": 0.4
+  },
+  {
+   "id": "11",
+   "qui": "MAMAN",
+   "texte": "Ton père ne ment jamais, Nino. Mais écoute bien tout ce qu'il ne dit pas.",
+   "pause": 0.5
+  },
+  {
+   "id": "12",
+   "qui": "NINO",
+   "texte": "Le voilà, le piège. On peut tromper quelqu'un sans dire un seul mensonge.",
+   "pause": 0.45
+  },
+  {
+   "id": "13",
+   "qui": "NINO",
+   "texte": "Et là, sous les cendres, quelque chose dépasse. Une lettre. La toute première. À moitié brûlée.",
+   "pause": 0.3
+  },
+  {
+   "id": "14",
+   "qui": "MAMAN",
+   "texte": "Non ! Nino, pas celle-là !",
+   "pause": 0.3
+  },
+  {
+   "id": "15",
+   "qui": "NINO",
+   "texte": "Trop tard. Je lis.",
+   "pause": 0.6
+  },
+  {
+   "id": "16",
+   "qui": "VICTOR",
+   "texte": "Rosa. Ne laisse jamais la foudre toucher notre fils. Sinon, il deviendra...",
+   "pause": 1.0,
+   "vitesse": 0.88
+  },
+  {
+   "id": "17",
+   "qui": "NINO",
+   "texte": "Il deviendra quoi ? Le reste a brûlé !",
+   "pause": 0.5
+  },
+  {
+   "id": "18",
+   "qui": "NINO",
+   "texte": "Maman regarde mes cheveux. Ma cicatrice. Et elle comprend.",
+   "pause": 0.6
+  },
+  {
+   "id": "19",
+   "qui": "MAMAN",
+   "texte": "Oh non. Mon chéri, la foudre, c'est arrivé quand ?",
+   "pause": 1.1,
+   "vitesse": 0.86
+  },
+  {
+   "id": "20",
+   "qui": "NINO",
+   "texte": "Et toi, tu lui pardonnes, ou pas ?",
+   "pause": 1.8,
+   "vitesse": 1.0
+  }
+ ]
+}

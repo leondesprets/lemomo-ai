@@ -1,0 +1,114 @@
+{
+ "numero": 19,
+ "titre": "LE PLAN DE VICTOR",
+ "repliques": [
+  {
+   "id": "01",
+   "qui": "NINO",
+   "texte": "Demain, à minuit, tout le pays verra les chiffres. Tout le monde saura qui ment.",
+   "pause": 0.4
+  },
+  {
+   "id": "02",
+   "qui": "NINO",
+   "texte": "J'ai ouvert les tubes. Tous les douze sont dehors, avec Zak. Mais moi, ils m'ont attrapé. Mon père m'attend sur le toit.",
+   "pause": 0.4
+  },
+  {
+   "id": "03",
+   "qui": "NINO",
+   "texte": "La foudre. C'était toi ?",
+   "pause": 0.5
+  },
+  {
+   "id": "04",
+   "qui": "VICTOR",
+   "texte": "Oui. C'était moi.",
+   "pause": 0.8
+  },
+  {
+   "id": "05",
+   "qui": "NINO",
+   "texte": "Ça ne bouge pas. Il ne se cache même pas.",
+   "pause": 0.4
+  },
+  {
+   "id": "06",
+   "qui": "VICTOR",
+   "texte": "J'avais juré de ne jamais le faire. J'ai tenu vingt ans. Mais mes yeux s'éteignent. Il me fallait un héritier.",
+   "pause": 0.5
+  },
+  {
+   "id": "07",
+   "qui": "NINO",
+   "texte": "Un héritier pour quoi ?",
+   "pause": 0.4
+  },
+  {
+   "id": "08",
+   "qui": "VICTOR",
+   "texte": "Regarde cette antenne. Demain, à minuit, elle s'allume. Et chaque être humain verra le chiffre de tous les autres.",
+   "pause": 0.5
+  },
+  {
+   "id": "09",
+   "qui": "VICTOR",
+   "texte": "Plus de tricheurs. Plus d'arnaques. Plus de politiciens qui mentent. Plus jamais un innocent en prison.",
+   "pause": 0.4
+  },
+  {
+   "id": "10",
+   "qui": "NINO",
+   "texte": "Je pense à Karim. Je pense à la Présidente. Et pendant une seconde, je me dis qu'il a raison.",
+   "pause": 0.5
+  },
+  {
+   "id": "11",
+   "qui": "NINO",
+   "texte": "Puis je pense à Zak. Cent mensonges, pour me protéger. Et à maman.",
+   "pause": 0.5
+  },
+  {
+   "id": "12",
+   "qui": "NINO",
+   "texte": "Et ceux qui mentent par amour, papa ?",
+   "pause": 0.6
+  },
+  {
+   "id": "13",
+   "qui": "VICTOR",
+   "texte": "L'amour n'a pas besoin de mentir.",
+   "pause": 0.7
+  },
+  {
+   "id": "14",
+   "qui": "NINO",
+   "texte": "Ça ne bouge pas. Il y croit vraiment. Et c'est ça, le plus terrible.",
+   "pause": 0.5
+  },
+  {
+   "id": "15",
+   "qui": "NINO",
+   "texte": "Et ce plan, il est de toi ?",
+   "pause": 0.5
+  },
+  {
+   "id": "16",
+   "qui": "VICTOR",
+   "texte": "C'est la plus belle idée qu'on m'ait jamais donnée.",
+   "pause": 0.7
+  },
+  {
+   "id": "17",
+   "qui": "VICTOR",
+   "texte": "Un monde sans mensonge. Regarde-moi, Nino, et dis-moi que j'ai tort.",
+   "pause": 0.7
+  },
+  {
+   "id": "18",
+   "qui": "NINO",
+   "texte": "Et toi, tu lui réponds quoi ?",
+   "pause": 1.8
+  }
+ ]
+}

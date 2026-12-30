@@ -1,0 +1,228 @@
+{
+ "numero": 1,
+ "titre": "UN SEUL MENSONGE",
+ "repliques": [
+  {
+   "id": "01",
+   "qui": "NINO",
+   "texte": "Ma mère n'a menti qu'une seule fois dans sa vie. Et ce mensonge, c'est à moi qu'elle l'a dit.",
+   "pause": 0.35
+  },
+  {
+   "id": "02",
+   "qui": "NINO",
+   "texte": "Moi, c'est Nino. Je livre des pizzas, et j'ai douze euros sur mon compte.",
+   "pause": 0.3,
+   "ecrit": [
+    [
+     9,
+     9,
+     "12"
+    ]
+   ]
+  },
+  {
+   "id": "03",
+   "qui": "NINO",
+   "texte": "Hier soir, vingt-trois heures. Gros orage, dernière livraison.",
+   "pause": 0.1,
+   "ecrit": [
+    [
+     2,
+     2,
+     "23"
+    ]
+   ]
+  },
+  {
+   "id": "04",
+   "qui": "NINO",
+   "texte": "Et là, la foudre me tombe dessus !",
+   "pause": 1.3
+  },
+  {
+   "id": "05",
+   "qui": "NINO",
+   "texte": "Je me relève. Moi, ça va. La pizza, non.",
+   "pause": 0.35
+  },
+  {
+   "id": "06",
+   "qui": "NINO",
+   "texte": "Mais au-dessus de chaque personne, il y a un chiffre. Un chiffre que je suis le seul à voir.",
+   "pause": 0.35
+  },
+  {
+   "id": "07",
+   "qui": "NINO",
+   "texte": "Mon patron ? Quatre-vingt-seize mille quatre cent douze.",
+   "pause": 0.15,
+   "ecrit": [
+    [
+     2,
+     6,
+     "96 412"
+    ]
+   ]
+  },
+  {
+   "id": "08",
+   "qui": "PATRON",
+   "texte": "Nino ! Ta prime ? Je te l'ai virée ce matin, promis !",
+   "pause": 0.55
+  },
+  {
+   "id": "09",
+   "qui": "NINO",
+   "texte": "Son chiffre monte. Plus un.",
+   "pause": 0.35,
+   "ecrit": [
+    [
+     3,
+     4,
+     "+1"
+    ]
+   ]
+  },
+  {
+   "id": "10",
+   "qui": "NINO",
+   "texte": "Je teste sur Zak, mon meilleur pote. Zak, c'est toi qui as mangé mes frites ?",
+   "pause": 0.12
+  },
+  {
+   "id": "11",
+   "qui": "ZAK",
+   "texte": "Moi ? Jamais de la vie, frérot !",
+   "pause": 0.55
+  },
+  {
+   "id": "12",
+   "qui": "NINO",
+   "texte": "Plus un. Et là, je comprends tout. Ce chiffre, c'est le nombre de mensonges. Tous les mensonges de toute une vie.",
+   "pause": 0.35,
+   "ecrit": [
+    [
+     0,
+     1,
+     "+1."
+    ]
+   ]
+  },
+  {
+   "id": "13",
+   "qui": "NINO",
+   "texte": "Alors je cours chez la seule personne qui ne m'a jamais menti. Ma mère.",
+   "pause": 0.3
+  },
+  {
+   "id": "14",
+   "qui": "NINO",
+   "texte": "Et son chiffre à elle... c'est un. Juste un.",
+   "pause": 0.5,
+   "ecrit": [
+    [
+     6,
+     6,
+     "1."
+    ],
+    [
+     8,
+     8,
+     "1."
+    ]
+   ]
+  },
+  {
+   "id": "15",
+   "qui": "NINO",
+   "texte": "Un seul mensonge, en cinquante-deux ans. Même le Père Noël, elle m'avait tout avoué.",
+   "pause": 0.3,
+   "ecrit": [
+    [
+     4,
+     4,
+     "52"
+    ]
+   ]
+  },
+  {
+   "id": "16",
+   "qui": "NINO",
+   "texte": "Maman, c'est quoi, ton mensonge ?",
+   "pause": 0.9
+  },
+  {
+   "id": "17",
+   "qui": "NINO",
+   "texte": "Elle ne répond pas. Elle regarde la photo de mon père. Mon père, mort avant ma naissance.",
+   "pause": 0.4
+  },
+  {
+   "id": "18",
+   "qui": "NINO",
+   "texte": "Maman... Papa est vraiment mort ?",
+   "pause": 0.8,
+   "vitesse": 0.95
+  },
+  {
+   "id": "19",
+   "qui": "MAMAN",
+   "texte": "Oui, mon chéri. Bien sûr.",
+   "pause": 1.3
+  },
+  {
+   "id": "20",
+   "qui": "NINO",
+   "texte": "Son chiffre passe à deux.",
+   "pause": 0.9,
+   "vitesse": 0.95,
+   "ecrit": [
+    [
+     4,
+     4,
+     "2."
+    ]
+   ]
+  },
+  {
+   "id": "21",
+   "qui": "NINO",
+   "texte": "Et à cet instant, on sonne à la porte.",
+   "pause": 1.0
+  },
+  {
+   "id": "22",
+   "qui": "NINO",
+   "texte": "Un homme, tout en noir. Au-dessus de sa tête : zéro. Cet homme n'a jamais menti.",
+   "pause": 0.35,
+   "ecrit": [
+    [
+     9,
+     9,
+     "0."
+    ]
+   ]
+  },
+  {
+   "id": "23",
+   "qui": "ZERO",
+   "texte": "Bonsoir, Nino. Ton père t'attend.",
+   "pause": 0.9
+  },
+  {
+   "id": "24",
+   "qui": "NINO",
+   "texte": "Et son chiffre n'a pas bougé. Il dit la vérité.",
+   "pause": 0.7,
+   "vitesse": 0.98
+  },
+  {
+   "id": "25",
+   "qui": "NINO",
+   "texte": "Et toi, tu le suis, ou tu claques la porte ?",
+   "pause": 1.6,
+   "vitesse": 1.0
+  }
+ ]
+}

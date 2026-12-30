@@ -1,0 +1,21 @@
+const h = t => ({ pil: [t, 0, 'rouge'] });
+module.exports = require('../moteur/regie')(23, 'MINUIT MOINS UNE', { VICTOR: 1000000, ZERO: 0, MAMAN: 3, ZAK: 4916, LENA: 212 }, [
+  ['NINO', "Pour sauver tout le monde, je dois dire un seul mensonge. Le plus gros de ma vie.", .4, [{ f: 'antenne', q: 'NINO:peur', main: { NINO: 'micro' }, z: [1, 1.14] }], { m: 'menace' }],
+  ['NINO', "Vingt-trois heures cinquante. On monte sur le toit. Zak, Léna, maman, et moi.", .4, [{ f: 'antenne', q: 'ZAK:dur+MAMAN:dur+LENA:dur', nc: 1, ...h('23 H 50') }]],
+  ['NINO', "En bas, la place est noire de monde. Toutes les télés du pays attendent minuit.", .4, [{ f: 'rue', fl: 4, z: [1.1, 1], foule: { n: 6, y: 1600, s: .6, h: 'choc' }, te: 'nuit' }, { a: 'Toutes', f: 'plateau', fl: 0, z: [1, 1.15] }]],
+  ['VICTOR', "Dans dix minutes, plus personne ne pourra mentir. Approche, mon fils. C'est ton œuvre.", .5, [{ f: 'antenne', q: 'VICTOR:content', gc: 1 }]],
+  ['NINO', "Il a raison. L'idée, c'était la mienne. Alors c'est à moi de l'arrêter.", .4, [{ f: 'antenne', q: 'NINO:dur+VICTOR:content' }]],
+  ['NINO', "Les gardes avancent. Et Monsieur Zéro se met devant eux.", .4, [{ f: 'antenne', q: 'GARDE:dur+ZERO:ok', nc: 1, boum: 'Zéro' }], { m: 'enquete' }],
+  ['MAMAN', "Merci, Gabriel.", .5, [{ f: 'antenne', q: 'MAMAN:triste', nc: 1 }], { m: 'triste' }],
+  ['ZERO', "Gabriel ? C'est joli. C'est qui ?", .9, [{ f: 'antenne', q: 'ZERO:ok+MAMAN:triste' }]],
+  ['NINO', "Il ne sait toujours pas pourquoi il nous protège. Mais il nous protège.", .5, [{ f: 'antenne', q: 'ZERO:ok', gc: 1, halo: 'bleu' }]],
+  ['NINO', "Vingt-trois heures cinquante-huit. Je prends le micro.", .4, [{ f: 'antenne', q: 'NINO:dur', main: { NINO: 'micro' }, ...h('23 H 58'), amb: 'coeur' }], { m: 'menace' }],
+  ['NINO', "Petit mensonge, petit souvenir. Mais là, il en faut un énorme. Je sais ce que je vais perdre. Et maman le sait aussi.", .5, [{ f: 'antenne', q: 'NINO:triste', te: 'violet', carte: [['PETIT MENSONGE = PETIT SOUVENIR', 'noir'], ['ÉNORME MENSONGE = ?', 'rouge'], 0] }, { a: 'Et', f: 'antenne', q: 'NINO:triste+MAMAN:triste', nc: 1 }], { m: 'triste' }],
+  ['MAMAN', "Vas-y, mon chéri. Je me souviendrai pour nous deux.", .9, [{ f: 'antenne', q: 'MAMAN:content', nc: 1, z: [1, 1.24], halo: 'or' }]],
+  ['ZAK', "Et moi, je te la raconterai tous les jours. Gratuitement.", .5, [{ f: 'antenne', q: 'ZAK:triste', nc: 1 }]],
+  ['VICTOR', "Nino, non ! Tu vas la perdre pour toujours !", .5, [{ f: 'antenne', q: 'VICTOR:choc', gc: 1, boum: 0, tremble: 3 }], { m: 'menace' }],
+  ['NINO', "Vingt-trois heures cinquante-neuf. Je la regarde. Son chignon. Ses lunettes. Ses chaussons, sous la pluie. J'essaie de tout garder.", .6, [{ f: 'antenne', q: 'NINO:triste', ...h('23 H 59'), amb: 'coeur' }, { a: 'Son', f: 'cuisine', q: 'MAMAN:content', nc: 1, te: 'sepia' }, { a: 'Ses#2', f: 'rue', q: 'MAMAN:peur', nc: 1, te: 'sepia', marche: 11, pluie: 200, amb: 'pluie' }], { m: 'triste' }],
+  ['NINO', "J'ouvre la bouche. Et je dis le plus gros mensonge du monde.", 1.0, [{ f: 'antenne', q: 'NINO:triste', main: { NINO: 'micro' }, z: [1.05, 1.2], amb: 'coeur' }]],
+  ['NINO', "Je n'ai jamais aimé ma mère.", 1.7, [{ f: 'antenne', q: 'NINO:triste', main: { NINO: 'micro' }, z: [1.12, 1.4], cam: [0, 40], amb: 'coeur' }, { a: '$+.3', f: 'antenne', fl: 0, z: [1, 1.3], foudre: '$+.35', fy: 420, tremble: 14, noir: '$+1.3' }], { m: 'silence', v: .84 }],
+  ['NINO', "Et toi, tu aurais sacrifié quoi ?", 1.8, [{ f: 'antenne', so: 1, fl: 0, carte: [['A : UN SOUVENIR', 'violet'], ['B : LE MONDE ENTIER', 'rouge'], 0], cy: 760 }]],
+]);

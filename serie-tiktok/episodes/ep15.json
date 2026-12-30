@@ -1,0 +1,115 @@
+{
+ "numero": 15,
+ "titre": "TOUT LE MONDE ME MENT",
+ "repliques": [
+  {
+   "id": "01",
+   "qui": "NINO",
+   "texte": "Depuis que je suis célèbre, tout le monde me ment. Tout le monde.",
+   "pause": 0.4
+  },
+  {
+   "id": "02",
+   "qui": "NINO",
+   "texte": "À la télé, j'ai répondu : oui, j'ai déjà menti. Et tout le pays m'a adoré.",
+   "pause": 0.4
+  },
+  {
+   "id": "03",
+   "qui": "P1",
+   "texte": "Nino ! On était au collège ensemble ! J'étais ton meilleur ami !",
+   "pause": 0.7
+  },
+  {
+   "id": "04",
+   "qui": "NINO",
+   "texte": "Plus un. Je ne l'ai jamais vu de ma vie. Enfin... je crois.",
+   "pause": 0.5
+  },
+  {
+   "id": "05",
+   "qui": "PATRON",
+   "texte": "Mon petit Nino ! Je t'ai toujours aimé comme un fils !",
+   "pause": 0.7
+  },
+  {
+   "id": "06",
+   "qui": "NINO",
+   "texte": "Plus un. Il voulait surtout récupérer ses quatre-vingt mille euros.",
+   "pause": 0.4,
+   "ecrit": [
+    [
+     7,
+     9,
+     "80 000 €."
+    ]
+   ]
+  },
+  {
+   "id": "07",
+   "qui": "P2",
+   "texte": "Moi, je t'aime pour ce que tu es. Pas pour l'argent !",
+   "pause": 0.7
+  },
+  {
+   "id": "08",
+   "qui": "NINO",
+   "texte": "Plus un. On se connaissait depuis quatre minutes.",
+   "pause": 0.4
+  },
+  {
+   "id": "09",
+   "qui": "ANIM",
+   "texte": "Signe ici, mon chou ! Ce contrat est excellent pour toi !",
+   "pause": 0.7
+  },
+  {
+   "id": "10",
+   "qui": "NINO",
+   "texte": "Plus un. Cent personnes par jour. Cent sourires. Et cent fois : plus un.",
+   "pause": 0.5
+  },
+  {
+   "id": "11",
+   "qui": "NINO",
+   "texte": "Je comprends enfin mon père. Quand on voit tous les mensonges, on finit tout seul.",
+   "pause": 0.5
+  },
+  {
+   "id": "12",
+   "qui": "NINO",
+   "texte": "Et il n'y a qu'une seule personne au monde que j'ai envie de voir.",
+   "pause": 0.4
+  },
+  {
+   "id": "13",
+   "qui": "NINO",
+   "texte": "J'achète des fleurs. Je monte les escaliers. Maman ? C'est moi !",
+   "pause": 0.7
+  },
+  {
+   "id": "14",
+   "qui": "NINO",
+   "texte": "La porte est ouverte. La lumière est allumée. Le thé est encore chaud.",
+   "pause": 0.4
+  },
+  {
+   "id": "15",
+   "qui": "NINO",
+   "texte": "Mais maman n'est pas là.",
+   "pause": 0.6
+  },
+  {
+   "id": "16",
+   "qui": "NINO",
+   "texte": "Sa chaise est renversée. Et sur la table, il y a un objet que je connais. Un chapeau noir.",
+   "pause": 0.9
+  },
+  {
+   "id": "17",
+   "qui": "NINO",
+   "texte": "Et toi, tu crois que c'est qui ?",
+   "pause": 1.8
+  }
+ ]
+}

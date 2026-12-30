@@ -1,0 +1,120 @@
+{
+ "numero": 24,
+ "titre": "BONJOUR, MADAME",
+ "repliques": [
+  {
+   "id": "01",
+   "qui": "NINO",
+   "texte": "Je m'appelle Nino. Je livre des pizzas. Et je ne sais pas qui est cette femme.",
+   "pause": 0.5
+  },
+  {
+   "id": "02",
+   "qui": "NINO",
+   "texte": "Elle vient tous les jours, à midi pile. Un gros chignon violet. Des lunettes dorées.",
+   "pause": 0.5
+  },
+  {
+   "id": "03",
+   "qui": "NINO",
+   "texte": "Depuis trois mois, les chiffres ont disparu. On me dit que j'ai sauvé tout le monde. Moi, je me souviens d'un éclair. Et puis d'un trou.",
+   "pause": 0.5
+  },
+  {
+   "id": "04",
+   "qui": "PATRON",
+   "texte": "Nino ! Voilà ta prime. Et cette fois, c'est vrai !",
+   "pause": 0.4
+  },
+  {
+   "id": "05",
+   "qui": "NINO",
+   "texte": "Zak passe tous les soirs. Gratuitement.",
+   "pause": 0.3
+  },
+  {
+   "id": "06",
+   "qui": "ZAK",
+   "texte": "Bah ouais, frérot. Cadeau de la maison !",
+   "pause": 0.4
+  },
+  {
+   "id": "07",
+   "qui": "NINO",
+   "texte": "Mon père, lui, a tout avoué à la police. En dix minutes. Il ne sait pas mentir.",
+   "pause": 0.5
+  },
+  {
+   "id": "08",
+   "qui": "NINO",
+   "texte": "Et elle, elle revient. Toujours la même table. Toujours la même commande.",
+   "pause": 0.4
+  },
+  {
+   "id": "09",
+   "qui": "MAMAN",
+   "texte": "Bonjour, jeune homme. Une margherita, s'il vous plaît.",
+   "pause": 0.5
+  },
+  {
+   "id": "10",
+   "qui": "NINO",
+   "texte": "Bonjour, madame. Vous habitez le quartier ?",
+   "pause": 0.4
+  },
+  {
+   "id": "11",
+   "qui": "MAMAN",
+   "texte": "Non, non. Je passais juste par là.",
+   "pause": 0.7
+  },
+  {
+   "id": "12",
+   "qui": "NINO",
+   "texte": "Elle vient de mentir. Et je n'ai plus besoin d'un chiffre pour le voir.",
+   "pause": 0.6
+  },
+  {
+   "id": "13",
+   "qui": "NINO",
+   "texte": "C'est drôle. Je ne sais pas pourquoi, mais j'ai confiance en vous.",
+   "pause": 0.6
+  },
+  {
+   "id": "14",
+   "qui": "MAMAN",
+   "texte": "Mange quelque chose, mon ch... mon garçon. Tu es tout maigre.",
+   "pause": 0.8
+  },
+  {
+   "id": "15",
+   "qui": "NINO",
+   "texte": "Cette phrase. Quelque part, très loin, je la connais. Alors je m'assieds en face d'elle.",
+   "pause": 0.5
+  },
+  {
+   "id": "16",
+   "qui": "NINO",
+   "texte": "Vous me racontez une histoire ?",
+   "pause": 0.5
+  },
+  {
+   "id": "17",
+   "qui": "MAMAN",
+   "texte": "Avec plaisir. C'est l'histoire d'une mère, qui n'avait menti qu'une seule fois dans sa vie.",
+   "pause": 0.9
+  },
+  {
+   "id": "18",
+   "qui": "NINO",
+   "texte": "Et dehors, l'orage gronde.",
+   "pause": 2.6
+  },
+  {
+   "id": "19",
+   "qui": "NINO",
+   "texte": "Et toi, tu veux la saison deux ?",
+   "pause": 2
+  }
+ ]
+}
